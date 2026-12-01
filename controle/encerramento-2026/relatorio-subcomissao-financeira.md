@@ -23,7 +23,7 @@ Detalhe das contas internas em 23/11/2026 (96 › 09): SEMAD 900158-6 201.263,42
 | Conta | Nome | 31/10/2026 | 30/11/2026 | 31/12/2026 | Lastro (documentos) |
 |---|---|---|---|---|---|
 | 2.1.3.1.1.01 | Fornecedores e contas a pagar | 97.010,59 | | | NF + liquidação por credor (95 › 03) |
-| 2.1.8.9.1.01 | Obrig. liq. a pagar – investimentos (grupo 4) | 120.444,28 | | | NF + liquidação |
+| 2.1.8.9.1.01 | Investimentos (nome do Anexo B) | 120.444,28 | | | NF + liquidação |
 | 2.1.8.8.1.01 | IRRF retido | 0,00 | | | DAE |
 | 2.1.8.8.1.03 | INSS retido | 6.701,33 | | | guias (venc. dia 20) |
 | 2.1.8.8.1.88 | ISS retido (outros valores restituíveis) | 1.337,00 | | | guias/DAM por prefeitura |
@@ -45,7 +45,7 @@ Conferência (RCC): 2.1.3.1.1.01 + 2.1.8.9.1.01 = 6.2.2.1.3.02 + 6.2.2.1.3.03 + 
 | 8.1.2.3.2.01 | Contratos de serviço – a executar | 6.974.822,56 | |
 | 8.1.2.3.2.02 | Contratos de serviço – executados | 4.510.790,68 | |
 | 8.1.2.9.1.08 | Bens de terceiros em cessão/comodato | 60.645,22 | |
-| 8.1.2.9.1.16 | Bens recebidos de outra unidade do Estado | 15.438,74 | |
+| 8.1.2.9.1.16 | Bens recebidos de outra unidade do Estado (NÃO consta do Anexo C oficial – citar só em nota) | 15.438,74 | |
 | **7.1 = 8.1** | **Total** | **12.423.012,35** | |
 A fazer: lista de contratos vigentes × saldo a executar; contratos vencidos com saldo; validade dos termos de comodato/cessão.
 
@@ -64,3 +64,5 @@ A fazer: lista de contratos vigentes × saldo a executar; contratos vencidos com
 - [ ] Lista de contratos vigentes do CPE (SIAD) × 8.1.2.3.x
 - [ ] Termos de comodato/cessão (validade)
 - [ ] UE 1250058: situação (pedir à DF2)
+
+Modelo Word conferido com os Anexos B e C oficiais em 01/12/2026: notas numeradas 1–15 por linha do Anexo B; Anexo C completo (atos potenciais ATIVOS e PASSIVOS, colunas 7.1 | 8.1); colunas prévia 30/11 + 31/12 (item 2.1.3).
