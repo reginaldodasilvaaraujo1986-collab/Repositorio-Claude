@@ -24,3 +24,8 @@ Levantamento em 30/11/2026. Conferir sempre o texto consolidado na ALMG / Planal
 
 ## Contabilidade
 - MCASP (STN) e PCASP estendido; normas da Contadoria-Geral SEF/MG
+
+## Pesquisa de preços (valor estimado – Lei 14.133, art. 23)
+- Bens e serviços (§1º): PNCP/Painel de Preços, contratações similares (até 1 ano), mídia/sites, tabelas oficiais, cotação direta com fornecedores
+- Obras e serviços de engenharia (§2º): SICRO (DNIT, obras rodoviárias) e SINAPI (Caixa/IBGE, demais obras); em MG também tabela referencial SETOP/SEINFRA
+- MG: Resolução SEPLAG 102/2022 (pesquisa de preços – bens e serviços em geral) · Res. SEPLAG 34/2023 (cotação eletrônica; dispensa art. 75 I/II: pesquisa junto com a seleção do fornecedor, art. 10) · Res. Conj. SEPLAG/CGE 9.754/2017 (TIC) · módulo de pesquisa de preços do Portal de Compras/SIAD (preços praticados no Estado)
