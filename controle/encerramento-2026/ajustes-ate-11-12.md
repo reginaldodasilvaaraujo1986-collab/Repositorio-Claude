@@ -21,3 +21,13 @@ Fontes do Tesouro (52.2, 60.2, 83.2): saldo não usado não passa para 2027 → 
 - Saldo sem nenhuma liquidação (exceto diárias): 49 · 2.251.292,69 (716 Ticket DER 650.000; 3899 PRF 52.01 622.080; 3693 SEMAD 39.53 330.760; 3965 117.252,60; 4039 109.898,10; 3964 91.500; 3898 74.940; 2165 55.800; 4037 37.600; 4348 25.211,67; materiais 30.xx de 28–29/09 ≈ 33 mil)
 - Com movimento: 35 · 2.355.671,68 (862 896.472,24; 718 888.743,20; 825 116.125,06; 886 74.890,33; 1804 69.989,63; 1339 62.577,26 …)
 - 39.26: 11 · 183,33 · resíduos ≤100: 2936 (2,93), 3278 (55,00)
+
+## Consolidado 95›04 em 02/12/2026 (todas as ações)
+| Ação | Empenhos | Saldo |
+|---|---|---|
+| 4374 Policiamento Especializado | 290 | 4.895.415,51 |
+| 4365 Policiamento Ostensivo Geral | 14 | 183.146,11 |
+| 4366 Estruturação e Modernização (emenda 10·8) | 7 | 61.220,91 (nada liquidado) |
+| 2060 Assistência à Saúde (fonte 60.2) | 6 | 7.698,32 |
+| **Total** | **317** | **5.147.480,85** |
+2060: materiais 2456–2460 de 14/08 (6.358,72) sem liquidação há >100 dias → entrega? senão ANULAR (60.2 Tesouro) · 318 Simpress 39.19 1.339,60 (contrato) 
