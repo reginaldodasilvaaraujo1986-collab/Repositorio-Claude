@@ -178,6 +178,13 @@ Regras:
 - Anexo B (15 contas da dívida de curto/longo prazo + 6.3.8.1 RPNP): pedir 99›05 de cada conta em 30/11 + balancete 99›03 + Módulo Contábil. O CPE não empenha folha de pessoal (informado pelo usuário em 26/11/2026) → 2.1.1.1.1.01.01, 2.1.1.2.1.01, 2.1.1.4.1, 2.1.8.8.1.02 e 2.1.8.8.1.16 entram com 0,00. 2.1.1.1.1.02.02 (terceirizado/estagiário) conferir — o CPE paga estagiários 39.52
 - Convênios: recursos depositados em nov/dez sem aplicação → informar à DF/4 a destinação (corrente/capital)
 
+Informativo 11/2026-DF (nov/2026, controle/Informativo-11-2026-DF-Encerramento.pdf) — resume a Instrução e o Memorando e ACRESCENTA:
+- 29/12 até 12h: além das OPs, RECOLHIMENTO DE IRRF (DAE) e pagamentos de convênios de entrada (Sigcon-MG). OPs sem assinatura digital não transmitidas até 29/12 são canceladas automaticamente; todo documento da execução 2026 precisa de assinatura digital dentro de 2026
+- 22/12: compras com recursos de convênios via DAL · 30/12: comprovação de adiantamentos e registro de convênios de saída no Sigcon-MG · 31/12: encerramento/rescisão de contratos no Portal de Compras e registros de convênios no Sigcon-MG
+- Diárias/adiantamentos não anulados até 31/12 → cancelamento automático · RPNP ≤ R$ 100 vedado, salvo despesa constitucional ou deliberação do COFIN · recebimento provisório pendente de liquidação: cancelar até 31/12
+- RPNP 2026 não liquidado até 30/04/2027 é cancelado, salvo justificativa robusta; restabelecimento excepcional até 21/06/2027 com relatório fundamentado
+- RCC de DEZEMBRO: enviar até 20/01/2027, com notas explicativas, inconformidades remanescentes e ações corretivas
+
 Memorando nº 600.522.2/2026-EMPM (23/11/2026, controle/Memorando-600.522.2-2026-EMPM.pdf):
 - Fontes do Tesouro (10.1, 15.0, 45.1, 48.0, 52.2, 60.1, 60.2, 82.1, 83.2): comunicar cotas ociosas ao gestor até 11/12; gestor empenha até 15/12; PM6 recolhe/anula a partir de 16/12. Sobra de 52.2, 60.2 e 83.2 NÃO passa para 2027
 - Convênios/emendas/fundos/TDCO (fontes 10.3, 10.4, 10.8, 15.1, 24.1, 57.1, 68.1, 69.1, 70.1, 73.1, 80.1, 95.1, 97.1, 98.1): executar até 31/12/2026; o não usado pode ir para 2027 só se o instrumento estiver vigente (convênio PRF termina 05/01/2027). A fonte 98.1 (drones) está nesse grupo
