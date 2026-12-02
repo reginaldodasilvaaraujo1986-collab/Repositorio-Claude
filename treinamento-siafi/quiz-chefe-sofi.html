@@ -1,0 +1,271 @@
+<title>Chefe da SOFi · 130 questões</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+/* Layout: coluna única de leitura (máx. 640px): placar e filtros no topo, um cartão de questão por vez, botões grandes no fim. Paleta "papel de empenho": azul-tinta institucional sobre papel levemente azulado. */
+:root{
+  --bg:#f3f5f8; --card:#ffffff; --ink:#15202e; --ink2:#5a6778; --line:#d6dde6;
+  --accent:#1f4f8a; --accent-soft:#e4ecf6; --ok:#1d7a4a; --ok-soft:#e3f3ea; --bad:#b3362f; --bad-soft:#f8e5e3;
+  --sans:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f141b; --card:#171e28; --ink:#e6ecf3; --ink2:#9aa8b8; --line:#2a3544;
+  --accent:#7fb0ea; --accent-soft:#1c2c40; --ok:#5cc98d; --ok-soft:#15291f; --bad:#f08a82; --bad-soft:#341a19; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f141b; --card:#171e28; --ink:#e6ecf3; --ink2:#9aa8b8; --line:#2a3544;
+  --accent:#7fb0ea; --accent-soft:#1c2c40; --ok:#5cc98d; --ok-soft:#15291f; --bad:#f08a82; --bad-soft:#341a19; color-scheme:dark}
+html,body{background:var(--bg);color:var(--ink)}
+body{font-family:var(--sans);font-size:17px;line-height:1.5}
+.wrap{max-width:640px;margin:0 auto;padding-block:10px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:14px}
+h1{font-size:22px;margin:0;line-height:1.2;text-wrap:balance}
+.sub{margin:2px 0 0;color:var(--ink2);font-size:14px}
+.score{display:flex;flex-wrap:wrap;gap:8px}
+.pill{font-family:var(--mono);font-size:13px;font-variant-numeric:tabular-nums;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 10px}
+.pill b{font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:inherit;font-size:15px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 14px;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.meta{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2)}
+.q{font-size:19px;font-weight:700;margin:0;text-wrap:balance}
+.dot{display:flex;flex-wrap:wrap;gap:6px}
+.dot span{display:flex;flex-direction:column;align-items:center;min-width:58px;max-width:104px;padding:5px 6px;border:1px solid var(--line);border-radius:8px;background:var(--bg);text-align:center}
+.dot i{font-style:normal;font-size:10.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--ink2)}
+.dot b{font-family:var(--mono);font-size:16px;font-weight:600}
+.dot em{font-style:normal;font-size:10.5px;line-height:1.15;color:var(--ink2)}
+.dot span.ask{border:2px solid var(--accent);background:var(--accent-soft)}
+.dot span.ask i{color:var(--accent);font-weight:700}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opts button{font:inherit;text-align:left;display:flex;gap:12px;align-items:center;min-height:52px;padding:10px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer}
+.opts button .k{font-family:var(--mono);font-weight:600;width:26px;height:26px;flex:none;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);font-size:13px}
+.opts button .t{min-width:0;overflow-wrap:anywhere}
+.opts button.sel{border-color:var(--accent);background:var(--accent-soft)}
+.opts button.right{border-color:var(--ok);background:var(--ok-soft)}
+.opts button.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opts button:disabled{cursor:default}
+code,.num{font-family:var(--mono)}
+.fb{border-radius:10px;padding:10px 14px;font-size:16px}
+.fb.ok{background:var(--ok-soft);border:1px solid var(--ok)}
+.fb.no{background:var(--bad-soft);border:1px solid var(--bad)}
+.actions{display:flex;gap:10px;flex-wrap:wrap}
+.actions button{font:inherit;font-weight:700;font-size:16px;min-height:50px;padding:0 18px;border-radius:10px;cursor:pointer;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+.actions .main{flex:1 1 180px;background:var(--accent);border-color:var(--accent);color:var(--card)}
+.actions button:disabled{opacity:.45;cursor:default}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.done{text-align:center;padding:24px 8px}
+.done p{margin:6px 0;color:var(--ink2)}
+.tip{font-size:13px;color:var(--ink2);margin:0}
+</style>
+
+<div class="wrap">
+  <section class="card" id="card"></section>
+  <div class="actions">
+    <button type="button" class="main" id="btnMain">Corrigir</button>
+    <button type="button" id="btnReset">Recomeçar</button>
+  </div>
+  <div class="score" id="score" aria-live="polite"></div>
+  <p class="sub" style="margin:4px 0 0"><b>Tópicos</b></p>
+  <div class="chips" id="chips" role="group" aria-label="Filtrar por tópico"></div>
+  <header>
+    <h1 style="font-size:15px">Chefe da SOFi · 130 questões</h1>
+    <p class="sub">UO 1251 · UE 1250057 · dotação · operar o sistema · contas e fluxo · normas e prazos · ler o auxiliar · legislação · fechamento</p>
+  </header>
+  <p class="tip">Errou, a questão volta no fim da fila. Acertou 2 vezes seguidas, ela fica dominada e sai da fila. O progresso fica salvo neste navegador.</p>
+</div>
+
+<script>
+var LBL=["UO","Função","Subfunção","Programa","Ação","Subação","Categoria","Grupo","Modalidade","Elemento","Item","Fonte","IPU","IPE"];
+var SIG={0:{"1251":"PMMG"},1:{"06":"Segurança Pública"},2:{"181":"Policiamento"},3:{"137":"Polícia Ostensiva"},4:{"4374":"Policiamento Especializado","4366":"Estruturação e Modernização"},5:{"0001":"subatividade"},6:{"3":"corrente"},7:{"3":"outras desp. correntes"},8:{"90":"aplicação direta"},9:{"37":"locação de mão de obra","39":"serviços PJ"},10:{"01":"limpeza","21":"manutenção","43":"frota"},11:{"73":"PRF","10":"ordinários"},12:{"1":"execução direta","8":"emenda parlamentar"},13:{"0":"não estratégico","1":"projeto estratégico"}};
+var LIM=["1251","06","181","137","4374","0001","3","3","90","37","01","73","1","0"];
+var BSC=["1251","06","181","137","4366","0001","3","3","90","39","21","10","8","1"];
+var TIC=["1251","06","181","137","4374","0001","3","3","90","39","43","73","1","0"];
+function dot(v,ask){return '<div class="dot">'+v.map(function(x,i){var s=(SIG[i]||{})[x]||"";var hide=i===ask;return '<span'+(hide?' class="ask"':'')+'><i>'+LBL[i]+'</i><b>'+x+'</b>'+(hide?'<em>?</em>':(s?'<em>'+s+'</em>':''))+'</span>';}).join("")+'</div>';}
+// t: tópico · d: dotação (linha, campo) · q: pergunta · o: opções (1ª certa) · e: explicação
+var Q=[
+ {t:"1 · Dotação",q:"Alguém pergunta: <b>“quanto temos no elemento 30?”</b> Elemento 30 é…",o:["Material de consumo","Serviços de terceiros PJ","Locação de mão de obra","Diárias"],e:"<b>30 = material de consumo</b> (papel, toner, peças, material de limpeza)."},
+ {t:"1 · Dotação",d:[LIM,9],q:"“Quanto temos para <b>limpeza</b>?” Você olha qual elemento.item?",o:["37.01 – limpeza e conservação","39.21 – manutenção","30.22 – material de limpeza","39.43 – frota"],e:"Contrato de limpeza (Tática, Master Clean) = <b>37.01</b> (mão de obra cedida)."},
+ {t:"1 · Dotação",d:[TIC,10],q:"“Quanto temos para <b>manutenção das viaturas</b> (Ticket)?” Elemento.item:",o:["39.43","39.21","30.39","37.01"],e:"Ticket = <b>39.43</b> manutenção de frota."},
+ {t:"1 · Dotação",q:"Contrato de <b>manutenção de equipamentos</b> (elevador, câmeras, usina fotovoltaica):",o:["39.21","39.19","39.43","39.22"],e:"<b>39.21</b> manutenção · 39.22 plataforma elevatória."},
+ {t:"1 · Dotação",q:"Contrato de <b>reprografia / impressoras</b> (Simpress):",o:["39.19 – locação de máquinas e equipamentos","39.21 – manutenção","30.16 – material de expediente","40.04 – internet"],e:"<b>39.19</b>."},
+ {t:"1 · Dotação",q:"Compra de <b>monitor de computador</b> (material permanente):",o:["4490.52 – equipamentos e material permanente","3390.30 – material de consumo","3390.39 – serviços PJ","3390.40 – TIC"],e:"Bem durável vai para o patrimônio = <b>capital 4490.52</b>."},
+ {t:"1 · Dotação",q:"Compra de <b>toner e papel</b>:",o:["3390.30","4490.52","3390.39","3390.37"],e:"Material que se gasta = <b>3390.30</b>."},
+ {t:"1 · Dotação",q:"<b>Internet</b> das unidades:",o:["3390.40.04 (TIC)","3390.39.19","3390.30","3390.39.21"],e:"Elemento <b>40</b> = serviços de TIC."},
+ {t:"1 · Dotação",q:"<b>Diária</b> de militar:",o:["3390.15.01","3390.30","3390.39.55","3390.37.01"],e:"<b>15.01</b> diárias militar."},
+ {t:"1 · Dotação",q:"<b>Estagiários</b> (AGIEL) e <b>eventos</b>:",o:["39.52 e 39.55","39.55 e 39.52","37.01 e 39.55","39.52 e 39.26"],e:"39.52 estagiários · 39.55 eventos."},
+ {t:"1 · Dotação",q:"Fatura de <b>água</b> e de <b>energia</b>:",o:["39.13 e 39.12","39.12 e 39.13","39.21 e 39.12","39.13 e 39.26"],e:"Água 39.13 · energia 39.12 (juros de atraso = 39.26)."},
+ {t:"1 · Dotação",d:[LIM,1],q:"Na dotação, o que significa a <b>função 06</b>?",o:["Segurança Pública","Saúde","Educação","Administração"],e:"Função 06 · subfunção 181 Policiamento · programa 137 Polícia Ostensiva."},
+ {t:"1 · Dotação",d:[LIM,4],q:"Qual é a <b>ação</b> do CPE?",o:["4374 – Policiamento Especializado","4365 – Ostensivo Geral","4366 – Estruturação e Modernização","2061 – Educação Profissional"],e:"Quase tudo do CPE roda na <b>4374</b>."},
+ {t:"1 · Dotação",q:"Natureza <b>3390</b> × <b>4490</b>:",o:["3390 custeio (corrente) · 4490 capital (investimento)","3390 capital · 4490 custeio","3390 pessoal · 4490 custeio","Os dois são custeio"],e:"1º dígito: 3 corrente · 4 capital."},
+ {t:"1 · Dotação",d:[TIC,11],q:"Dinheiro da <b>PRF</b> (BPMRv) é qual fonte?",o:["73","52","83","60"],e:"73 PRF · 52 SEMAD · 83 DER · 60 diretamente arrecadados · 10 ordinários."},
+ {t:"1 · Dotação",q:"Dinheiro da <b>SEMAD</b> (ambiental/MAmb) é qual fonte?",o:["52","73","83","10"],e:"<b>52</b> taxa de fiscalização ambiental."},
+ {t:"1 · Dotação",q:"Dinheiro do <b>DER</b> (multas de trânsito) é qual fonte?",o:["83","73","52","60"],e:"<b>83</b> FUNTRANS/DER (paga água e energia)."},
+ {t:"1 · Dotação",q:"IPU <b>1</b> (PRF) e IPU <b>2</b> (SEMAD, fonte 60):",o:["1 execução direta · 2 recebido de outra UO","1 emenda · 2 direta","1 outra UO · 2 emenda","1 capital · 2 custeio"],e:"IPU 8 = emenda parlamentar (BSC)."},
+ {t:"1 · Dotação",d:[BSC,12],q:"Dotação da BSC termina em <b>10 · 8 · 1</b>. Isso é…",o:["Fonte 10 · IPU 8 emenda · IPE 1 projeto estratégico","Fonte 10 · IPU 8 direta · IPE 1 não estratégico","Item 10 · elemento 8 · fonte 1","Ação 10 · fonte 8 · IPU 1"],e:"BSC: ação 4366 · 339039.21 · 10·8·1."},
+ {t:"1 · Dotação",q:"Leia a linha: <code>4374 · 339039 · 43 · 52 · 2 · 0</code>",o:["Ticket do MAmb (SEMAD)","Ticket do BPMRv (PRF)","Limpeza PRF","Diárias SEMAD"],e:"39.43 + fonte 52 = Ticket SEMAD (empenho 718)."},
+ {t:"2 · Operar o sistema",q:"Sua <b>UO</b> e sua <b>UE</b>:",o:["UO 1251 (PMMG) · UE 1250057 (CPE)","UO 1250057 · UE 1251","UO 1251 · UE 1250058","UO 1250002 · UE 1250057"],e:"1250058 = CPE MAMB · 1250002 = DF · 1250005 = DRH."},
+ {t:"2 · Operar o sistema",q:"Empenho da <b>Ticket do MAmb</b> (SEMAD):",o:["718","862","863","886"],e:"<b>718</b> Ticket SEMAD · 862 Ticket PRF · 863 Tática · 886 Master Clean."},
+ {t:"2 · Operar o sistema",q:"Empenho da <b>Ticket do BPMRv</b> (PRF):",o:["862","718","886","1080"],e:"<b>862</b> Ticket PRF."},
+ {t:"2 · Operar o sistema",q:"Empenhos da <b>limpeza</b> (PRF):",o:["863 Tática e 886 Master Clean","718 e 862","1080 e 1323","862 e 863"],e:"Limpeza 37.01: <b>863</b> e <b>886</b>."},
+ {t:"2 · Operar o sistema",q:"Empenho da <b>água COPASA</b> (DER):",o:["1080","1323","718","886"],e:"COPASA = <b>1080</b> · elevadores Milênio = 1323."},
+ {t:"2 · Operar o sistema",q:"Para <b>fazer o empenho</b> na tela preta:",o:["51 › 01","51 › 04","71","95 › 02"],e:"51 › 01 empenho · 51 › 04 liquidação · 51 › 05 anula liquidação · 71 pagamento."},
+ {t:"2 · Operar o sistema",q:"Para <b>liquidar</b>:",o:["51 › 04","51 › 01","51 › 05","96 › 09"],e:"51 › 04."},
+ {t:"2 · Operar o sistema",q:"Para <b>pagar</b> (OP e guias):",o:["71","51 › 04","95","96"],e:"71: OP por credor e guias por código de barras."},
+ {t:"2 · Operar o sistema",q:"Para <b>consultar</b> um empenho (saldo, liquidado):",o:["95 › 02","96 › 09","51 › 01","71"],e:"95 = consultas da despesa (02 resumo · 01 extrato · 04 emitidos)."},
+ {t:"2 · Operar o sistema",q:"Para ver <b>quanto dinheiro tem na conta</b> de uma fonte:",o:["96 › 09","95 › 02","95 › 03","51 › 04"],e:"96 = movimentação financeira (09 saldo de conta banco/interna)."},
+ {t:"2 · Operar o sistema",q:"Empenho na fonte <b>52 (SEMAD)</b>: unidade financiadora…",o:["2091","4031","4381","9210809"],e:"52 → 2091 · 60 → 4031 · 83 → 4381."},
+ {t:"2 · Operar o sistema",q:"Empenho na fonte <b>73 (PRF)</b>: o que o sistema pede a mais?",o:["Convênio de entrada tipo 11 nº 9210809","Unidade financiadora 2091","Código 6190","Nada"],e:"PRF: janela Contrato/Convênio → entrada tipo 11 nº 9210809 → Enter → PF6."},
+ {t:"2 · Operar o sistema",q:"Na OP, o título bancário do <b>credor</b> e o das <b>guias de retenção</b>:",o:["Empenho · Retenção","Retenção · Empenho","Guia · Fatura","Empenho · Empenho"],e:"Credor = Empenho · guia de INSS/ISS = Retenção."},
+ {t:"2 · Operar o sistema",q:"Na nota da Ticket, os códigos do <b>IRRF</b>:",o:["6190 serviço (4,8%) e 6147 peça (1,2%)","6147 serviço e 6190 peça","2091 e 4031","Não tem IRRF"],e:"Na OP: OP 1 com o IRRF de serviço e OP 2 com o de peça, uma linha por oficina na tela da DIRF."},
+ {t:"2 · Operar o sistema",q:"<b>GMIFP</b> é formado por…",o:["3900 + fonte + IPU (ex.: 3900731 PRF)","UO + UE","Elemento + item","Banco + agência"],e:"SEMAD 3900522 · PRF 3900731 · DER 3900832 · fonte 60 3900602."},
+ {t:"2 · Operar o sistema",q:"A conta <b>BB 22.085-X</b> é de qual fonte?",o:["73 PRF","52 SEMAD","83 DER","60 PMMG"],e:"PRF é a única em banco real (001). As outras são contas internas 999."},
+ {t:"2 · Operar o sistema",q:"Conta interna <b>999 · 900158-6</b> é de qual fonte?",o:["52 SEMAD","83 DER","60 PMMG","73 PRF"],e:"900158-6 SEMAD · 900673-4 DER · 900795-5 fonte 60."},
+ {t:"2 · Operar o sistema",q:"Tela preta: <b>PF3</b>, <b>PF9</b> e <b>PF6</b> fazem…",o:["Volta · Menu principal · Seleciona","Seleciona · Volta · Fim","Menu · Seleciona · Volta","Fim · Volta · Menu"],e:"PF7/PF8 trocam de página."},
+ {t:"2 · Operar o sistema",q:"Quem manda <b>dinheiro</b> e quem manda <b>cota/crédito</b>?",o:["DF (1250002) dinheiro · PM6 crédito/cota (diárias: DRH 1250005)","PM6 dinheiro · DF cota","DRH dinheiro · DF cota","Tudo pela DF"],e:"Pedido de repasse financeiro → DF · crédito/cota → PM6."},
+ {t:"2 · Operar o sistema",q:"Histórico do empenho começa com…",o:["EMPENHO REGISTRADO REFERENTE A AQUISIÇÃO DE [objeto]; CONFORME PROCESSO DE COMPRA [nº]/2026, DESTE CPE…","PAGAMENTO DE…","LIQUIDAÇÃO DA NOTA…","Qualquer texto livre"],e:"Termine com a origem do recurso (ex.: convênio PMMG x DPRF, fte 73.10)."},
+ {t:"3 · Contas e fluxo",q:"Chegou a <b>especificação</b> para empenhar. Para saber se há <b>orçamento</b>, olho…",o:["6.2.2.1.1 – Crédito disponível","2.1.3.1.1.01 – Fornecedores e contas a pagar","6.2.2.1.3.04 – Crédito empenhado liquidado pago","1.1.1.1.2.01.02 – Contas de movimentação interna"],e:"Primeiro o crédito: 6.2.2.1.1 – Crédito disponível."},
+ {t:"3 · Contas e fluxo",q:"Tem crédito. Agora, para saber se a cota foi <b>liberada para empenhar</b>, olho…",o:["9.9.8.0.2.03.01 – Cota a empenhar – GMIFP","6.2.2.1.3.01 – Crédito empenhado a liquidar","2.1.8.8.1.88 – ISS retido","1.1.1.1.1.02 – Bancos conta movimento"],e:"Empenho só passa com crédito <b>e</b> cota."},
+ {t:"3 · Contas e fluxo",q:"O item é controlado (ex.: 39.19) e não aparece na cota .01. Onde olho?",o:["9.9.8.0.2.03.02 – Cota a empenhar – elemento/item","6.2.2.1.1 – Crédito disponível","6.2.2.1.3.03 – Crédito empenhado liquidado a pagar","1.1.1.1.2.02.01.01.01 – Cota financeira a utilizar"],e:"Itens controlados têm a cota por elemento/item."},
+ {t:"3 · Contas e fluxo",q:"Fiz o empenho. Onde o valor fica <b>esperando a nota</b>?",o:["6.2.2.1.3.01 – Crédito empenhado a liquidar","6.2.2.1.3.03 – Crédito empenhado liquidado a pagar","6.2.2.1.3.04 – Crédito empenhado liquidado pago","2.1.3.1.1.01 – Fornecedores e contas a pagar"],e:"Empenhado e ainda não liquidado."},
+ {t:"3 · Contas e fluxo",q:"Liquidei a nota. O que a empresa vai receber vira dívida em…",o:["2.1.3.1.1.01 – Fornecedores e contas a pagar","6.2.2.1.3.01 – Crédito empenhado a liquidar","6.2.2.1.1 – Crédito disponível","9.9.8.0.2.03.01 – Cota a empenhar – GMIFP"],e:"A liquidação cria a dívida com o credor."},
+ {t:"3 · Contas e fluxo",q:"E no orçamento, depois da liquidação, o valor passa para…",o:["6.2.2.1.3.03 – Crédito empenhado liquidado a pagar","6.2.2.1.3.04 – Crédito empenhado liquidado pago","6.2.2.1.3.01 – Crédito empenhado a liquidar","6.2.2.1.1 – Crédito disponível"],e:"Empenhado a liquidar → liquidado a pagar."},
+ {t:"3 · Contas e fluxo",q:"Depois da <b>OP</b>, o orçamento mostra o valor em…",o:["6.2.2.1.3.04 – Crédito empenhado liquidado pago","6.2.2.1.3.03 – Crédito empenhado liquidado a pagar","6.2.2.1.3.01 – Crédito empenhado a liquidar","9.9.8.0.2.03.01 – Cota a empenhar – GMIFP"],e:"Liquidado a pagar → pago."},
+ {t:"3 · Contas e fluxo",q:"O INSS 11% da limpeza, retido na liquidação, fica em…",o:["2.1.8.8.1.03 – INSS retido","2.1.8.8.1.88 – ISS retido","2.1.8.8.1.01 – IRRF retido","2.1.3.1.1.01 – Fornecedores e contas a pagar"],e:"Até a guia (vence dia 20)."},
+ {t:"3 · Contas e fluxo",q:"O ISS retido das prefeituras fica em…",o:["2.1.8.8.1.88 – ISS retido","2.1.8.8.1.03 – INSS retido","2.1.8.8.1.01 – IRRF retido","2.1.3.1.1.01 – Fornecedores e contas a pagar"],e:"Uma linha por prefeitura e fonte."},
+ {t:"3 · Contas e fluxo",q:"O IRRF retido na OP passa por…",o:["2.1.8.8.1.01 – IRRF retido","2.1.8.8.1.88 – ISS retido","2.1.8.8.1.03 – INSS retido","1.1.1.1.2.02.01.01.01 – Cota financeira a utilizar"],e:"Credor Estado de MG. Em fonte vinculada (52, 60, 73, 83) recolhe-se por DAE (Imposto de Renda Retido na Fonte – Outros)."},
+ {t:"3 · Contas e fluxo",q:"Onde vejo o dinheiro da <b>PRF</b> no módulo contábil?",o:["1.1.1.1.1.02 – Bancos conta movimento","1.1.1.1.2.01.02 – Contas de movimentação interna","1.1.1.1.2.02.01.01.01 – Cota financeira a utilizar","6.2.2.1.1 – Crédito disponível"],e:"Conta BB 22.085-X."},
+ {t:"3 · Contas e fluxo",q:"Onde vejo o dinheiro da <b>SEMAD, fonte 60 e DER</b>?",o:["1.1.1.1.2.01.02 – Contas de movimentação interna","1.1.1.1.1.02 – Bancos conta movimento","1.1.1.1.2.02.01.01.01 – Cota financeira a utilizar","9.9.8.0.2.03.01 – Cota a empenhar – GMIFP"],e:"Contas internas 999."},
+ {t:"3 · Contas e fluxo",q:"Dinheiro da <b>fonte 10</b> (Tesouro) aparece em…",o:["1.1.1.1.2.02.01.01.01 – Cota financeira a utilizar","1.1.1.1.2.01.02 – Contas de movimentação interna","1.1.1.1.1.02 – Bancos conta movimento","6.2.2.1.1 – Crédito disponível"],e:"Cota financeira escritural, por GMIFP/elemento-item."},
+ {t:"3 · Contas e fluxo",q:"A DF diz que <b>mandou dinheiro</b> da SEMAD. Confirmo em…",o:["96 › 09 ou 1.1.1.1.2.01.02 – Contas de movimentação interna (Extrato: entra a D)","6.2.2.1.1 – Crédito disponível","9.9.8.0.2.03.01 – Cota a empenhar – GMIFP","2.1.3.1.1.01 – Fornecedores e contas a pagar"],e:"Repasse financeiro entra a D na conta interna."},
+ {t:"3 · Contas e fluxo",q:"A PM6 diz que <b>mandou cota</b>. Confirmo em…",o:["9.9.8.0.2.03.01 – Cota a empenhar – GMIFP (Extrato: entra a D)","1.1.1.1.2.01.02 – Contas de movimentação interna","1.1.1.1.1.02 – Bancos conta movimento","6.2.2.1.3.04 – Crédito empenhado liquidado pago"],e:"Repasse de cota orçamentária entra a D na cota e a C no crédito."},
+ {t:"3 · Contas e fluxo",q:"Quero saber <b>o que falta pagar</b> e para quem (por credor):",o:["2.1.3.1.1.01 – Fornecedores e contas a pagar","6.2.2.1.3.01 – Crédito empenhado a liquidar","6.2.2.1.1 – Crédito disponível","9.9.8.0.2.03.01 – Cota a empenhar – GMIFP"],e:"Auxiliar = ano + CNPJ/CPF."},
+ {t:"3 · Contas e fluxo",q:"Quero saber <b>quanto falta liquidar</b> de cada despesa (saldo de empenhos):",o:["6.2.2.1.3.01 – Crédito empenhado a liquidar","6.2.2.1.3.04 – Crédito empenhado liquidado pago","2.1.3.1.1.01 – Fornecedores e contas a pagar","6.2.2.1.1 – Crédito disponível"],e:"Abre por dotação até o item."},
+ {t:"3 · Contas e fluxo",q:"Quero saber <b>quanto já foi pago no ano</b> por item e fonte:",o:["6.2.2.1.3.04 – Crédito empenhado liquidado pago","6.2.2.1.3.03 – Crédito empenhado liquidado a pagar","2.1.3.1.1.01 – Fornecedores e contas a pagar","1.1.1.1.2.01.02 – Contas de movimentação interna"],e:"Bom para relatórios e percentuais."},
+ {t:"3 · Contas e fluxo",q:"Num extrato, para ver <b>de qual empenho</b> veio o movimento, clico em…",o:["Detalhes","Lanc","Saldo mensal","Exportar"],e:"Lanc mostra as contas lançadas (LCPs)."},
+ {t:"3 · Contas e fluxo",q:"Conta <b>devedora</b> (ex.: dinheiro, cota) aumenta com… e conta <b>credora</b> (ex.: Fornecedores, retenções) aumenta com…",o:["D · C","C · D","D · D","C · C"],e:"A letra do tipo de saldo é a que aumenta."},
+ {t:"4 · Normas e prazos",q:"<b>INSS</b> retido (cessão de mão de obra) vence…",o:["Dia 20 do mês seguinte à competência","Dia 10","No fim do ano","Junto com a OP"],e:"Ex.: competência 10/2026 → 20/11/2026."},
+ {t:"4 · Normas e prazos",q:"<b>ISS</b> retido vence…",o:["Conforme a lei de cada prefeitura (normalmente mês seguinte)","Sempre dia 20","Dia 31/12","Não vence"],e:"Atraso gera multa/juros (39.26)."},
+ {t:"4 · Normas e prazos",q:"O ISS de conserto de veículo (item 14.01 da LC 116/2003) é devido…",o:["No município da oficina","Em BH","Na sede da Ticket","À União"],e:"Por isso cada nota tem uma prefeitura."},
+ {t:"4 · Normas e prazos",q:"Quem retém o ISS quando a nota diz <b>“retido pelo tomador”</b>?",o:["A PMMG (e paga a guia à prefeitura)","A oficina","A Ticket","A Receita Federal"],e:"No RAD: 'Responsável ISSQN: TOMADOR'."},
+ {t:"4 · Normas e prazos",q:"SIAFI: quantas <b>prefeituras de ISS</b> por liquidação?",o:["No máximo 5","3","10","Sem limite"],e:"Com mais, divide em 2 liquidações."},
+ {t:"4 · Normas e prazos",q:"Empenho <b>sem movimento por 90 dias</b>…",o:["É anulado (Dec. 37.924/96)","Vira RP","É reforçado","Nada"],e:"Por isso acompanhe os saldos."},
+ {t:"4 · Normas e prazos",q:"<b>Repasse financeiro</b> à DF é pedido…",o:["Depois da liquidação, por GMIFP (diárias: total com credor DIVERSOS)","Antes do empenho","Depois da OP","Só em dezembro"],e:"Nunca deixar vazios o nº do empenho e a data da liquidação."},
+ {t:"4 · Normas e prazos",q:"<b>IRRF</b> retido pela PMMG pertence a…",o:["Estado de MG (art. 157 da Constituição)","União","Prefeitura","Fornecedor"],e:"Não vai DARF à União. Em fonte vinculada, recolhe-se ao Tesouro Estadual por DAE."},
+ {t:"4 · Normas e prazos",q:"<b>ICMS</b> deduzido na nota da Ticket: por quê?",o:["Isenção nas vendas a órgãos do Estado, com o imposto abatido do preço (RICMS/MG)","Multa","Taxa da Ticket","Retenção da PMMG"],e:"Nada a recolher."},
+ {t:"4 · Normas e prazos",q:"Processo de despesa no SEI (<b>Informativo 10/2026-DF</b>): tipo de processo…",o:["Finanças: Execução Financeira da Despesa","Compras Públicas","Administração Geral","Gestão de Contratos"],e:"Com licitação: 'Iniciar processo relacionado' dentro do processo da compra."},
+ {t:"4 · Normas e prazos",q:"Norma que tornou o <b>SEI</b> obrigatório em MG e a que regula a <b>assinatura eletrônica</b>:",o:["Dec. 47.228/2017 e Dec. 47.222/2017","Lei 14.133/2021 e Dec. 37.924/96","IF 19/2016 e LC 116","Dec. 11.531/2023 e RICMS"],e:"A IF 19/2016-DF (processo em papel) foi adequada ao SEI pelo Informativo 10/2026."},
+ {t:"4 · Normas e prazos",q:"Contratações públicas (licitação, contratação direta) seguem…",o:["Lei 14.133/2021","Lei 8.666/93 apenas","Dec. 37.924/96","LC 116/2003"],e:"Citada no Informativo 10/2026-DF."},
+ {t:"5 · Ler o auxiliar",q:"No auxiliar da <b>9.9.8.0.2.03.01 – Cota a empenhar – GMIFP</b>, a ordem dos pedaços é…",o:["1 · UO · função/subfunção/programa · ação · 0001 · natureza · fonte · IPU · IPE","UO · ação · fonte · natureza · IPE · IPU","1 · UE · elemento · item · fonte","natureza · fonte · UO · ação"],e:"<code>1 | 1251 | 06 181 137 | 4374 | 0001 | 339039 | 73 | 1 | 0</code>"},
+ {t:"5 · Ler o auxiliar",q:"Na <b>6.2.2.1.1 – Crédito disponível</b> a natureza aparece com <b>4</b> dígitos (3390, 4490). Na <b>9.9.8.0.2.03.01 – Cota a empenhar</b>, com…",o:["6 dígitos: vai até o elemento (339039)","4 dígitos também","8 dígitos: até o item","2 dígitos"],e:"Crédito = só grupo (3390/4490). Cota .01 = até o elemento. Cota .02 = até o item (itens controlados)."},
+ {t:"5 · Ler o auxiliar",q:"Logo depois do <b>0001</b> aparece <code>3390…</code>. Isso é…",o:["Custeio (despesa corrente)","Capital (investimento)","Pessoal","Fonte"],e:"<b>33</b> = corrente/custeio · <b>44</b> = capital."},
+ {t:"5 · Ler o auxiliar",q:"Logo depois do <b>0001</b> aparece <code>4490…</code>. Isso é…",o:["Capital (investimento)","Custeio","Diárias","Fonte 44"],e:"4 = despesa de capital · 4 = investimentos · 90 = aplicação direta."},
+ {t:"5 · Ler o auxiliar",q:"Os 3 últimos dígitos <code>…73 1 0</code> são…",o:["Fonte 73 PRF · IPU 1 · IPE 0","Elemento 73 · item 1 · fonte 0","Ação 731 · IPE 0","Fonte 7 · item 31 · IPU 0"],e:"Fonte · IPU · IPE fecham sempre o auxiliar."},
+ {t:"5 · Ler o auxiliar",q:"Os 3 últimos dígitos <code>…52 2 0</code> são…",o:["Fonte 52 SEMAD · IPU 2 · IPE 0","Elemento 52 equipamentos · IPU 2","Fonte 5 · item 22","Fonte 52 · IPE 2 · IPU 0"],e:"SEMAD vem de outra UO → IPU 2."},
+ {t:"5 · Ler o auxiliar",q:"Leia: <code>…0001 <b>339015</b> 73 1 0</code>",o:["Diárias, fonte PRF","Material de consumo, PRF","Limpeza, PRF","Diárias, SEMAD"],e:"Elemento <b>15</b> = diárias."},
+ {t:"5 · Ler o auxiliar",q:"Leia: <code>…0001 <b>339037</b> 73 1 0</code>",o:["Limpeza (locação de mão de obra), PRF","Serviços PJ, PRF","Limpeza, SEMAD","Equipamentos, PRF"],e:"Elemento <b>37</b> = locação de mão de obra (Tática, Master Clean)."},
+ {t:"5 · Ler o auxiliar",q:"Leia: <code>…0001 <b>339039</b> 73 1 0</code>",o:["Serviços de terceiros PJ, PRF (Ticket, manutenção)","Diárias, PRF","TIC/internet, PRF","Material de consumo, PRF"],e:"Elemento <b>39</b> = serviços PJ."},
+ {t:"5 · Ler o auxiliar",q:"Leia: <code>…0001 <b>339040</b> 73 1 0</code>",o:["Serviços de TIC (internet), PRF","Serviços PJ, PRF","Equipamentos, PRF","Limpeza, PRF"],e:"Elemento <b>40</b> = TIC."},
+ {t:"5 · Ler o auxiliar",q:"Leia: <code>…0001 <b>339030</b> 73 1 0</code>",o:["Material de consumo, PRF","Serviços PJ, PRF","Diárias, PRF","Equipamentos, PRF"],e:"Elemento <b>30</b> = material de consumo."},
+ {t:"5 · Ler o auxiliar",q:"Leia: <code>…0001 <b>449052</b> 73 1 0</code>",o:["Equipamentos e material permanente (capital), PRF","Serviços PJ, PRF","Material de consumo, PRF","Equipamentos, SEMAD"],e:"<b>4490.52</b> = capital: scanners, kits, cones do BPMRv."},
+ {t:"5 · Ler o auxiliar",q:"Leia: <code>…0001 <b>339015</b> 52 2 0</code>",o:["Diárias, SEMAD","Diárias, PRF","Limpeza, SEMAD","Equipamentos, SEMAD"],e:"15 diárias · 52 SEMAD."},
+ {t:"5 · Ler o auxiliar",q:"Leia: <code>…0001 <b>339037</b> 52 2 0</code>",o:["Limpeza, SEMAD","Limpeza, PRF","Serviços PJ, SEMAD","Diárias, SEMAD"],e:"37 limpeza · 52 SEMAD."},
+ {t:"5 · Ler o auxiliar",q:"Um auxiliar começa com <code>1 1251 <b>10 302 135 2060</b>…</code>. Isso é…",o:["Ação 2060 Saúde (função 10, subfunção 302, programa 135)","Ação 4374 Policiamento Especializado","Fonte 10","Ação 4366 Estruturação"],e:"No CPE só aparece no 39.19 (Simpress) da saúde."},
+ {t:"5 · Ler o auxiliar",q:"Um auxiliar tem <code>…<b>06 181 137 4374</b>…</code>. Isso é…",o:["Segurança Pública · Policiamento · Polícia Ostensiva · ação 4374 Policiamento Especializado","Saúde · ação 4374","Educação · ação 4374","Fonte 06 · item 181"],e:"Quase todo o CPE roda na 4374."},
+ {t:"5 · Ler o auxiliar",q:"Crédito − cota .01 deu uma diferença pequena. Onde ela costuma estar?",o:["Na 9.9.8.0.2.03.02 – Cota a empenhar – elemento/item (itens controlados, ex. 39.19)","Na 1.1.1.1.1.02 – Bancos conta movimento","Na 2.1.3.1.1.01 – Fornecedores","É erro do sistema"],e:"Itens controlados (Anexo XIII do PARO) só executam na cota por item (.02)."},
+ {t:"5 · Ler o auxiliar",q:"Tem crédito <code>3390 73 1 0</code> e cota <code>339039 73 1 0</code>. Qual das duas trava o empenho de um serviço PJ da PRF?",o:["A que tiver menos: o empenho precisa de crédito E cota","Só o crédito","Só a cota","Nenhuma: só o financeiro"],e:"Empenho = crédito + cota. Pagamento = dinheiro (96 › 09)."},
+ {t:"6 · Legislação",q:"Os três <b>estágios da despesa</b> são…",o:["Empenho, liquidação e pagamento", "Licitação, empenho e pagamento", "Empenho, especificação e OP", "Crédito, cota e financeiro"],e:"Lei 4.320, art. 58 e seguintes · Dec. 37.924/96, art. 7º."},
+ {t:"6 · Legislação",q:"Empenho para despesa de <b>valor incerto</b> (ex.: juros/multa de ISS, água):",o:["Estimativo (art. 60 §2º)", "Ordinário", "Global (art. 60 §3º)", "Por adiantamento"],e:"Lei 4.320. Liquida-se guia a guia, sem deixar 'caixinha'."},
+ {t:"6 · Legislação",q:"Empenho para <b>contrato com parcelas mensais</b> (limpeza):",o:["Global (art. 60 §3º)", "Estimativo (art. 60 §2º)", "Ordinário", "Extraorçamentário"],e:"Lei 4.320, art. 60 §3º."},
+ {t:"6 · Legislação",q:"A <b>liquidação</b> exige…",o:["Dívida verificada: credor, valor e objeto comprovados (art. 63)", "Só o empenho", "Só a especificação no SIAD", "Dinheiro na conta"],e:"Lei 4.320, art. 63. Liquidar antes da guia existir é irregular."},
+ {t:"6 · Legislação",q:"<b>RPP</b> e <b>RPNP</b> são…",o:["RPP liquidado e não pago · RPNP não liquidado", "RPP não liquidado · RPNP liquidado", "Os dois liquidados", "Os dois pagos"],e:"Lei 4.320, art. 36."},
+ {t:"6 · Legislação",q:"<b>DEA</b> (despesa de 2026 sem empenho paga em 2027) consome…",o:["O orçamento de 2027", "O orçamento de 2026", "Nenhum orçamento", "Só o financeiro"],e:"Dec. 37.924/96, art. 36/36-A (alterado pelo Dec. 47.036/2016)."},
+ {t:"6 · Legislação",q:"<b>LRF, art. 42</b>: no último ano de mandato…",o:["Obrigação dos 2 últimos quadrimestres precisa de caixa para ser paga", "Não se pode empenhar", "Não há restos a pagar", "Diárias são proibidas"],e:"LC 101/2000."},
+ {t:"6 · Legislação",q:"Saldos de empenho <b>insubsistentes</b> devem ser anulados até…",o:["11/12", "31/12", "29/12", "15/01"],e:"Instrução Conjunta 01/2026 (Anexo A)."},
+ {t:"6 · Legislação",q:"Saldo de empenho de <b>diária ou adiantamento</b> em 31/12…",o:["Não vira RPNP: anula-se", "Vira RPNP", "Vira RPP", "Passa para 2027 automaticamente"],e:"Regra do encerramento."},
+ {t:"6 · Legislação",q:"Empenho com saldo de <b>até R$ 100,00</b>…",o:["Não é inscrito em RPNP", "Vira RPP", "Precisa de autorização da DF para anular", "Vira DEA"],e:"Instrução Conjunta 01/2026."},
+ {t:"6 · Legislação",q:"Contas que devem estar <b>zeradas</b> em 31/12:",o:["6.2.2.1.3.02 · 6.3.1.2 · 9.9.8.0.2.14", "2.1.3.1.1.01 · 2.1.8.8.1.88", "6.2.2.1.1 · 9.9.8.0.2.03.01", "1.1.1.1.1.02 · 1.1.1.1.2.01.02"],e:"Em liquidação, RPNP em liquidação e recebimento provisório pendente de OLP."},
+ {t:"6 · Legislação",q:"Último dia para <b>registrar OP</b> no ano:",o:["29/12 (transmissão até 12h)", "31/12", "15/12", "11/12"],e:"Só OPs assinadas digitalmente pelo Ordenador."},
+ {t:"6 · Legislação",q:"Dispensa por valor 2026 – <b>compras e serviços comuns</b> (art. 75, II):",o:["R$ 65.492,11", "R$ 130.984,20", "R$ 10.478,74", "R$ 50.000,00"],e:"Lei 14.133 · valores do Dec. federal 12.807/2025."},
+ {t:"6 · Legislação",q:"Dispensa por valor 2026 – <b>obras/engenharia e manutenção de veículos</b> (art. 75, I):",o:["R$ 130.984,20", "R$ 65.492,11", "R$ 10.478,74", "R$ 100.000,00"],e:"Somado no exercício por unidade gestora e ramo (§1º)."},
+ {t:"6 · Legislação",q:"Manutenção de veículos até <b>R$ 10.478,74</b>…",o:["Fica fora da soma do fracionamento (art. 75 §7º)", "É proibida", "Exige pregão", "Exige empenho global"],e:"Lei 14.133."},
+ {t:"6 · Legislação",q:"Artigo da Lei 14.133 sobre <b>ordem cronológica de pagamento</b>:",o:["Art. 141", "Art. 75", "Art. 63", "Art. 42"],e:"Lei 14.133/2021."},
+ {t:"6 · Legislação",q:"Quem é responsável pelo <b>ISS</b> quando a nota diz 'retido pelo tomador'?",o:["O tomador (PMMG) – LC 116/2003, art. 6º", "A oficina", "A Ticket", "A União"],e:"Retém na liquidação e recolhe à prefeitura."},
+ {t:"6 · Legislação",q:"<b>INSS 11%</b> na cessão de mão de obra – base legal:",o:["Lei 8.212/1991, art. 31", "LC 116/2003", "Lei 4.320, art. 63", "Lei 14.133, art. 141"],e:"IN RFB 2.110/2022. Conta 2.1.8.8.1.03."},
+ {t:"6 · Legislação",q:"<b>IRRF</b> sobre PJ (1,2% material / 4,8% serviço) – norma das alíquotas:",o:["IN RFB 1.234/2012 (Lei 9.430, art. 64)", "LC 116/2003", "Dec. 47.045/2016", "Dec. 37.924/96"],e:"Retido na OP; pertence ao Estado (STF, Tema 1130)."},
+ {t:"6 · Legislação",q:"Decreto mineiro de <b>viagem a serviço e diárias</b>:",o:["Dec. 47.045/2016 (alterado pelo 49.241/2026)", "Dec. 37.924/1996", "Dec. 49.312/2026", "Dec. 48.587/2023"],e:"49.241/2026 passou o cálculo da diária nacional para Ufemg."},
+ {t:"7 · Fechamento",q:"Até quando as <b>subcomissões</b> de encerramento tinham de ser nomeadas e publicadas em BI?",o:["19/11/2026", "30/11/2026", "11/12/2026", "15/01/2027"],e:"Instrução Conjunta 01/2026, item 2.1."},
+ {t:"7 · Fechamento",q:"Divisão mínima das subcomissões:",o:["Uma para os itens II e III (DAL) e outra para I, IV e V (DF/2)", "Uma só para tudo", "Uma por item (5)", "Uma para I e II e outra para III, IV e V"],e:"Item 2.1.1. A SOFi preside a de I, IV e V."},
+ {t:"7 · Fechamento",q:"Os itens <b>I, IV e V</b> tratam de…",o:["Caixa · Passivo e RPNP · Atos potenciais", "Almoxarifado · bens · imóveis", "Caixa · almoxarifado · bens", "Contratos · convênios · diárias"],e:"II almoxarifado e III bens ficam com a outra subcomissão."},
+ {t:"7 · Fechamento",q:"Mínimo de membros por subcomissão (Anexo D):",o:["3, nenhum de férias", "2", "5", "1 presidente apenas"],e:"Princípio da segregação de funções."},
+ {t:"7 · Fechamento",q:"Relatório conclusivo dos itens I, IV e V: prazo e data-base:",o:["Até 15/01/2027, saldos de 31/12/2026", "Até 31/12/2026, saldos de 30/11", "Até 06/01/2027, saldos de 15/12", "Até 30/04/2027, saldos de 31/12"],e:"Item 2.1.3. Antes, apuram-se os saldos de 30/11/2026."},
+ {t:"7 · Fechamento",q:"Para o levantamento da dívida, a Instrução manda usar principalmente…",o:["SIAFI 99 › 05 (contas correntes), balancete e extratos do Módulo Contábil", "95 › 04 apenas", "96 › 09 apenas", "Planilha da DF"],e:"Item 2.3. Dá para exportar o Módulo Contábil para Excel."},
+ {t:"7 · Fechamento",q:"A subsistência das <b>liquidações a pagar</b> é conferida no balancete de…",o:["Novembro", "Dezembro", "Outubro", "Janeiro de 2027"],e:"Item 2.5: corrigir o que não estiver regular antes do fechamento."},
+ {t:"7 · Fechamento",q:"Toda dívida escriturada nas contas de obrigações deve estar…",o:["Lastreada em documento hábil de comprovação", "Aprovada pela DF", "Paga até 31/12", "Empenhada em 2027"],e:"Item 2.4: conta número + nome + valor, conciliados com a documentação da SOFi."},
+ {t:"7 · Fechamento",q:"Último dia para <b>empenho, reforço e liquidação</b> em 2026:",o:["31/12/2026", "29/12/2026", "11/12/2026", "15/12/2026"],e:"Item 3.2. Última OP: 29/12 até 12h."},
+ {t:"7 · Fechamento",q:"Fontes do tesouro que podem pedir <b>manutenção de saldo</b> ao gestor até 11/12. Qual NÃO está na lista?",o:["73.1 (PRF)", "52.2 (SEMAD)", "60.2", "83.2 (DER)"],e:"Lista do item 3.3: 10.1, 52.2, 60.1, 60.2, 82.1 e 83.2. A 73.1 é de convênio."},
+ {t:"7 · Fechamento",q:"Saldo ocioso dessas fontes do tesouro sem justificativa, a partir de 15/12…",o:["É recolhido pelo gestor para remanejamento do EMPM", "Vira RPNP", "Passa para 2027", "Fica com a UE"],e:"Item 3.4. Sobra de 52.2, 60.2 e 83.2 não passa para 2027 (Memorando 600.522.2)."},
+ {t:"7 · Fechamento",q:"Sobra da fonte <b>73.1 (convênio PRF)</b> pode ir para 2027?",o:["Só se o instrumento estiver vigente", "Sempre", "Nunca", "Só com autorização da prefeitura"],e:"Memorando 600.522.2/2026-EMPM. O convênio PRF termina em 05/01/2027."},
+ {t:"7 · Fechamento",q:"Pedido de cota de convênio à PM6: prazos de <b>capital/viaturas</b> e de <b>custeio</b>:",o:["30/11 e 04/12", "04/12 e 30/11", "11/12 e 15/12", "31/12 e 31/12"],e:"Memorando 600.522.2. Custeio só se houver condição de empenho em 2026."},
+ {t:"7 · Fechamento",q:"Despesa já concluída (serviço prestado, nota em mãos) deve…",o:["Ser liquidada logo, para inscrever em RP processado", "Esperar 2027", "Virar DEA", "Ser anulada"],e:"Item 3.7."},
+ {t:"7 · Fechamento",q:"Obrigações previsíveis (água, luz, limpeza) sem empenho suficiente passam para 2027 como…",o:["DEA, consumindo o orçamento de 2027", "RPNP", "RPP", "Nada: pagam-se normalmente"],e:"Itens 3.8 e 3.10: pedir crédito complementar ao gestor até 11/12."},
+ {t:"7 · Fechamento",q:"RPNP inscritos em 2026 podem ser liquidados até…",o:["30/04/2027", "31/12/2027", "15/01/2027", "31/03/2027"],e:"Depois podem ser cancelados."},
+ {t:"7 · Fechamento",q:"Quem certifica e cancela saldos insubsistentes de RPNP?",o:["O chefe da SOFi, com aquiescência do gestor", "A DF2", "O almoxarife", "O P/4"],e:"Instrução Conjunta 01/2026."},
+ {t:"7 · Fechamento",q:"O convênio PRF (nº 9210809) aparece no <b>Anexo C</b> em…",o:["Atos potenciais ativos – direitos conveniados (7.1.1.2.1 / 8.1.1.2.1)", "Contratos de serviço – a executar", "Fornecedores e contas a pagar", "Garantias recebidas"],e:"Anexo C: lado ativo do controle de atos potenciais."},
+ {t:"7 · Fechamento",q:"O <b>Anexo H</b> é…",o:["Termo de conciliação SIAFI × SIAD (estoques, bens móveis e imóveis)", "Cronograma de atividades", "Contas da dívida de curto prazo", "Modelo de inventário de imóveis"],e:"Assinado por almoxarife, chefe da SOFi, P/4 e ordenador."},
+ {t:"7 · Fechamento",q:"Perder prazo do encerramento (Decreto 49.312/2026) gera…",o:["Responsabilização funcional", "Multa ao fornecedor", "Nada, só advertência verbal", "Anulação automática do empenho"],e:"Art. 1º do Decreto. As atividades de encerramento são prioritárias."}
+];
+var TOP=["Todos","1 · Dotação","2 · Operar o sistema","3 · Contas e fluxo","4 · Normas e prazos","5 · Ler o auxiliar","6 · Legislação","7 · Fechamento"];
+var KEY="dotacao-cpe-v4";
+var st=load();
+function fresh(){return {topic:"Todos",queue:[],streak:{},mastered:{},right:0,total:0,cur:null,sel:null,checked:false,perm:{}};}
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY)||"null");if(s&&s.queue)return s;}catch(e){}return fresh();}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}}
+function shuf(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function pool(){var r=[];Q.forEach(function(q,i){if((st.topic==="Todos"||q.t===st.topic)&&!st.mastered[i])r.push(i);});return r;}
+function next(){
+  st.sel=null;st.checked=false;
+  if(!st.queue.length) st.queue=shuf(pool());
+  st.cur=st.queue.length?st.queue.shift():null;
+  if(st.cur!==null) st.perm[st.cur]=shuf(Q[st.cur].o.map(function(_,k){return k;}));
+}
+function $(id){return document.getElementById(id);}
+function render(){
+  var inTopic=Q.filter(function(q){return st.topic==="Todos"||q.t===st.topic;}).length;
+  var dom=Q.filter(function(q,i){return (st.topic==="Todos"||q.t===st.topic)&&st.mastered[i];}).length;
+  $("score").innerHTML='<span class="pill">Certas <b>'+st.right+'</b> / '+st.total+'</span><span class="pill">Dominadas <b>'+dom+'</b> / '+inTopic+'</span><span class="pill">Na fila <b>'+(st.queue.length+(st.cur!==null?1:0))+'</b></span>';
+  $("chips").innerHTML=TOP.map(function(t){return '<button type="button" data-t="'+t+'" aria-pressed="'+(t===st.topic)+'">'+t+'</button>';}).join("");
+  var c=$("card");
+  if(st.cur===null){
+    c.innerHTML='<div class="done"><p class="q">Tudo dominado neste tópico.</p><p>Escolha outro tópico ou toque em Recomeçar para treinar de novo.</p></div>';
+    $("btnMain").disabled=true;$("btnMain").textContent="Corrigir";save();return;
+  }
+  var q=Q[st.cur],p=st.perm[st.cur],L="ABCD";
+  var h='<div class="meta"><span>'+q.t+'</span><span>Seguidas: '+(st.streak[st.cur]||0)+' de 2</span></div>';
+  if(q.d) h+=dot(q.d[0],q.d[1]);
+  h+='<p class="q">'+q.q+'</p><div class="opts">';
+  p.forEach(function(k,v){var cls="";if(st.checked){if(k===0)cls="right";else if(k===st.sel)cls="wrong";}else if(k===st.sel)cls="sel";
+    h+='<button type="button" data-k="'+k+'" class="'+cls+'"'+(st.checked?" disabled":"")+'><span class="k">'+L[v]+'</span><span class="t">'+q.o[k]+'</span></button>';});
+  h+='</div>';
+  if(st.checked){var ok=st.sel===0;h+='<div class="fb '+(ok?"ok":"no")+'">'+(ok?"<b>Certo.</b> ":"<b>Errado.</b> Resposta: <b>"+L[p.indexOf(0)]+"</b>. ")+q.e+'</div>';}
+  c.innerHTML=h;
+  $("btnMain").textContent=st.checked?"Próxima":"Corrigir";
+  $("btnMain").disabled=!st.checked&&st.sel===null;
+  save();
+}
+$("card").addEventListener("click",function(ev){var b=ev.target.closest("button[data-k]");if(!b||st.checked)return;st.sel=+b.dataset.k;render();});
+$("btnMain").addEventListener("click",function(){
+  if(st.cur===null)return;
+  if(!st.checked){
+    if(st.sel===null)return;
+    st.checked=true;st.total++;
+    if(st.sel===0){st.right++;st.streak[st.cur]=(st.streak[st.cur]||0)+1;if(st.streak[st.cur]>=2)st.mastered[st.cur]=true;else st.queue.push(st.cur);}
+    else{st.streak[st.cur]=0;st.queue.push(st.cur);}
+  }else{next();window.scrollTo({top:0,behavior:"smooth"});}
+  render();
+});
+$("chips").addEventListener("click",function(ev){var b=ev.target.closest("button[data-t]");if(!b)return;st.topic=b.dataset.t;st.queue=[];next();render();});
+$("btnReset").addEventListener("click",function(){var t=st.topic;st=fresh();st.topic=t;next();render();});
+if(st.cur===null||!st.perm[st.cur]) next();
+render();
+</script>
