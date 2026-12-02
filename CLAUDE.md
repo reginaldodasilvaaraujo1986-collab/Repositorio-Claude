@@ -201,6 +201,7 @@ Memorando nº 600.522.2/2026-EMPM (23/11/2026, controle/Memorando-600.522.2-2026
 - [ ] Reforçar emp. 320 (Tática fonte 60) em ~2.230,77 para a parcela de dezembro; pedir repasse à DF da liq. de 09/11 (3.447,25 líquido)
 
 ## Regras
+- Análise de saldos de empenho para o fechamento (anulação/RPNP): NÃO incluir diárias (orientação do usuário, 02/12/2026)
 - Dispensa por valor 2026 (Lei 14.133 art. 75, valores do Dec. federal 12.807/2025, vigentes desde 01/01/2026, conferir texto oficial): I obras/serviços de engenharia e manutenção de veículos R$ 130.984,20 · II demais compras/serviços R$ 65.492,11. Limite somado no exercício por unidade gestora e mesmo ramo de atividade (§1º, fracionamento); §7º: manutenção de veículos do órgão até R$ 10.478,74 (com peças) fica fora dessa soma
 
 - Empenho 90 dias sem movimento é anulado (Dec. 37.924/96)
