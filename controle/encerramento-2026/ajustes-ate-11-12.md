@@ -1,0 +1,17 @@
+# Ajustes de saldo de empenho até 11/12/2026 (base: 95›04 de ~23/11/2026 — atualizar)
+
+Total com saldo: 169 empenhos · 5.193.452,08
+
+| Grupo | Qtde | Saldo | Ação |
+|---|---|---|---|
+| A. Já decididos: 321, 331, 2446–2450 | 7 | 1.037,84 | ANULAR |
+| B. Ticket 862 (73), 718 (52.2), 716 (83.2), 825 (83.2) | 4 | 3.073.087,28 | manter só a estimativa de dez (2 quinzenas) + notas pendentes; ANULAR o excesso. 716 nunca usado (83.2 Tesouro) |
+| C. Material de consumo 30.xx com saldo intacto (compras de set–nov) | 34 | 369.290,27 | perguntar ao almoxarifado: entrega até 31/12? sim → liquidar; contrato vigente e entrega em 2027 → RPNP justificado; não → ANULAR |
+| D. Capital 4490 (3899 PRF 52-01, 3430 52-08, 3473 drones 98.1) | 3 | 794.176,53 | previsão de entrega; liquidar ou RPNP justificado |
+| E. Diárias 15.01 | 73 | 117.787,68 | pagar ou ANULAR até 31/12 (não vira RPNP) |
+| F. 39.26 juros/multa (caixinhas) | 10 | 183,36 | ≤ R$100 não vira RPNP → anular sobra após a última guia |
+| G. Contratos contínuos (limpeza, estagiários, água, energia, elevadores, internet, 39.21, eventos) | — | — | saldo cobre dezembro? falta → crédito complementar (11/12); sobra → ANULAR excedente |
+| H. Resíduos ≤ R$100 (2936 2,93 · 2169 0,35 · 2452 0,03 etc.) | 19 | 352,85 | ANULAR (não vira RPNP) |
+
+Grandes "saldo intacto" a confirmar: 3693 SEMAD 39-53 330.760,00 · 2165 PRF 39-21 55.800,00 · 1628 PRF 39-21 16.189,50 · 2667 PRF 39-55 11.597,95 · 1539 PRF 47-07 7.000,00 · 1440/1442 DER 39.12/39.13
+Fontes do Tesouro (52.2, 60.2, 83.2): saldo não usado não passa para 2027 → anular e comunicar ao gestor até 11/12
