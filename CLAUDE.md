@@ -21,7 +21,7 @@ Responda sempre em português, de forma curta e específica da SOFi/CPE.
 
 ## Fontes e contas para pagamento
 
-GMIFP = grupo (3900 custeio · 4900 capital) + fonte (2 dígitos) + IPU (1 dígito). Ex.: 4900731 = capital PRF
+GMIFP = G (3 custeio · 4 capital) + M (90 aplicação direta) + I (identificador = IPE: 0 comum · 1 projeto estratégico) + F (fonte, 2 dígitos) + P (procedência/IPU, 1 dígito). Ex.: 3900731 = 3·90·0·73·1 (custeio PRF) · 4900731 = capital PRF · 4901108 = 4·90·1·10·8 (capital, estratégico, fonte 10 emenda – ação 4366) · 3901108 = custeio idem
 
 | Fonte | GMIFP | Banco | Agência | Conta | Paga hoje |
 |---|---|---|---|---|---|
