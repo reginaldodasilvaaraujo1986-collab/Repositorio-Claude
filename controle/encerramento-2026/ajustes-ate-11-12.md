@@ -15,3 +15,9 @@ Total com saldo: 169 empenhos · 5.193.452,08
 
 Grandes "saldo intacto" a confirmar: 3693 SEMAD 39-53 330.760,00 · 2165 PRF 39-21 55.800,00 · 1628 PRF 39-21 16.189,50 · 2667 PRF 39-55 11.597,95 · 1539 PRF 47-07 7.000,00 · 1440/1442 DER 39.12/39.13
 Fontes do Tesouro (52.2, 60.2, 83.2): saldo não usado não passa para 2027 → anular e comunicar ao gestor até 11/12
+
+## Atualização com a 95›04 de 02/12/2026 (ação 4374: 290 empenhos, saldo 4.895.415,51 na tela; 34.595,10 não localizados na transcrição)
+- Diárias 15.01: 194 empenhos · 253.669,78 (SEMAD 208.989,33 · PRF 44.680,45) → liquidar/pagar ou anular até 31/12; SEMAD: saldo de diárias > caixa 900158-6 (201.263,42 em 23/11) → conferir 96›09
+- Saldo sem nenhuma liquidação (exceto diárias): 49 · 2.251.292,69 (716 Ticket DER 650.000; 3899 PRF 52.01 622.080; 3693 SEMAD 39.53 330.760; 3965 117.252,60; 4039 109.898,10; 3964 91.500; 3898 74.940; 2165 55.800; 4037 37.600; 4348 25.211,67; materiais 30.xx de 28–29/09 ≈ 33 mil)
+- Com movimento: 35 · 2.355.671,68 (862 896.472,24; 718 888.743,20; 825 116.125,06; 886 74.890,33; 1804 69.989,63; 1339 62.577,26 …)
+- 39.26: 11 · 183,33 · resíduos ≤100: 2936 (2,93), 3278 (55,00)
