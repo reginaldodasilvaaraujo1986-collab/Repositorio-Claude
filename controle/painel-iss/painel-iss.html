@@ -3,6 +3,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap">
 <style>
+[hidden]{display:none!important}
 /* Layout: barra lateral escura (marca, filtros por forma de obter a guia, busca); área principal com indicadores no topo e cartões de prefeitura com faixa escura de título. Paleta do controle de cursos do CPE: grafite + laranja. */
 :root{
   --bg:#f3f4f6; --card:#ffffff; --ink:#15181d; --ink2:#646b76; --line:#e2e5ea;
@@ -90,6 +91,17 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .hint{font-size:12px;color:var(--warn);font-style:normal}
 .row{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
 .status{font-size:13px;color:var(--ink2);min-height:1em;margin:0}
+.sec{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--side-ink2);margin:4px 0 -6px}
+.card{cursor:pointer;text-align:left;font:inherit;color:inherit;padding:0}
+.card:hover{border-color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.ct{font-size:11.5px;font-weight:700;border-radius:6px;padding:2px 8px;background:var(--accent-soft);color:var(--accent)}
+.ct.prov{background:transparent;border:1px dashed var(--line);color:var(--ink2)}
+.detail{padding-left:20px;padding-right:max(20px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:14px}
+.opt{border:1px solid var(--line);border-radius:10px;padding:12px}
+.opt h3{margin:0 0 8px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2)}
+.checks{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:14px}
+.checks label{display:inline-flex;gap:6px;align-items:center}
 .empty{padding:32px;text-align:center;color:var(--ink2);background:var(--card);border:1px dashed var(--line);border-radius:10px}
 @media (max-width:1000px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:760px){
@@ -106,16 +118,19 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
   <aside class="side">
     <div class="brand"><span class="badge" aria-hidden="true">ISS</span><div><b>CPE</b><small>SOFi · Guias de ISS · 2026</small></div></div>
     <input type="search" id="q" placeholder="Buscar prefeitura ou CNPJ" aria-label="Buscar prefeitura ou CNPJ">
+    <p class="sec">Como obter a guia</p>
     <nav class="nav" id="summary" aria-label="Filtrar por forma de obter a guia"></nav>
+    <p class="sec">Contrato</p>
+    <nav class="nav" id="contracts" aria-label="Filtrar por contrato"></nav>
     <label class="toggle"><input type="checkbox" id="onlyOpen"> Só com ISS em aberto</label>
-    <p class="foot-note">Clique em <b>Editar</b> no cartão para registrar como a guia é obtida, contatos e a SOFi da região.</p>
+    <p class="foot-note">Clique numa prefeitura para ver como obter a guia, contatos, contratos e a SOFi da região.</p>
   </aside>
   <main class="main">
     <div class="head"><h1>Visão geral</h1><span class="sub">Onde e como emitir as guias de ISS retido pelo CPE</span></div>
     <section class="kpis" aria-label="Indicadores">
       <div class="kpi"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></span><div style="min-width:0;flex:1"><div class="lb">Prefeituras</div><div class="v" id="k_total">—</div><div class="bar" aria-hidden="true"><i id="k_bar" style="width:0"></i></div><div class="s" id="k_def">—</div></div></div>
       <div class="kpi"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M17 7H9.5a3 3 0 0 0 0 6h5a3 3 0 0 1 0 6H6"/></svg></span><div><div class="lb">ISS em aberto</div><div class="v" id="k_iss">—</div><div class="s">posição de 03/12/2026</div></div></div>
-      <div class="kpi"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v4M12 17h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></span><div><div class="lb">Fonte 73 até 29/12</div><div class="v" id="k_73">—</div><div class="s">prefeitura(s) com ISS da PRF</div></div></div>
+      <div class="kpi"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v4M12 17h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></span><div><div class="lb">Recolher até 29/12</div><div class="v" id="k_73">—</div><div class="s">prefeitura(s) com ISS em aberto</div></div></div>
       <div class="kpi"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span><div><div class="lb">A confirmar</div><div class="v" id="k_conf">—</div><div class="s">sem forma de obter definida</div></div></div>
     </section>
     <p class="note" id="note">Carregando os dados…</p>
@@ -125,7 +140,10 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 <div class="drawer" id="drawer" hidden>
   <form class="panel" id="form" autocomplete="off">
     <h2 id="fTitle">Editar</h2>
-    <div class="fields">
+    <div class="detail" id="detail"></div>
+    <div class="fields" id="fields">
+      <div class="field"><span>Contratos que geram ISS nesta prefeitura</span><div class="checks" id="f_ct"></div></div>
+      <label class="field"><span>Outro contrato (nome)</span><input id="f_ctx" placeholder="ex.: Elevtech, Simpress"></label>
       <label class="field"><span>Como obter a guia</span><select id="f_como"></select></label>
       <label class="field"><span>Link do sistema (https://…)</span><input id="f_link" type="url" inputmode="url"></label>
       <label class="field"><span>Login (usuário)</span><input id="f_login"></label>
@@ -144,19 +162,30 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 const METODOS=[
   {k:"Sistema da prefeitura",c:"sis"},{k:"E-mail",c:"mail"},{k:"SOFi da região",c:"sofi"},
   {k:"Telefone / presencial",c:"tel"},{k:"A confirmar",c:"conf"}];
+const CONTRATOS=["Ticket Log","Tática","Master Clean"];
 const cls=k=>(METODOS.find(m=>m.k===k)||METODOS[4]).c;
-let rows=[],filtro=null,canWrite=null,db=null,editing=null;
+let rows=[],filtro=null,fct=null,canWrite=null,db=null,editing=null;
 const $=id=>document.getElementById(id);
 const brl=v=>Number(v).toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2});
 function el(tag,attrs,...kids){const e=document.createElement(tag);for(const[k,v]of Object.entries(attrs||{})){if(k==="class")e.className=v;else if(k==="style")e.style.cssText=v;else e.setAttribute(k,v)}for(const c of kids){if(c==null)continue;e.append(c.nodeType?c:document.createTextNode(String(c)))}return e}
-function copyBtn(text){const b=el("button",{type:"button",class:"copy","aria-label":"Copiar "+text},"copiar");b.onclick=()=>{try{navigator.clipboard.writeText(text).then(()=>{b.textContent="copiado"},()=>{b.textContent="selecione"})}catch(e){b.textContent="selecione"}};return b}
+function copyBtn(text){const b=el("button",{type:"button",class:"copy","aria-label":"Copiar "+text},"copiar");b.onclick=ev=>{ev.stopPropagation();try{navigator.clipboard.writeText(text).then(()=>{b.textContent="copiado"},()=>{b.textContent="selecione"})}catch(e){b.textContent="selecione"}};return b}
 function pill(k){const c=cls(k);return el("span",{class:"pill",style:`background:var(--m-${c}-bg);color:var(--m-${c})`},k||"A confirmar")}
-function renderSummary(){
+const cts=r=>{const a=Array.isArray(r.contratos)?r.contratos.filter(x=>typeof x==="string"&&x.trim()):[];return a};
+function ctChips(r){const w=el("div",{class:"chips"});const a=cts(r);
+  if(!a.length){w.append(el("span",{class:"ct prov"},"contrato não informado"));return w}
+  for(const c of a)w.append(el("span",{class:"ct"+(r.contratos_confirmado?"":" prov")},c+(r.contratos_confirmado?"":" (provável)")));return w}
+function navBtn(label,n,pressed,onclick,dotColor){const b=el("button",{type:"button","aria-pressed":String(pressed)},dotColor?el("span",{class:"dot",style:`background:${dotColor}`}):null,label,el("span",{class:"n"},n));b.onclick=onclick;return b}
+function renderNav(){
   const s=$("summary");s.textContent="";
-  const all=el("button",{type:"button","aria-pressed":String(filtro===null)},"Todas",el("span",{class:"n"},rows.length));all.onclick=()=>{filtro=null;render()};s.append(all);
+  s.append(navBtn("Todas",rows.length,filtro===null,()=>{filtro=null;render()}));
   for(const m of METODOS){const n=rows.filter(r=>(r.como||"A confirmar")===m.k).length;
-    const b=el("button",{type:"button","aria-pressed":String(filtro===m.k)},el("span",{class:"dot",style:`background:var(--m-${m.c})`}),m.k,el("span",{class:"n"},n));
-    b.onclick=()=>{filtro=filtro===m.k?null:m.k;render()};s.append(b)}
+    s.append(navBtn(m.k,n,filtro===m.k,()=>{filtro=filtro===m.k?null:m.k;render()},`var(--m-${m.c})`))}
+  const c=$("contracts");c.textContent="";
+  const outros=[...new Set(rows.flatMap(cts).filter(x=>!CONTRATOS.includes(x)))].sort();
+  for(const k of [...CONTRATOS,...outros]){const n=rows.filter(r=>cts(r).includes(k)).length;
+    c.append(navBtn(k,n,fct===k,()=>{fct=fct===k?null:k;render()}))}
+  const ni=rows.filter(r=>!cts(r).length).length;
+  if(ni)c.append(navBtn("Não informado",ni,fct==="__none",()=>{fct=fct==="__none"?null:"__none";render()}));
 }
 function renderKpis(){
   const t=rows.length,conf=rows.filter(r=>(r.como||"A confirmar")==="A confirmar").length,def=t-conf;
@@ -165,45 +194,56 @@ function renderKpis(){
   $("k_def").textContent=def+" com forma definida · "+conf+" a confirmar";
   $("k_iss").textContent="R$ "+brl(iss);$("k_73").textContent=n73;$("k_conf").textContent=conf;
 }
-function dd(label,val,opts){const v=val&&String(val).trim();let node;
-  if(!v)node=el("span",{class:"muted"},"—");
-  else if(opts&&opts.link){node=/^https:\/\//i.test(v)?el("a",{href:v,target:"_blank",rel:"noopener"},"Abrir sistema ↗"):el("span",{},v)}
-  else{node=el("span",{},v);if(opts&&opts.copy)node=el("span",{},v,copyBtn(v))}
-  return [el("dt",{},label),el("dd",{},node)]}
 function render(){
-  renderSummary();renderKpis();
+  renderNav();renderKpis();
   const q=$("q").value.trim().toLowerCase(),qd=q.replace(/\D/g,""),only=$("onlyOpen").checked;
-  const list=rows.filter(r=>(!filtro||(r.como||"A confirmar")===filtro)&&(!only||r.iss_aberto>0)&&(!q||(r.nome||"").toLowerCase().includes(q)||(qd&&(r.cnpj||"").replace(/\D/g,"").includes(qd))));
+  const list=rows.filter(r=>(!filtro||(r.como||"A confirmar")===filtro)&&(!fct||(fct==="__none"?!cts(r).length:cts(r).includes(fct)))&&(!only||r.iss_aberto>0)&&(!q||(r.nome||"").toLowerCase().includes(q)||(qd&&(r.cnpj||"").replace(/\D/g,"").includes(qd))));
   const g=$("grid");g.textContent="";
   if(!list.length){g.append(el("div",{class:"empty"},rows.length?"Nenhuma prefeitura com esses filtros.":"Nenhuma prefeitura cadastrada ainda."));return}
   for(const r of list){
-    const kv=el("dl",{class:"kv"});
-    [dd("Sistema",r.link,{link:1}),dd("E-mail",r.email,{copy:1}),dd("Telefone",r.telefone,{copy:1}),dd("SOFi / UE",r.ue),dd("Login",r.login,{copy:1}),dd("Senha",r.senha_local),dd("Fontes",r.fontes),dd("Anos",r.anos)].flat().forEach(x=>kv.append(x));
-    const card=el("article",{class:"card"},
-      el("div",{class:"band"},el("p",{class:"name"},(r.num?r.num+" · ":"")+r.nome),r.iss_aberto>0?el("span",{class:"open"},"ISS em aberto"):null),
+    const card=el("button",{type:"button",class:"card","aria-label":"Abrir "+r.nome},
+      el("div",{class:"band"},el("p",{class:"name"},(r.num?r.num+" · ":"")+r.nome),r.iss_aberto>0?el("span",{class:"open"},"R$ "+brl(r.iss_aberto)):null),
       el("div",{class:"body"},
-        el("div",{class:"idrow"},el("span",{class:"cnpj"},r.cnpj||"",r.cnpj?copyBtn(r.cnpj):null),pill(r.como)),
-        r.iss_aberto>0?el("div",{class:"iss"},"R$ ",el("b",{},brl(r.iss_aberto)),r.obs_iss?" · "+r.obs_iss:""):null,
-        kv,
-        r.obs?el("p",{class:"muted",style:"margin:0;font-size:13px;white-space:pre-wrap"},r.obs):null),
-      el("div",{class:"cfoot"},el("span",{},r.atualizado_em?"Atualizado em "+r.atualizado_em:"Sem atualização"),canWrite===false?null:(()=>{const b=el("button",{type:"button",class:"edit"},"Editar");b.onclick=()=>openEdit(r);return b})()));
-    g.append(card)}
+        el("div",{class:"idrow"},el("span",{class:"cnpj"},r.cnpj||""),pill(r.como)),
+        ctChips(r)),
+      el("div",{class:"cfoot"},el("span",{},r.atualizado_em?"Atualizado em "+r.atualizado_em:"Sem atualização"),el("span",{style:"color:var(--accent);font-weight:700"},"Ver detalhes ›")));
+    card.onclick=()=>openDetail(r);g.append(card)}
 }
-function openEdit(r){editing=r;$("fTitle").textContent="Editar · "+r.nome;
+function kvList(pairs){const kv=el("dl",{class:"kv"});for(const[l,v,o]of pairs){const t=v&&String(v).trim();let node;
+  if(!t)node=el("span",{class:"muted"},"—");
+  else if(o==="link")node=/^https:\/\//i.test(t)?el("a",{href:t,target:"_blank",rel:"noopener"},"Abrir sistema ↗"):el("span",{},t);
+  else node=o==="copy"?el("span",{},t,copyBtn(t)):el("span",{},t);
+  kv.append(el("dt",{},l),el("dd",{},node))}return kv}
+function openDetail(r){editing=r;$("fTitle").textContent=r.nome;$("fields").hidden=true;
+  const d=$("detail");d.hidden=false;d.textContent="";
+  d.append(el("div",{class:"idrow"},el("span",{class:"cnpj"},r.cnpj||"",r.cnpj?copyBtn(r.cnpj):null),pill(r.como)));
+  if(r.iss_aberto>0)d.append(el("div",{class:"iss"},"ISS em aberto em 03/12: R$ ",el("b",{},brl(r.iss_aberto)),r.obs_iss?" · "+r.obs_iss:""));
+  d.append(el("div",{class:"opt"},el("h3",{},"Como obter a guia"),kvList([["Forma",r.como||"A confirmar"],["Sistema",r.link,"link"],["Login",r.login,"copy"],["Senha",r.senha_local]])));
+  d.append(el("div",{class:"opt"},el("h3",{},"Contatos"),kvList([["E-mail",r.email,"copy"],["Telefone",r.telefone,"copy"],["SOFi / UE",r.ue]])));
+  d.append(el("div",{class:"opt"},el("h3",{},"Contratos que geram ISS"),ctChips(r)));
+  if(r.obs)d.append(el("div",{class:"opt"},el("h3",{},"Passo a passo / observações"),el("p",{style:"margin:0;white-space:pre-wrap;font-size:13.5px"},r.obs)));
+  const row=el("div",{class:"row"});const fechar=el("button",{type:"button",class:"btn"},"Fechar");fechar.onclick=closeEdit;row.append(fechar);
+  if(canWrite!==false){const ed=el("button",{type:"button",class:"btn main"},"Editar");ed.onclick=()=>openEdit(r);row.append(ed)}
+  d.append(row);$("drawer").hidden=false;fechar.focus()}
+function openEdit(r){editing=r;$("fTitle").textContent="Editar · "+r.nome;$("detail").hidden=true;$("fields").hidden=false;
   const s=$("f_como");s.textContent="";METODOS.forEach(m=>s.append(el("option",{value:m.k},m.k)));s.value=r.como||"A confirmar";
+  const box=$("f_ct");box.textContent="";const a=cts(r);
+  CONTRATOS.forEach((c,i)=>{const id="ct_"+i;box.append(el("label",{for:id},Object.assign(el("input",{type:"checkbox",id,value:c}),{checked:a.includes(c)}),c))});
+  $("f_ctx").value=a.filter(x=>!CONTRATOS.includes(x)).join(", ");
   $("f_link").value=r.link||"";$("f_login").value=r.login||"";$("f_senha").value=r.senha_local||"";$("f_email").value=r.email||"";
   $("f_tel").value=r.telefone||"";$("f_ue").value=r.ue||"";$("f_obs").value=r.obs||"";$("fStatus").textContent="";
   $("drawer").hidden=false;$("f_como").focus()}
 function closeEdit(){$("drawer").hidden=true;editing=null}
-$("fCancel").onclick=closeEdit;
+$("fCancel").onclick=()=>{if(editing)openDetail(editing);else closeEdit()};
 $("drawer").addEventListener("click",e=>{if(e.target.id==="drawer")closeEdit()});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("drawer").hidden)closeEdit()});
-$("form").addEventListener("submit",async e=>{e.preventDefault();if(!editing||!db)return;
+$("form").addEventListener("submit",async e=>{e.preventDefault();if(!editing||!db||$("fields").hidden)return;
   const link=$("f_link").value.trim();
   if(link&&!/^https:\/\//i.test(link)){$("fStatus").textContent="O link precisa começar com https://";return}
-  const body={como:$("f_como").value,link,login:$("f_login").value.trim(),senha_local:$("f_senha").value.trim(),email:$("f_email").value.trim(),telefone:$("f_tel").value.trim(),ue:$("f_ue").value.trim(),obs:$("f_obs").value.trim(),atualizado_em:new Date().toLocaleDateString("pt-BR")};
+  const contratos=[...$("f_ct").querySelectorAll("input:checked")].map(i=>i.value).concat($("f_ctx").value.split(",").map(x=>x.trim()).filter(Boolean));
+  const body={como:$("f_como").value,contratos,contratos_confirmado:true,link,login:$("f_login").value.trim(),senha_local:$("f_senha").value.trim(),email:$("f_email").value.trim(),telefone:$("f_tel").value.trim(),ue:$("f_ue").value.trim(),obs:$("f_obs").value.trim(),atualizado_em:new Date().toLocaleDateString("pt-BR")};
   $("fSave").disabled=true;$("fStatus").textContent="Salvando…";
-  try{await db.collection("prefeituras").doc(editing.id).update(body);closeEdit()}
+  try{const id=editing.id;await db.collection("prefeituras").doc(id).update(body);const nr=rows.find(x=>x.id===id)||Object.assign({},editing,body);openDetail(Object.assign({},nr,body))}
   catch(err){$("fStatus").textContent=err&&err.code==="invalid_argument"?"Você não tem permissão para editar este painel.":"Não foi possível salvar agora. Tente de novo."}
   finally{$("fSave").disabled=false}});
 $("q").addEventListener("input",render);$("onlyOpen").addEventListener("change",render);
@@ -214,7 +254,7 @@ render();
   try{const u=await window.claude.use("user");const w=u?await u.can("data.write"):null;canWrite=w===false?false:null}catch(e){}
   db.collection("prefeituras").orderBy("nome").onSnapshot(snap=>{
     rows=snap.docs.filter(d=>d.exists).map(d=>Object.assign({id:d.id},d.data()));
-    $("note").textContent=canWrite===false?"Você pode consultar este painel, mas não editar.":"Fonte: prefeituras com ISS retido pelo CPE (2023–2026). As edições aparecem para todos que abrem o painel.";
+    $("note").textContent=canWrite===false?"Você pode consultar este painel, mas não editar.":"Clique numa prefeitura para ver como obter a guia. Contrato marcado como “provável” ainda não foi confirmado.";
     render()},err=>{$("note").textContent="Os dados não puderam ser carregados ("+(err&&err.code||"erro")+")."});
 })();
 </script>
