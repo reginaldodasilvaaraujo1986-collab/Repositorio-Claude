@@ -306,6 +306,11 @@ function vEditar(v,c){
     tipo_guia:S("tipo_guia",TIPOS),vencimento:I("vencimento",{placeholder:"ex.: dia 10 do mês seguinte"}),
     passo:el("textarea",{},r.passo||""),obs:el("textarea",{},r.obs||""),ctx:el("input",{value:cts(r).filter(x=>!CONTRATOS.includes(x)).join(", "),placeholder:"ex.: Elevtech, Simpress"})};
   const ctBoxes=CONTRATOS.map(k=>{const i=el("input",{type:"checkbox",value:k});i.checked=cts(r).includes(k);return i});
+  const gSis=el("div",{class:"grp"},el("h3",{},"Sistema da prefeitura"),fld("Link do sistema (https://…)",f.link),el("div",{class:"two"},fld("Login",f.login),fld("Senha – onde está guardada",f.senha_local,"Quem abre o painel vê este campo. Anote onde a senha está, nunca a senha.")));
+  const gMail=el("div",{class:"grp"},el("h3",{},"Contato da prefeitura"),el("div",{class:"two"},fld("E-mail",f.email),fld("Telefone",f.telefone)));
+  const gSofi=el("div",{class:"grp"},el("h3",{},"SOFi / unidade da região"),el("div",{class:"two"},fld("Unidade",f.ue_nome),fld("Código da UE",f.ue_codigo),fld("E-mail da SOFi",f.ue_email),fld("Telefone da SOFi",f.ue_telefone)));
+  const show=()=>{const m=f.como.value;gSis.hidden=m!=="Sistema da prefeitura";gMail.hidden=!(m==="E-mail"||m==="Telefone / presencial");gSofi.hidden=m!=="SOFi da região"};
+  f.como.onchange=show;show();
   const st=el("p",{class:"note",role:"status"});
   const form=el("form",{class:"form",onsubmit:async e=>{e.preventDefault();
     const nome=f.nome.value.trim(),cn=f.cnpj.value.replace(/\D/g,"");
@@ -322,10 +327,9 @@ function vEditar(v,c){
       st.textContent="Salvando…";try{await db.collection("prefeituras").doc(cn).set(body);toast("Prefeitura cadastrada");stack.pop();go("ficha",{id:cn})}catch(err){st.textContent=errMsg(err)}}
     else{st.textContent="Salvando…";if(await save(r.id,body,st)){toast("Salvo");back()}}}},
     el("div",{class:"grp"},el("h3",{},"Prefeitura"),el("div",{class:"two"},fld("Nome",f.nome),fld("CNPJ",f.cnpj))),
-    el("div",{class:"grp"},el("h3",{},"Como emitir a guia"),fld("Forma",f.como),fld("Passo a passo",f.passo)),
-    el("div",{class:"grp"},el("h3",{},"Sistema da prefeitura"),fld("Link do sistema (https://…)",f.link),el("div",{class:"two"},fld("Login",f.login),fld("Inscrição municipal da PMMG",f.im)),fld("Senha – onde está guardada",f.senha_local,"Quem abre o painel vê este campo. Anote onde a senha está, nunca a senha.")),
-    el("div",{class:"grp"},el("h3",{},"Contato da prefeitura"),el("div",{class:"two"},fld("E-mail",f.email),fld("Telefone",f.telefone))),
-    el("div",{class:"grp"},el("h3",{},"SOFi / unidade da região"),el("div",{class:"two"},fld("Unidade",f.ue_nome),fld("Código da UE",f.ue_codigo),fld("E-mail da SOFi",f.ue_email),fld("Telefone da SOFi",f.ue_telefone))),
+    el("div",{class:"grp"},el("h3",{},"Como emitir a guia"),el("div",{class:"two"},fld("Forma",f.como),fld("Inscrição municipal da PMMG",f.im))),
+    gSis,gMail,gSofi,
+    el("div",{class:"grp"},el("h3",{},"Passo a passo"),f.passo),
     el("div",{class:"grp"},el("h3",{},"Para pagar"),el("div",{class:"two"},fld("Tipo da guia na 71 › 04",f.tipo_guia),fld("Vencimento do ISS",f.vencimento))),
     el("div",{class:"grp"},el("h3",{},"Contratos que geram ISS aqui"),el("div",{class:"checks"},ctBoxes.map(i=>el("label",{},i,i.value))),fld("Outro contrato (separe por vírgula)",f.ctx)),
     el("div",{class:"grp"},el("h3",{},"Observações"),f.obs),
