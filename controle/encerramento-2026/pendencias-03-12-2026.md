@@ -18,6 +18,7 @@
 
 ## Até 29/12 (12h)
 - [ ] OPs assinadas + DAE de IRRF; conferir caixa PRF (repasse) e fonte 60
+- [ ] ISS retido da fonte 73: recolher os 924,15 (10 prefeituras) até 29/12, mesmo antes do vencimento
 ## Até 31/12
 - [ ] Diárias: pagar ou anular · 9.9.8.0.2.14 e 6.2.2.1.3.02 zeradas
 ## Relatório / outros
