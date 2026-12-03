@@ -56,3 +56,6 @@ Após as anulações previstas o crédito volta para cá: 716 → +650.000 (83.2
 ## 9.9.8.0.2.14 – Recebimento provisório pendente de OLP em 03/12/2026: 9.674,41 D (= mesmos valores da 6.2.2.1.3.02)
 Empenhos confirmados pelo auxiliar (ano+empenho): 3036 (3.133,01) · 3277 · 3278 · 3279 · 3280 · 3281 · 3288 · 3289 · 3290 · 3291 · 3322 (4.395,40)
 Causa: recebimento PROVISÓRIO registrado no SIAD/Portal, falta o definitivo/OLP → por isso a liquidação ficou "em liquidação". Ação com o almoxarifado: efetivar recebimento definitivo + OLP e liquidar, ou cancelar o recebimento provisório. Prazo: 31/12 (ambas as contas zeradas)
+
+## 9.9.8.0.2.03.01 em 03/12/2026: 268.915,51 D (= crédito 260.905,24 − 64,38 [60.2 sem cota] + 8.074,65 [emenda sem crédito])
+- Cota emenda 4366 449052 10·8·1 8.074,65: CHEGOU HOJE 03/12/2026 10:13, doc 6761 "Descentralização de cota orçamentária", origem UE 1250001 (gestor – confirmar se é a PM6) → crédito deve vir em documento próprio; acompanhar 6.2.2.1.1 e perguntar à PM6 o objeto (empenhar até 31/12)
