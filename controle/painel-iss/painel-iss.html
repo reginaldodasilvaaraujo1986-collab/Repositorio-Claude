@@ -1,99 +1,142 @@
 <title>Guias de ISS – CPE</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap">
 <style>
-/* Layout: cabeçalho com resumo e filtros; grade de cartões por prefeitura; edição em painel lateral (gaveta). Paleta "guia de arrecadação": verde-azulado de DAM sobre papel frio. */
+/* Layout: barra lateral escura (marca, filtros por forma de obter a guia, busca); área principal com indicadores no topo e cartões de prefeitura com faixa escura de título. Paleta do controle de cursos do CPE: grafite + laranja. */
 :root{
-  --bg:#f4f6f5; --card:#ffffff; --ink:#17211f; --ink2:#5b6865; --line:#d7dedc;
-  --accent:#0f6b5e; --accent-soft:#e2f0ed; --warn:#9a5b00; --warn-soft:#fbefd9;
-  --m-sis:#1f7a4d; --m-sis-bg:#e3f3ea; --m-mail:#1d5fa8; --m-mail-bg:#e3edf8; --m-sofi:#6b3fa0; --m-sofi-bg:#efe7f8;
-  --m-tel:#a55a12; --m-tel-bg:#f8ece0; --m-conf:#5b6865; --m-conf-bg:#eceff0;
-  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --bg:#f3f4f6; --card:#ffffff; --ink:#15181d; --ink2:#646b76; --line:#e2e5ea;
+  --side:#14171c; --side2:#1e232a; --side-ink:#e9ecf0; --side-ink2:#9aa3ae; --band:#1c2027; --band-ink:#ffffff;
+  --accent:#f26b1d; --accent-soft:#fde8dc; --warn:#c4520f; --warn-soft:#fdeee4;
+  --m-sis:#5f8f3a; --m-sis-bg:#e7f0dc; --m-mail:#3c6bb0; --m-mail-bg:#e2ebf7; --m-sofi:#7a52b0; --m-sofi-bg:#efe8f8;
+  --m-tel:#b8721e; --m-tel-bg:#f8eddd; --m-conf:#7a818c; --m-conf-bg:#eceef1;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#101615; --card:#18201f; --ink:#e4ecea; --ink2:#9aaaa6; --line:#2a3533;
-  --accent:#5cc4b2; --accent-soft:#163430; --warn:#f0b35c; --warn-soft:#3a2a12;
-  --m-sis:#6fd39c; --m-sis-bg:#173324; --m-mail:#7fb2ee; --m-mail-bg:#172a40; --m-sofi:#c3a3ef; --m-sofi-bg:#2b2040;
-  --m-tel:#f0b27a; --m-tel-bg:#3a2617; --m-conf:#a7b3b0; --m-conf-bg:#232c2b; color-scheme:dark}}
+  --bg:#0f1115; --card:#171a20; --ink:#e8ebef; --ink2:#9aa3ae; --line:#2a2f37;
+  --side:#0b0d10; --side2:#171a20; --side-ink:#e9ecf0; --side-ink2:#8d96a1; --band:#232831; --band-ink:#ffffff;
+  --accent:#ff7f36; --accent-soft:#3a2416; --warn:#ff9a5c; --warn-soft:#33221a;
+  --m-sis:#9bcf72; --m-sis-bg:#1f2b17; --m-mail:#86aee8; --m-mail-bg:#18253a; --m-sofi:#bd9ef0; --m-sofi-bg:#271d3a;
+  --m-tel:#f0b469; --m-tel-bg:#33261a; --m-conf:#a2aab4; --m-conf-bg:#22262d; color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#101615; --card:#18201f; --ink:#e4ecea; --ink2:#9aaaa6; --line:#2a3533;
-  --accent:#5cc4b2; --accent-soft:#163430; --warn:#f0b35c; --warn-soft:#3a2a12;
-  --m-sis:#6fd39c; --m-sis-bg:#173324; --m-mail:#7fb2ee; --m-mail-bg:#172a40; --m-sofi:#c3a3ef; --m-sofi-bg:#2b2040;
-  --m-tel:#f0b27a; --m-tel-bg:#3a2617; --m-conf:#a7b3b0; --m-conf-bg:#232c2b; color-scheme:dark}
+  --bg:#0f1115; --card:#171a20; --ink:#e8ebef; --ink2:#9aa3ae; --line:#2a2f37;
+  --side:#0b0d10; --side2:#171a20; --side-ink:#e9ecf0; --side-ink2:#8d96a1; --band:#232831; --band-ink:#ffffff;
+  --accent:#ff7f36; --accent-soft:#3a2416; --warn:#ff9a5c; --warn-soft:#33221a;
+  --m-sis:#9bcf72; --m-sis-bg:#1f2b17; --m-mail:#86aee8; --m-mail-bg:#18253a; --m-sofi:#bd9ef0; --m-sofi-bg:#271d3a;
+  --m-tel:#f0b469; --m-tel-bg:#33261a; --m-conf:#a2aab4; --m-conf-bg:#22262d; color-scheme:dark}
 html,body{background:var(--bg);color:var(--ink)}
-body{font-family:var(--sans);font-size:15px;line-height:1.45}
-.wrap{max-width:1180px;margin:0 auto;padding-block:16px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:16px}
-h1{font-size:22px;margin:0;letter-spacing:-.01em;text-wrap:balance}
-.sub{margin:2px 0 0;color:var(--ink2);font-size:13.5px}
-.summary{display:flex;flex-wrap:wrap;gap:8px}
-.chip{font:inherit;font-size:13.5px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
-.chip b{font-variant-numeric:tabular-nums}
-.chip[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft)}
-.dot{width:9px;height:9px;border-radius:50%;display:inline-block}
-.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.tools input[type=search]{font:inherit;flex:1 1 240px;min-width:0;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
-.tools label{display:inline-flex;gap:6px;align-items:center;font-size:14px;color:var(--ink2)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
-.card.open{border-color:var(--warn)}
-.top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
-.name{font-weight:600;font-size:16px;margin:0}
+body{font-family:var(--sans);font-size:14.5px;line-height:1.45}
+.app{display:grid;grid-template-columns:236px minmax(0,1fr);min-height:100vh}
+.side{background:var(--side);color:var(--side-ink);padding-block:18px 24px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:16px;display:flex;flex-direction:column;gap:16px;position:sticky;top:0;align-self:start;min-height:100vh}
+.brand{display:flex;gap:10px;align-items:center}
+.badge{width:40px;height:40px;border-radius:10px;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:800;font-size:13px;letter-spacing:.02em;flex:none}
+.brand b{display:block;font-size:20px;font-weight:800;letter-spacing:.01em}
+.brand small{color:var(--side-ink2);font-size:11.5px}
+.side input[type=search]{font:inherit;font-size:13.5px;width:100%;padding:9px 11px;border:1px solid #2b313a;border-radius:8px;background:var(--side2);color:var(--side-ink)}
+.side input[type=search]::placeholder{color:var(--side-ink2)}
+.nav{display:flex;flex-direction:column;gap:6px}
+.nav button{font:inherit;font-size:14px;font-weight:600;text-align:left;display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:8px;border:1px solid #262b33;background:var(--side2);color:var(--side-ink);cursor:pointer}
+.nav button .n{margin-left:auto;font-variant-numeric:tabular-nums;font-size:12px;min-width:22px;text-align:center;border-radius:999px;padding:1px 7px;background:#2b313a;color:var(--side-ink)}
+.nav button[aria-pressed="true"]{border-color:var(--accent);color:#fff;background:linear-gradient(90deg,rgba(242,107,29,.28),rgba(242,107,29,.08))}
+.nav button[aria-pressed="true"] .n{background:var(--accent);color:#fff}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block;flex:none}
+.toggle{display:flex;gap:8px;align-items:center;font-size:13.5px;color:var(--side-ink2);cursor:pointer}
+.side .foot-note{margin-top:auto;font-size:12px;color:var(--side-ink2)}
+.main{padding-block:20px 56px;padding-left:24px;padding-right:max(24px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:18px;min-width:0}
+.head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+h1{font-size:24px;margin:0;font-weight:800;letter-spacing:-.01em}
+.head .sub{color:var(--ink2);font-size:13.5px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.kpi{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--band);border-radius:10px;padding:14px 16px;display:flex;gap:14px;align-items:center;min-width:0}
+.kpi .ic{width:42px;height:42px;border-radius:9px;background:var(--band);color:#fff;display:grid;place-items:center;flex:none}
+.kpi .ic svg{width:20px;height:20px}
+.kpi .lb{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.kpi .v{font-size:28px;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi .v small{font-size:13px;color:var(--ink2);font-weight:600}
+.kpi .s{font-size:12px;color:var(--ink2)}
+.bar{height:7px;border-radius:99px;background:var(--line);overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:var(--m-sis)}
+.note{font-size:13px;color:var(--ink2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;display:flex;flex-direction:column;min-width:0;overflow:hidden}
+.band{background:var(--band);color:var(--band-ink);padding:11px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.band .name{font-weight:800;font-size:13.5px;letter-spacing:.05em;text-transform:uppercase;margin:0;min-width:0;overflow-wrap:anywhere}
+.band .open{font-size:12px;font-weight:700;color:var(--accent);white-space:nowrap}
+.body{padding:12px 14px;display:flex;flex-direction:column;gap:10px}
+.idrow{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
 .cnpj{font-family:var(--mono);font-size:12.5px;color:var(--ink2)}
-.pill{font-size:12px;font-weight:600;border-radius:999px;padding:3px 9px;white-space:nowrap}
-.kv{display:grid;grid-template-columns:92px 1fr;gap:4px 8px;font-size:13.5px}
+.pill{font-size:11.5px;font-weight:700;border-radius:6px;padding:3px 8px;white-space:nowrap}
+.kv{display:grid;grid-template-columns:86px 1fr;gap:5px 8px;font-size:13.5px;margin:0}
 .kv dt{color:var(--ink2)}
 .kv dd{margin:0;min-width:0;overflow-wrap:anywhere}
-.kv a{color:var(--accent)}
+.kv a{color:var(--accent);font-weight:600}
 .muted{color:var(--ink2)}
-.iss{background:var(--warn-soft);color:var(--warn);border-radius:8px;padding:6px 10px;font-size:13px}
+.iss{background:var(--warn-soft);color:var(--warn);border-radius:8px;padding:7px 10px;font-size:13px;font-weight:600}
 .iss b{font-variant-numeric:tabular-nums}
-.foot{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;color:var(--ink2)}
-button.edit,.btn{font:inherit;font-size:13.5px;font-weight:600;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:6px 12px;cursor:pointer}
-.btn.main{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.cfoot{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;color:var(--ink2);padding:10px 14px;border-top:1px solid var(--line)}
+button.edit,.btn{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:6px 12px;cursor:pointer}
+button.edit{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.main{background:var(--accent);border-color:var(--accent);color:#fff}
 button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
-.copy{font:inherit;font-size:11.5px;border:1px solid var(--line);background:transparent;color:var(--ink2);border-radius:6px;padding:1px 6px;margin-left:6px;cursor:pointer}
-.note{font-size:13px;color:var(--ink2);background:var(--card);border:1px dashed var(--line);border-radius:8px;padding:10px 12px}
-.drawer{position:fixed;inset:0;background:rgba(0,0,0,.35);display:flex;justify-content:flex-end;z-index:20}
-.panel{background:var(--card);width:min(460px,100%);height:100%;overflow:auto;padding-block:calc(16px + env(safe-area-inset-top,0px)) calc(16px + env(safe-area-inset-bottom,0px));padding-left:20px;padding-right:max(20px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:12px}
-.panel h2{margin:0;font-size:18px}
+.copy{font:inherit;font-size:11px;border:1px solid var(--line);background:transparent;color:var(--ink2);border-radius:6px;padding:1px 6px;margin-left:6px;cursor:pointer}
+.drawer{position:fixed;inset:0;background:rgba(10,12,15,.45);display:flex;justify-content:flex-end;z-index:20}
+.panel{background:var(--card);width:min(460px,100%);height:100%;overflow:auto;padding-block:0 calc(16px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:12px}
+.panel h2{margin:0;font-size:14px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;background:var(--band);color:var(--band-ink);padding:calc(14px + env(safe-area-inset-top,0px)) 20px 14px}
+.fields{padding-left:20px;padding-right:max(20px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:12px}
 .field{display:flex;flex-direction:column;gap:4px;font-size:13px}
-.field span{color:var(--ink2)}
+.field span{color:var(--ink2);font-weight:600}
 .field input,.field select,.field textarea{font:inherit;font-size:14px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
 .field textarea{min-height:90px;resize:vertical}
-.hint{font-size:12px;color:var(--warn)}
+.hint{font-size:12px;color:var(--warn);font-style:normal}
 .row{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
-.status{font-size:13px;color:var(--ink2);min-height:1em}
+.status{font-size:13px;color:var(--ink2);min-height:1em;margin:0}
 .empty{padding:32px;text-align:center;color:var(--ink2);background:var(--card);border:1px dashed var(--line);border-radius:10px}
-@media (prefers-reduced-motion:no-preference){.card{transition:border-color .15s}}
+@media (max-width:1000px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){
+  .app{grid-template-columns:1fr}
+  .side{position:static;min-height:0;padding-right:max(16px,env(safe-area-inset-right,0px))}
+  .nav{flex-direction:row;flex-wrap:wrap}.nav button{flex:1 1 150px}
+  .side .foot-note{display:none}
+  .main{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+}
+@media (max-width:440px){.kpis{grid-template-columns:1fr}}
 </style>
 
-<div class="wrap">
-  <header>
-    <h1>Guias de ISS – onde e como emitir</h1>
-    <p class="sub">SOFi/CPE · 38 prefeituras em que o CPE retém ISS · clique em <b>Editar</b> para completar e-mail, telefone, link, login e a SOFi da região</p>
-  </header>
-  <div class="summary" id="summary" role="group" aria-label="Filtrar por forma de obter a guia"></div>
-  <div class="tools">
+<div class="app">
+  <aside class="side">
+    <div class="brand"><span class="badge" aria-hidden="true">ISS</span><div><b>CPE</b><small>SOFi · Guias de ISS · 2026</small></div></div>
     <input type="search" id="q" placeholder="Buscar prefeitura ou CNPJ" aria-label="Buscar prefeitura ou CNPJ">
-    <label><input type="checkbox" id="onlyOpen"> Só com ISS em aberto</label>
-  </div>
-  <p class="note" id="note">Carregando os dados…</p>
-  <div class="grid" id="grid" aria-live="polite"></div>
+    <nav class="nav" id="summary" aria-label="Filtrar por forma de obter a guia"></nav>
+    <label class="toggle"><input type="checkbox" id="onlyOpen"> Só com ISS em aberto</label>
+    <p class="foot-note">Clique em <b>Editar</b> no cartão para registrar como a guia é obtida, contatos e a SOFi da região.</p>
+  </aside>
+  <main class="main">
+    <div class="head"><h1>Visão geral</h1><span class="sub">Onde e como emitir as guias de ISS retido pelo CPE</span></div>
+    <section class="kpis" aria-label="Indicadores">
+      <div class="kpi"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></span><div style="min-width:0;flex:1"><div class="lb">Prefeituras</div><div class="v" id="k_total">—</div><div class="bar" aria-hidden="true"><i id="k_bar" style="width:0"></i></div><div class="s" id="k_def">—</div></div></div>
+      <div class="kpi"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M17 7H9.5a3 3 0 0 0 0 6h5a3 3 0 0 1 0 6H6"/></svg></span><div><div class="lb">ISS em aberto</div><div class="v" id="k_iss">—</div><div class="s">posição de 03/12/2026</div></div></div>
+      <div class="kpi"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v4M12 17h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></span><div><div class="lb">Fonte 73 até 29/12</div><div class="v" id="k_73">—</div><div class="s">prefeitura(s) com ISS da PRF</div></div></div>
+      <div class="kpi"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span><div><div class="lb">A confirmar</div><div class="v" id="k_conf">—</div><div class="s">sem forma de obter definida</div></div></div>
+    </section>
+    <p class="note" id="note">Carregando os dados…</p>
+    <div class="grid" id="grid" aria-live="polite"></div>
+  </main>
 </div>
 <div class="drawer" id="drawer" hidden>
   <form class="panel" id="form" autocomplete="off">
     <h2 id="fTitle">Editar</h2>
-    <label class="field"><span>Como obter a guia</span><select id="f_como"></select></label>
-    <label class="field"><span>Link do sistema (https://…)</span><input id="f_link" type="url" inputmode="url"></label>
-    <label class="field"><span>Login (usuário)</span><input id="f_login"></label>
-    <label class="field"><span>Senha – onde está guardada</span><input id="f_senha" placeholder="ex.: cofre da SOFi, com o chefe"><em class="hint">Quem abre o painel vê este campo. Anote onde a senha está, não a senha.</em></label>
-    <label class="field"><span>E-mail</span><input id="f_email" type="email" inputmode="email"></label>
-    <label class="field"><span>Telefone</span><input id="f_tel" inputmode="tel"></label>
-    <label class="field"><span>SOFi / UE mais próxima</span><input id="f_ue" placeholder="ex.: SOFi do 10º BPM – UE 12500xx"></label>
-    <label class="field"><span>Passo a passo / observações</span><textarea id="f_obs"></textarea></label>
-    <p class="status" id="fStatus"></p>
-    <div class="row"><button type="button" class="btn" id="fCancel">Cancelar</button><button type="submit" class="btn main" id="fSave">Salvar</button></div>
+    <div class="fields">
+      <label class="field"><span>Como obter a guia</span><select id="f_como"></select></label>
+      <label class="field"><span>Link do sistema (https://…)</span><input id="f_link" type="url" inputmode="url"></label>
+      <label class="field"><span>Login (usuário)</span><input id="f_login"></label>
+      <label class="field"><span>Senha – onde está guardada</span><input id="f_senha" placeholder="ex.: cofre da SOFi, com o chefe"><em class="hint">Quem abre o painel vê este campo. Anote onde a senha está, não a senha.</em></label>
+      <label class="field"><span>E-mail</span><input id="f_email" type="email" inputmode="email"></label>
+      <label class="field"><span>Telefone</span><input id="f_tel" inputmode="tel"></label>
+      <label class="field"><span>SOFi / UE mais próxima</span><input id="f_ue" placeholder="ex.: SOFi do 10º BPM – UE 12500xx"></label>
+      <label class="field"><span>Passo a passo / observações</span><textarea id="f_obs"></textarea></label>
+      <p class="status" id="fStatus"></p>
+      <div class="row"><button type="button" class="btn" id="fCancel">Cancelar</button><button type="submit" class="btn main" id="fSave">Salvar</button></div>
+    </div>
   </form>
 </div>
 
@@ -110,31 +153,40 @@ function copyBtn(text){const b=el("button",{type:"button",class:"copy","aria-lab
 function pill(k){const c=cls(k);return el("span",{class:"pill",style:`background:var(--m-${c}-bg);color:var(--m-${c})`},k||"A confirmar")}
 function renderSummary(){
   const s=$("summary");s.textContent="";
-  const all=el("button",{type:"button",class:"chip","aria-pressed":String(filtro===null)},"Todas ",el("b",{},rows.length));all.onclick=()=>{filtro=null;render()};s.append(all);
+  const all=el("button",{type:"button","aria-pressed":String(filtro===null)},"Todas",el("span",{class:"n"},rows.length));all.onclick=()=>{filtro=null;render()};s.append(all);
   for(const m of METODOS){const n=rows.filter(r=>(r.como||"A confirmar")===m.k).length;
-    const b=el("button",{type:"button",class:"chip","aria-pressed":String(filtro===m.k)},el("span",{class:"dot",style:`background:var(--m-${m.c})`}),m.k+" ",el("b",{},n));
+    const b=el("button",{type:"button","aria-pressed":String(filtro===m.k)},el("span",{class:"dot",style:`background:var(--m-${m.c})`}),m.k,el("span",{class:"n"},n));
     b.onclick=()=>{filtro=filtro===m.k?null:m.k;render()};s.append(b)}
+}
+function renderKpis(){
+  const t=rows.length,conf=rows.filter(r=>(r.como||"A confirmar")==="A confirmar").length,def=t-conf;
+  const iss=rows.reduce((a,r)=>a+(Number(r.iss_aberto)||0),0),n73=rows.filter(r=>r.iss_aberto>0&&r.obs_iss).length;
+  $("k_total").textContent=t;$("k_bar").style.width=(t?Math.round(def*100/t):0)+"%";
+  $("k_def").textContent=def+" com forma definida · "+conf+" a confirmar";
+  $("k_iss").textContent="R$ "+brl(iss);$("k_73").textContent=n73;$("k_conf").textContent=conf;
 }
 function dd(label,val,opts){const v=val&&String(val).trim();let node;
   if(!v)node=el("span",{class:"muted"},"—");
-  else if(opts&&opts.link){node=/^https:\/\//i.test(v)?el("a",{href:v,target:"_blank",rel:"noopener"},v.replace(/^https:\/\//,"")):el("span",{},v)}
+  else if(opts&&opts.link){node=/^https:\/\//i.test(v)?el("a",{href:v,target:"_blank",rel:"noopener"},"Abrir sistema ↗"):el("span",{},v)}
   else{node=el("span",{},v);if(opts&&opts.copy)node=el("span",{},v,copyBtn(v))}
   return [el("dt",{},label),el("dd",{},node)]}
 function render(){
-  renderSummary();
-  const q=$("q").value.trim().toLowerCase(),only=$("onlyOpen").checked;
-  const list=rows.filter(r=>(!filtro||(r.como||"A confirmar")===filtro)&&(!only||r.iss_aberto>0)&&(!q||(r.nome||"").toLowerCase().includes(q)||(r.cnpj||"").replace(/\D/g,"").includes(q.replace(/\D/g,"")||"§")));
+  renderSummary();renderKpis();
+  const q=$("q").value.trim().toLowerCase(),qd=q.replace(/\D/g,""),only=$("onlyOpen").checked;
+  const list=rows.filter(r=>(!filtro||(r.como||"A confirmar")===filtro)&&(!only||r.iss_aberto>0)&&(!q||(r.nome||"").toLowerCase().includes(q)||(qd&&(r.cnpj||"").replace(/\D/g,"").includes(qd))));
   const g=$("grid");g.textContent="";
   if(!list.length){g.append(el("div",{class:"empty"},rows.length?"Nenhuma prefeitura com esses filtros.":"Nenhuma prefeitura cadastrada ainda."));return}
   for(const r of list){
     const kv=el("dl",{class:"kv"});
-    [dd("Link",r.link,{link:1}),dd("E-mail",r.email,{copy:1}),dd("Telefone",r.telefone,{copy:1}),dd("SOFi / UE",r.ue),dd("Login",r.login,{copy:1}),dd("Senha",r.senha_local),dd("Fontes",r.fontes),dd("Anos",r.anos)].flat().forEach(x=>kv.append(x));
-    const card=el("article",{class:"card"+(r.iss_aberto>0?" open":"")},
-      el("div",{class:"top"},el("div",{},el("p",{class:"name"},r.num?r.num+". "+r.nome:r.nome),el("span",{class:"cnpj"},r.cnpj||""),r.cnpj?copyBtn(r.cnpj):null),pill(r.como)),
-      r.iss_aberto>0?el("div",{class:"iss"},"ISS em aberto em 03/12: R$ ",el("b",{},brl(r.iss_aberto)),r.obs_iss?" · "+r.obs_iss:""):null,
-      kv,
-      r.obs?el("p",{class:"muted",style:"margin:0;font-size:13px;white-space:pre-wrap"},r.obs):null,
-      el("div",{class:"foot"},el("span",{},r.atualizado_em?"Atualizado em "+r.atualizado_em:"Sem atualização"),canWrite===false?null:(()=>{const b=el("button",{type:"button",class:"edit"},"Editar");b.onclick=()=>openEdit(r);return b})()));
+    [dd("Sistema",r.link,{link:1}),dd("E-mail",r.email,{copy:1}),dd("Telefone",r.telefone,{copy:1}),dd("SOFi / UE",r.ue),dd("Login",r.login,{copy:1}),dd("Senha",r.senha_local),dd("Fontes",r.fontes),dd("Anos",r.anos)].flat().forEach(x=>kv.append(x));
+    const card=el("article",{class:"card"},
+      el("div",{class:"band"},el("p",{class:"name"},(r.num?r.num+" · ":"")+r.nome),r.iss_aberto>0?el("span",{class:"open"},"ISS em aberto"):null),
+      el("div",{class:"body"},
+        el("div",{class:"idrow"},el("span",{class:"cnpj"},r.cnpj||"",r.cnpj?copyBtn(r.cnpj):null),pill(r.como)),
+        r.iss_aberto>0?el("div",{class:"iss"},"R$ ",el("b",{},brl(r.iss_aberto)),r.obs_iss?" · "+r.obs_iss:""):null,
+        kv,
+        r.obs?el("p",{class:"muted",style:"margin:0;font-size:13px;white-space:pre-wrap"},r.obs):null),
+      el("div",{class:"cfoot"},el("span",{},r.atualizado_em?"Atualizado em "+r.atualizado_em:"Sem atualização"),canWrite===false?null:(()=>{const b=el("button",{type:"button",class:"edit"},"Editar");b.onclick=()=>openEdit(r);return b})()));
     g.append(card)}
 }
 function openEdit(r){editing=r;$("fTitle").textContent="Editar · "+r.nome;
@@ -149,8 +201,7 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("drawer").hidden
 $("form").addEventListener("submit",async e=>{e.preventDefault();if(!editing||!db)return;
   const link=$("f_link").value.trim();
   if(link&&!/^https:\/\//i.test(link)){$("fStatus").textContent="O link precisa começar com https://";return}
-  const d=new Date(),dt=d.toLocaleDateString("pt-BR");
-  const body={como:$("f_como").value,link,login:$("f_login").value.trim(),senha_local:$("f_senha").value.trim(),email:$("f_email").value.trim(),telefone:$("f_tel").value.trim(),ue:$("f_ue").value.trim(),obs:$("f_obs").value.trim(),atualizado_em:dt};
+  const body={como:$("f_como").value,link,login:$("f_login").value.trim(),senha_local:$("f_senha").value.trim(),email:$("f_email").value.trim(),telefone:$("f_tel").value.trim(),ue:$("f_ue").value.trim(),obs:$("f_obs").value.trim(),atualizado_em:new Date().toLocaleDateString("pt-BR")};
   $("fSave").disabled=true;$("fStatus").textContent="Salvando…";
   try{await db.collection("prefeituras").doc(editing.id).update(body);closeEdit()}
   catch(err){$("fStatus").textContent=err&&err.code==="invalid_argument"?"Você não tem permissão para editar este painel.":"Não foi possível salvar agora. Tente de novo."}
@@ -163,8 +214,7 @@ render();
   try{const u=await window.claude.use("user");const w=u?await u.can("data.write"):null;canWrite=w===false?false:null}catch(e){}
   db.collection("prefeituras").orderBy("nome").onSnapshot(snap=>{
     rows=snap.docs.filter(d=>d.exists).map(d=>Object.assign({id:d.id},d.data()));
-    $("note").textContent="Edite um cartão para registrar como a guia é obtida. As mudanças aparecem para todos que abrem o painel.";
-    if(canWrite===false)$("note").textContent="Você pode consultar este painel, mas não editar.";
+    $("note").textContent=canWrite===false?"Você pode consultar este painel, mas não editar.":"Fonte: prefeituras com ISS retido pelo CPE (2023–2026). As edições aparecem para todos que abrem o painel.";
     render()},err=>{$("note").textContent="Os dados não puderam ser carregados ("+(err&&err.code||"erro")+")."});
 })();
 </script>
