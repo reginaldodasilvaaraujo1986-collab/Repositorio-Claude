@@ -75,3 +75,17 @@ Modelo Word conferido com os Anexos B e C oficiais em 01/12/2026: notas numerada
 - 6.3.1.1 RPNP a liquidar (de 2025) 456.514,86 C (nov: 237.256,88 liquidados e pagos) · 6.3.1.9 cancelados 186.517,47
 - Atos potenciais 7.1 = 8.1: 12.774.225,61 (fornec. a executar 678.761,98 · serviço a executar 5.959.379,18 · comodato 59.703,75 · bens de outra unidade 15.438,74)
 - Adiantamentos/diárias antecipadas 1.1.3.1.1.01.01: 109.524,92 D (comprovar até 30/12)
+
+## 6.3.1.1 – RPNP a liquidar em 03/12/2026: 209.594,61 C (30/11: 456.514,86 → ~247 mil liquidados no início de dez)
+| Ano/empenho | Saldo | Observação |
+|---|---|---|
+| 2023/2568 | 9.667,54 | RPNP de 2023 – muito antigo: justificar ou cancelar |
+| 2024/7133 | 106.378,77 | RPNP de 2024 – idem (maior valor) |
+| 2025/172 | 339,46 | Simpress |
+| 2025/3261 | 311,62 | ? |
+| 2025/3812 | 4.500,00 | ? |
+| 2025/4028 | 5.595,92 | ? |
+| 2025/4029 | 65.698,65 | INMETRO 39.41 fonte 73 (liquidações em 2026, última 06/10) |
+| 2025/5558 | 3.734,04 | Tática fonte 10 |
+| 2025/5560 | 13.368,61 | ? |
+Diferença antiga (95›07 = 94 mil) explicada: a 95›07 foi filtrada por 2025; os RPNP de 2023 e 2024 (116.046,31) ficaram de fora. Consultar 95›05 (extrato de RP) com ano 2023/2024
