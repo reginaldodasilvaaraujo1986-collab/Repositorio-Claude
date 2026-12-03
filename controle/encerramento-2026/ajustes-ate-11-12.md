@@ -31,3 +31,15 @@ Fontes do Tesouro (52.2, 60.2, 83.2): saldo não usado não passa para 2027 → 
 | 2060 Assistência à Saúde (fonte 60.2) | 6 | 7.698,32 |
 | **Total** | **317** | **5.147.480,85** |
 2060: materiais 2456–2460 de 14/08 (6.358,72) sem liquidação há >100 dias → entrega? senão ANULAR (60.2 Tesouro) · 318 Simpress 39.19 1.339,60 (contrato) 
+
+## 6.2.2.1.3.02 – Crédito empenhado em liquidação em 03/12/2026: 9.674,41 C (zerar até 31/12 → LIQUIDAR na 51›04)
+| Auxiliar (ação · natureza · item · fonte·IPU·IPE) | Saldo | Empenho provável |
+|---|---|---|
+| 4366 · 449052 · 07 · 10·8·1 | 3.133,01 | 3036 (emenda, informática) |
+| 4374 · 339030 · 17 · 52·2·0 | 4.395,40 | 3322 |
+| 4374 · 339030 · 03 · 52·2·0 / 73·1·0 | 165,00 + 165,00 | 3289 / 3280 |
+| 4374 · 339030 · 13 · 52·2·0 / 73·1·0 | 190,50 + 190,50 | 3291 / 3277 |
+| 4374 · 339030 · 19 · 52·2·0 / 73·1·0 | 375,00 + 375,00 | 3290 / 3281 |
+| 4374 · 339030 · 22 · 73·1·0 | 55,00 | 3278 |
+| 4374 · 339030 · 24 · 52·2·0 / 73·1·0 | 315,00 + 315,00 | 3288 / 3279 |
+→ material da compra de 28–29/09 e da emenda ESTÁ CHEGANDO (recebimento/NF registrado), falta concluir a liquidação no SIAFI
