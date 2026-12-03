@@ -43,3 +43,12 @@ Fontes do Tesouro (52.2, 60.2, 83.2): saldo não usado não passa para 2027 → 
 | 4374 · 339030 · 22 · 73·1·0 | 55,00 | 3278 |
 | 4374 · 339030 · 24 · 52·2·0 / 73·1·0 | 315,00 + 315,00 | 3288 / 3279 |
 → material da compra de 28–29/09 e da emenda ESTÁ CHEGANDO (recebimento/NF registrado), falta concluir a liquidação no SIAFI
+
+## 6.2.2.1.1 – Crédito disponível em 03/12/2026: 260.905,24 C
+| Ação · natureza · fonte·IPU·IPE | Saldo | Tipo de fonte | Destino |
+|---|---|---|---|
+| 4365 · 3390 · 60·2·0 | 64,38 | Tesouro | = sobra do 321 (anulado). Comunicar ao gestor (ociosa) |
+| 4374 · 3390 · 52·2·0 | 12.458,27 | Tesouro (SEMAD) | empenhar até 11/12 ou comunicar/devolver |
+| 4374 · 3390 · 73·1·0 | 92.419,66 | Convênio PRF (custeio) | empenhar até 31/12; convênio termina 05/01/2027 |
+| 4374 · 4490 · 73·1·0 | 155.962,93 | Convênio PRF (capital) | empenhar até 31/12 |
+Após as anulações previstas o crédito volta para cá: 716 → +650.000 (83.2) · 331 → +771,06 (60.2) · excesso 718 → 52.2
