@@ -102,6 +102,26 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .opt h3{margin:0 0 8px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2)}
 .checks{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:14px}
 .checks label{display:inline-flex;gap:6px;align-items:center}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);overflow-x:auto}
+.tabs button{font:inherit;font-size:14px;font-weight:700;padding:10px 16px;border:0;border-bottom:3px solid transparent;background:none;color:var(--ink2);cursor:pointer;white-space:nowrap}
+.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+.tabs .n{font-size:12px;font-weight:700;margin-left:6px;border-radius:999px;padding:1px 7px;background:var(--line);color:var(--ink2)}
+.list{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.list .lh{background:var(--band);color:var(--band-ink);font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:10px 14px}
+.li{display:grid;grid-template-columns:92px minmax(0,1.1fr) minmax(0,1.6fr) auto;gap:10px;align-items:center;width:100%;font:inherit;text-align:left;color:inherit;background:none;border:0;border-top:1px solid var(--line);padding:11px 14px;cursor:pointer}
+.li:first-of-type{border-top:0}
+.li:hover{background:var(--accent-soft)}
+.li .num{font-family:var(--mono);font-weight:600;font-size:14px}
+.li .pf{font-weight:700}
+.li .ds{color:var(--ink2);font-size:13px}
+.li .go{color:var(--accent);font-weight:700;font-size:12.5px;white-space:nowrap}
+.pbtns{display:flex;flex-wrap:wrap;gap:8px;padding:12px 14px}
+.pbtn{font:inherit;font-size:13px;font-weight:600;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:6px 10px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.pbtn:hover{border-color:var(--accent)}
+.pbtn .v{color:var(--warn);font-size:12px;font-weight:700}
+.ctgrid{align-items:start;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.ctgrid .band .n{font-size:12px;font-weight:700;background:var(--accent);color:#fff;border-radius:999px;padding:1px 8px}
+@media (max-width:640px){.li{grid-template-columns:70px minmax(0,1fr)}.li .ds{grid-column:1/-1}.li .go{display:none}}
 .empty{padding:32px;text-align:center;color:var(--ink2);background:var(--card);border:1px dashed var(--line);border-radius:10px}
 @media (max-width:1000px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:760px){
@@ -133,6 +153,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
       <div class="kpi"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v4M12 17h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></span><div><div class="lb">Recolher até 29/12</div><div class="v" id="k_73">—</div><div class="s">prefeitura(s) com ISS em aberto</div></div></div>
       <div class="kpi"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span><div><div class="lb">A confirmar</div><div class="v" id="k_conf">—</div><div class="s">sem forma de obter definida</div></div></div>
     </section>
+    <nav class="tabs" role="tablist" aria-label="Visões"><button type="button" role="tab" data-tab="pref" aria-selected="true">Prefeituras<span class="n" id="t_pref">0</span></button><button type="button" role="tab" data-tab="emp" aria-selected="false">Empenhos<span class="n" id="t_emp">0</span></button><button type="button" role="tab" data-tab="ct" aria-selected="false">Contratos<span class="n" id="t_ct">0</span></button></nav>
     <p class="note" id="note">Carregando os dados…</p>
     <div class="grid" id="grid" aria-live="polite"></div>
   </main>
@@ -144,6 +165,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
     <div class="fields" id="fields">
       <div class="field"><span>Contratos que geram ISS nesta prefeitura</span><div class="checks" id="f_ct"></div></div>
       <label class="field"><span>Outro contrato (nome)</span><input id="f_ctx" placeholder="ex.: Elevtech, Simpress"></label>
+      <label class="field"><span>Empenhos desta prefeitura (um por linha: nº – descrição)</span><textarea id="f_emp" style="min-height:70px" placeholder="1943 – 39.26 juros/multa ISS · PRF"></textarea></label>
       <label class="field"><span>Como obter a guia</span><select id="f_como"></select></label>
       <label class="field"><span>Link do sistema (https://…)</span><input id="f_link" type="url" inputmode="url"></label>
       <label class="field"><span>Login (usuário)</span><input id="f_login"></label>
@@ -164,12 +186,13 @@ const METODOS=[
   {k:"Telefone / presencial",c:"tel"},{k:"A confirmar",c:"conf"}];
 const CONTRATOS=["Ticket Log","Tática","Master Clean"];
 const cls=k=>(METODOS.find(m=>m.k===k)||METODOS[4]).c;
-let rows=[],filtro=null,fct=null,canWrite=null,db=null,editing=null;
+let tab="pref",rows=[],filtro=null,fct=null,canWrite=null,db=null,editing=null;
 const $=id=>document.getElementById(id);
 const brl=v=>Number(v).toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2});
 function el(tag,attrs,...kids){const e=document.createElement(tag);for(const[k,v]of Object.entries(attrs||{})){if(k==="class")e.className=v;else if(k==="style")e.style.cssText=v;else e.setAttribute(k,v)}for(const c of kids){if(c==null)continue;e.append(c.nodeType?c:document.createTextNode(String(c)))}return e}
 function copyBtn(text){const b=el("button",{type:"button",class:"copy","aria-label":"Copiar "+text},"copiar");b.onclick=ev=>{ev.stopPropagation();try{navigator.clipboard.writeText(text).then(()=>{b.textContent="copiado"},()=>{b.textContent="selecione"})}catch(e){b.textContent="selecione"}};return b}
 function pill(k){const c=cls(k);return el("span",{class:"pill",style:`background:var(--m-${c}-bg);color:var(--m-${c})`},k||"A confirmar")}
+const emps=r=>Array.isArray(r.empenhos)?r.empenhos.filter(e=>e&&String(e.num||"").trim()):[];
 const cts=r=>{const a=Array.isArray(r.contratos)?r.contratos.filter(x=>typeof x==="string"&&x.trim()):[];return a};
 function ctChips(r){const w=el("div",{class:"chips"});const a=cts(r);
   if(!a.length){w.append(el("span",{class:"ct prov"},"contrato não informado"));return w}
@@ -199,6 +222,12 @@ function render(){
   const q=$("q").value.trim().toLowerCase(),qd=q.replace(/\D/g,""),only=$("onlyOpen").checked;
   const list=rows.filter(r=>(!filtro||(r.como||"A confirmar")===filtro)&&(!fct||(fct==="__none"?!cts(r).length:cts(r).includes(fct)))&&(!only||r.iss_aberto>0)&&(!q||(r.nome||"").toLowerCase().includes(q)||(qd&&(r.cnpj||"").replace(/\D/g,"").includes(qd))));
   const g=$("grid");g.textContent="";
+  const allCt=[...CONTRATOS,...new Set(list.flatMap(cts).filter(x=>!CONTRATOS.includes(x)))];
+  $("t_pref").textContent=list.length;$("t_emp").textContent=list.reduce((a,r)=>a+emps(r).length,0);$("t_ct").textContent=allCt.filter(k=>list.some(r=>cts(r).includes(k))).length;
+  document.querySelectorAll(".tabs button").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.tab===tab)));
+  g.className=tab==="pref"?"grid":tab==="ct"?"ctgrid":"";
+  if(tab==="emp")return renderEmp(g,list);
+  if(tab==="ct")return renderCt(g,list,allCt);
   if(!list.length){g.append(el("div",{class:"empty"},rows.length?"Nenhuma prefeitura com esses filtros.":"Nenhuma prefeitura cadastrada ainda."));return}
   for(const r of list){
     const card=el("button",{type:"button",class:"card","aria-label":"Abrir "+r.nome},
@@ -208,6 +237,27 @@ function render(){
         ctChips(r)),
       el("div",{class:"cfoot"},el("span",{},r.atualizado_em?"Atualizado em "+r.atualizado_em:"Sem atualização"),el("span",{style:"color:var(--accent);font-weight:700"},"Ver detalhes ›")));
     card.onclick=()=>openDetail(r);g.append(card)}
+}
+function pBtn(r){const b=el("button",{type:"button",class:"pbtn"},r.nome,r.iss_aberto>0?el("span",{class:"v"},"R$ "+brl(r.iss_aberto)):null);b.onclick=()=>openDetail(r);return b}
+function renderEmp(g,list){
+  const its=list.flatMap(r=>emps(r).map(e=>({r,e}))).sort((a,b)=>(Number(a.e.num)||0)-(Number(b.e.num)||0));
+  const box=el("div",{class:"list"},el("div",{class:"lh"},"Empenhos por prefeitura ("+its.length+")"));
+  if(!its.length)box.append(el("div",{class:"empty",style:"border:0"},"Nenhum empenho cadastrado. Abra uma prefeitura e clique em Editar para informar o empenho."));
+  for(const{r,e}of its){const b=el("button",{type:"button",class:"li"},el("span",{class:"num"},e.num),el("span",{class:"pf"},r.nome),el("span",{class:"ds"},e.desc||"—"),el("span",{class:"go"},"Abrir prefeitura ›"));b.onclick=()=>openDetail(r);box.append(b)}
+  g.append(box);
+  const sem=list.filter(r=>!emps(r).length);
+  if(sem.length){const w=el("div",{class:"list",style:"margin-top:14px"},el("div",{class:"lh"},"Sem empenho ainda ("+sem.length+")"));const pb=el("div",{class:"pbtns"});sem.forEach(r=>pb.append(pBtn(r)));w.append(pb);g.append(w)}
+}
+function renderCt(g,list,allCt){
+  let any=false;
+  for(const k of allCt){const ps=list.filter(r=>cts(r).includes(k));if(!ps.length)continue;any=true;
+    const prov=ps.filter(r=>!r.contratos_confirmado).length;
+    const pb=el("div",{class:"pbtns"});ps.forEach(r=>pb.append(pBtn(r)));
+    g.append(el("div",{class:"card",style:"cursor:default"},el("div",{class:"band"},el("p",{class:"name"},k),el("span",{class:"n"},ps.length)),pb,
+      el("div",{class:"cfoot"},el("span",{},prov?prov+" ainda como “provável”":"todas confirmadas"),el("span",{},"R$ "+brl(ps.reduce((a,r)=>a+(Number(r.iss_aberto)||0),0))+" em aberto"))))}
+  const ni=list.filter(r=>!cts(r).length);
+  if(ni.length){any=true;const pb=el("div",{class:"pbtns"});ni.forEach(r=>pb.append(pBtn(r)));g.append(el("div",{class:"card",style:"cursor:default"},el("div",{class:"band"},el("p",{class:"name"},"Contrato não informado"),el("span",{class:"n"},ni.length)),pb))}
+  if(!any)g.append(el("div",{class:"empty"},"Nenhuma prefeitura com esses filtros."));
 }
 function kvList(pairs){const kv=el("dl",{class:"kv"});for(const[l,v,o]of pairs){const t=v&&String(v).trim();let node;
   if(!t)node=el("span",{class:"muted"},"—");
@@ -220,6 +270,8 @@ function openDetail(r){editing=r;$("fTitle").textContent=r.nome;$("fields").hidd
   if(r.iss_aberto>0)d.append(el("div",{class:"iss"},"ISS em aberto em 03/12: R$ ",el("b",{},brl(r.iss_aberto)),r.obs_iss?" · "+r.obs_iss:""));
   d.append(el("div",{class:"opt"},el("h3",{},"Como obter a guia"),kvList([["Forma",r.como||"A confirmar"],["Sistema",r.link,"link"],["Login",r.login,"copy"],["Senha",r.senha_local]])));
   d.append(el("div",{class:"opt"},el("h3",{},"Contatos"),kvList([["E-mail",r.email,"copy"],["Telefone",r.telefone,"copy"],["SOFi / UE",r.ue]])));
+  const es=emps(r);
+  d.append(el("div",{class:"opt"},el("h3",{},"Empenhos"),es.length?kvList(es.map(e=>[e.num,e.desc||"—"])):el("span",{class:"muted"},"Nenhum empenho informado.")));
   d.append(el("div",{class:"opt"},el("h3",{},"Contratos que geram ISS"),ctChips(r)));
   if(r.obs)d.append(el("div",{class:"opt"},el("h3",{},"Passo a passo / observações"),el("p",{style:"margin:0;white-space:pre-wrap;font-size:13.5px"},r.obs)));
   const row=el("div",{class:"row"});const fechar=el("button",{type:"button",class:"btn"},"Fechar");fechar.onclick=closeEdit;row.append(fechar);
@@ -229,6 +281,7 @@ function openEdit(r){editing=r;$("fTitle").textContent="Editar · "+r.nome;$("de
   const s=$("f_como");s.textContent="";METODOS.forEach(m=>s.append(el("option",{value:m.k},m.k)));s.value=r.como||"A confirmar";
   const box=$("f_ct");box.textContent="";const a=cts(r);
   CONTRATOS.forEach((c,i)=>{const id="ct_"+i;box.append(el("label",{for:id},Object.assign(el("input",{type:"checkbox",id,value:c}),{checked:a.includes(c)}),c))});
+  $("f_emp").value=emps(r).map(e=>e.num+(e.desc?" – "+e.desc:"")).join("\n");
   $("f_ctx").value=a.filter(x=>!CONTRATOS.includes(x)).join(", ");
   $("f_link").value=r.link||"";$("f_login").value=r.login||"";$("f_senha").value=r.senha_local||"";$("f_email").value=r.email||"";
   $("f_tel").value=r.telefone||"";$("f_ue").value=r.ue||"";$("f_obs").value=r.obs||"";$("fStatus").textContent="";
@@ -241,11 +294,13 @@ $("form").addEventListener("submit",async e=>{e.preventDefault();if(!editing||!d
   const link=$("f_link").value.trim();
   if(link&&!/^https:\/\//i.test(link)){$("fStatus").textContent="O link precisa começar com https://";return}
   const contratos=[...$("f_ct").querySelectorAll("input:checked")].map(i=>i.value).concat($("f_ctx").value.split(",").map(x=>x.trim()).filter(Boolean));
-  const body={como:$("f_como").value,contratos,contratos_confirmado:true,link,login:$("f_login").value.trim(),senha_local:$("f_senha").value.trim(),email:$("f_email").value.trim(),telefone:$("f_tel").value.trim(),ue:$("f_ue").value.trim(),obs:$("f_obs").value.trim(),atualizado_em:new Date().toLocaleDateString("pt-BR")};
+  const empenhos=$("f_emp").value.split("\n").map(x=>x.trim()).filter(Boolean).map(x=>{const m=x.match(/^(\d[\d./]*)\s*[-–—·:]?\s*(.*)$/);return m?{num:m[1],desc:m[2].trim()}:{num:x,desc:""}});
+  const body={como:$("f_como").value,empenhos,contratos,contratos_confirmado:true,link,login:$("f_login").value.trim(),senha_local:$("f_senha").value.trim(),email:$("f_email").value.trim(),telefone:$("f_tel").value.trim(),ue:$("f_ue").value.trim(),obs:$("f_obs").value.trim(),atualizado_em:new Date().toLocaleDateString("pt-BR")};
   $("fSave").disabled=true;$("fStatus").textContent="Salvando…";
   try{const id=editing.id;await db.collection("prefeituras").doc(id).update(body);const nr=rows.find(x=>x.id===id)||Object.assign({},editing,body);openDetail(Object.assign({},nr,body))}
   catch(err){$("fStatus").textContent=err&&err.code==="invalid_argument"?"Você não tem permissão para editar este painel.":"Não foi possível salvar agora. Tente de novo."}
   finally{$("fSave").disabled=false}});
+document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{tab=b.dataset.tab;render()});
 $("q").addEventListener("input",render);$("onlyOpen").addEventListener("change",render);
 render();
 (async()=>{
