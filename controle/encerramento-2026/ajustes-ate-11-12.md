@@ -63,3 +63,18 @@ Causa: recebimento PROVISÓRIO registrado no SIAD/Portal, falta o definitivo/OLP
 ## 9.9.8.0.2.03.02 – Cota a empenhar elemento/item em 03/12/2026: 835,44 D
 - 4365 · 339037 · 01 · 60·2·0 = 835,44 (sobras do 321 + 331, limpeza Tática) → bate com o crédito 4365 3390 60·2·0 (835,44). 37.01 fonte 60 é item controlado (cota por item). Ação 4365 ≠ ação do contrato atual (320 = 4374) → informar no ofício como ociosa (60.2)
 - 39.19 (Simpress) já não tem cota sobrando
+
+## 2.1.8.8.1.88 – Outros valores restituíveis (ISS retido) em 03/12/2026: 1.224,50 C (aux.: ano · CNPJ prefeitura · GMIFP)
+| CNPJ | Prefeitura | 3900522 SEMAD | 3900731 PRF | 3900832 DER |
+|---|---|---|---|---|
+| 16.784.720/0001-25 | Formiga | 13,13 | 16,73 | |
+| 17.963.083/0001-17 | ? | | 2,66 | |
+| 18.241.745/0001-08 | ? | | 373,17 | |
+| 18.349.894/0001-95 | ? | | 11,97 | |
+| 18.404.780/0001-09 | ? | 143,97 | 109,00 | |
+| 18.414.565/0001-80 | ? | | 22,46 | |
+| 18.602.011/0001-07 | ? | | 78,88 | |
+| 18.715.383/0001-40 | Belo Horizonte | 120,89 | 3,23 | 22,35 |
+| 20.622.890/0001-80 | Governador Valadares | | 300,35 | |
+| 24.996.969/0001-22 | ? | | 5,71 | |
+Ver no Extrato de cada linha a data/competência da retenção → recolher antes do vencimento de cada prefeitura (evitar juros/multa)
