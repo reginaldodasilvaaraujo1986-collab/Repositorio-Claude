@@ -66,3 +66,12 @@ A fazer: lista de contratos vigentes × saldo a executar; contratos vencidos com
 - [ ] UE 1250058: situação (pedir à DF2)
 
 Modelo Word conferido com os Anexos B e C oficiais em 01/12/2026: notas numeradas 1–15 por linha do Anexo B; Anexo C completo (atos potenciais ATIVOS e PASSIVOS, colunas 7.1 | 8.1); colunas prévia 30/11 + 31/12 (item 2.1.3).
+
+## Prévia 30/11/2026 (balancete mensal NOV/2026, 99›03, gerado 01/12/2026) – controle/balancetes/balancete-PCASP-2026-11.pdf
+- Caixa 1.1.1: 461.155,46 D (bancos 1.1.1.1.1.02 305.825,13 · CMI/CIT 1.1.1.1.2.01.02 153.989,62 · cota financeira 1.1.1.1.2.02.01.01.01 1.340,71)
+- 2.1.3.1.1.01 Fornecedores 291.961,96 C · 2.1.8.9.1.01 Investimentos 11.511,01 C · 2.1.8.8.1.01 IRRF 0,00 · 2.1.8.8.1.03 INSS 451,42 C · 2.1.8.8.1.88 ISS 1.590,72 C · Passivo circulante 305.515,11 C
+- RCC: 291.961,96 + 11.511,01 = 303.472,97 = 6.2.2.1.3.02 3.460,26 + 6.2.2.1.3.03 300.012,71 + 6.3.1.3 0 + 6.3.2.1 0 → FECHA
+- 6.2.2.1.1 Crédito disponível 383.323,68 C · 6.2.2.1.3.01 Empenhado a liquidar 5.028.331,21 C · 6.2.2.1.3.02 Em liquidação 3.460,26 C (zerar até 31/12)
+- 6.3.1.1 RPNP a liquidar (de 2025) 456.514,86 C (nov: 237.256,88 liquidados e pagos) · 6.3.1.9 cancelados 186.517,47
+- Atos potenciais 7.1 = 8.1: 12.774.225,61 (fornec. a executar 678.761,98 · serviço a executar 5.959.379,18 · comodato 59.703,75 · bens de outra unidade 15.438,74)
+- Adiantamentos/diárias antecipadas 1.1.3.1.1.01.01: 109.524,92 D (comprovar até 30/12)

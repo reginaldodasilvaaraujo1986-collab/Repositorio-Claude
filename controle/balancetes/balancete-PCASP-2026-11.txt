@@ -1,0 +1,283 @@
+PRODEMGE                                                                    ESTADO DE MINAS GERAIS                                                                       PAGINA:   1
+RGDRD34T/II                                                             B A L A N C E T E M E N S A L                                              DATA: 01/12/2026 - HORA: 21:19:59
+                                                                            REF.: NOVEMBRO DE 2026
+UNIDADE ORCAMENTARIA: 1251 - POLICIA MILITAR DO ESTADO DE MINAS GERAIS
+UNIDADE EXECUTORA: 1250 057 - CPE PMMG
+_____________________________________________________________________________________________________________________________________________________________________________________
+CONTA                       DESCRICAO                                                             SALDO ANTERIOR          DEBITO NO MES       CREDITO NO MES          SALDO ATUAL
+_____________________________________________________________________________________________________________________________________________________________________________________
+1                           ATIVO                                                                    80.546.175,69 D        13.566.560,30        22.428.390,04        71.684.345,95 D
+1.1                         ATIVO CIRCULANTE                                                         10.274.277,94 D         4.858.190,07         4.926.077,53        10.206.390,48 D
+1.1.1                       CAIXA E EQUIVALENTES DE CAIXA                                               617.557,58 D         3.759.103,06         3.915.505,18           461.155,46 D
+1.1.1.1                     CAIXA E EQUIVALENTES DE CAIXA EM MOEDA NACIONAL                             617.557,58 D         3.759.103,06         3.915.505,18           461.155,46 D
+1.1.1.1.1                   CAIXA E EQUIVALENTES DE CAIXA EM MOEDA NACIONAL - CONSOLIDACAO              307.829,50 D         3.410.875,94         3.412.880,31           305.825,13 D
+1.1.1.1.1.02                BANCOS CONTA MOVIMENTO                                                      307.829,50 D         1.484.920,96         1.486.925,33           305.825,13 D
+1.1.1.1.1.07                O.P. BANCARIAS/TRANSFERENCIAS FINANCEIRAS A COMPENSAR - DEMAIS RE                 0,00           1.925.954,98         1.925.954,98                 0,00
+                              CURSOS - CONTA MOVIMENTO E CONTAS INTERNAS
+1.1.1.1.2                   CAIXA E EQUIVALENTES DE CAIXA EM MOEDA NACIONAL - INTRA OFSS                309.728,08 D           348.227,12           502.624,87           155.330,33 D
+1.1.1.1.2.01                RECURSOS DE MOVIMENTACOES DA UNIDADE TESOURARIA                             308.679,35 D           285.592,68           440.282,41           153.989,62 D
+1.1.1.1.2.01.02             CONTAS DE MOVIMENTACAO INTERNA - CMI/CIT                                    308.679,35 D           285.592,68           440.282,41           153.989,62 D
+1.1.1.1.2.02                MOVIMENTACAO FINANCEIRA ESCRITURAL                                            1.048,73 D            62.634,44            62.342,46             1.340,71 D
+1.1.1.1.2.02.01             RECURSOS UNIDADE FINANCEIRA CENTRAL                                           1.048,73 D            62.634,44            62.342,46             1.340,71 D
+1.1.1.1.2.02.01.01          COTA FINANCEIRA - RECURSOS TESOURO ESTADUAL                                   1.048,73 D            62.634,44            62.342,46             1.340,71 D
+1.1.1.1.2.02.01.01.01       COTA FINANCEIRA A UTILIZAR                                                    1.048,73 D            31.463,21            31.171,23             1.340,71 D
+1.1.1.1.2.02.01.01.02       O.P. BANCARIAS/TRANSFERENCIA FINANCEIRA A COMPENSAR - RECURSO DO                  0,00              31.171,23            31.171,23                 0,00
+                              TESOURO
+1.1.3                       DEMAIS CREDITOS E VALORES A CURTO PRAZO                                      15.157,03 D           748.943,10           587.014,56           177.085,57 D
+1.1.3.1                     ADIANTAMENTOS CONCEDIDOS                                                     15.157,03 D           748.943,10           587.014,56           177.085,57 D
+1.1.3.1.1                   ADIANTAMENTOS CONCEDIDOS - CONSOLIDACAO                                      15.157,03 D           748.943,10           587.014,56           177.085,57 D
+1.1.3.1.1.01                ADIANTAMENTOS CONCEDIDOS A PESSOAL                                           15.157,03 D           748.943,10           587.014,56           177.085,57 D
+1.1.3.1.1.01.01             ADIANTAMENTOS/DIARIAS ANTECIPADAS CONCEDIDOS A PESSOAL                        6.114,26 D           137.567,82            34.157,16           109.524,92 D
+1.1.3.1.1.01.90             ADIANTAMENTOS/DIARIAS DE VIAGEM A CONCEDER A PESSOAL                          9.042,77 D           611.375,28           552.857,40            67.560,65 D
+1.1.5                       ESTOQUES                                                                  9.641.563,33 D           350.143,91           423.557,79         9.568.149,45 D
+1.1.5.6                     ALMOXARIFADO                                                              9.641.563,33 D           350.143,91           423.557,79         9.568.149,45 D
+1.1.5.6.1                   ALMOXARIFADO - CONSOLIDACAO                                               9.641.563,33 D           350.143,91           423.557,79         9.568.149,45 D
+1.1.5.6.1.01                MATERIAL DE CONSUMO                                                       9.639.571,05 D           350.016,48           423.442,03         9.566.145,50 D
+1.1.5.6.1.02                MEDICAMENTOS E PRODUTOS LABORATORIAIS                                         1.992,28 D               127,43               115,76             2.003,95 D
+1.2                         ATIVO NAO CIRCULANTE                                                     70.271.897,75 D         8.708.370,23        17.502.312,51        61.477.955,47 D
+1.2.3                       IMOBILIZADO                                                              70.271.897,75 D         8.708.370,23        17.502.312,51        61.477.955,47 D
+1.2.3.1                     BENS MOVEIS                                                              92.346.786,23 D         8.702.384,15         5.902.146,12        95.147.024,26 D
+1.2.3.1.1                   BENS MOVEIS - CONSOLIDACAO                                               92.346.786,23 D         8.702.384,15         5.902.146,12        95.147.024,26 D
+1.2.3.1.1.01                BENS MOVEIS                                                              92.316.061,89 D         3.074.683,07           291.639,00        95.099.105,96 D
+1.2.3.1.1.04                BENS MOVEIS A TRANSFERIR                                                     30.724,34 D           270.564,39           253.370,43            47.918,30 D
+1.2.3.1.1.88                BENS MOVEIS A INCORPORAR                                                    239.651,03 D         2.685.935,19         2.671.201,50           254.384,72 D
+1.2.3.1.1.88.01             BENS MOVEIS A INCORPORAR                                                    239.651,03 D         2.685.935,19         2.671.201,50           254.384,72 D
+1.2.3.1.1.99                (-)BENS MOVEIS A INCORPORAR POR TRANSFERENCIA                               239.651,03 C         2.671.201,50         2.685.935,19           254.384,72 C
+1.2.3.1.1.99.02             (-)BENS MOVEIS A INCORPORAR/TRANSFERENCIA                                   239.651,03 C         2.671.201,50         2.685.935,19           254.384,72 C
+1.2.3.2                     BENS IMOVEIS                                                             10.834.004,73 D                 0,00        10.834.004,73                 0,00
+1.2.3.2.1                   BENS IMOVEIS - CONSOLIDACAO                                              10.834.004,73 D                 0,00        10.834.004,73                 0,00
+1.2.3.2.1.03                OBRAS E INSTALACOES EM ANDAMENTO                                         10.834.004,73 D                 0,00        10.834.004,73                 0,00
+1.2.3.8                     (-) DEPRECIACAO, EXAUSTAO E AMORTIZACAO ACUMULADAS                       32.908.893,21 C             5.986,08           766.161,66        33.669.068,79 C
+1.2.3.8.1                   (-) DEPRECIACAO, EXAUSTAO E AMORTIZACAO ACUMULADAS - CONSOLIDACAO        32.908.893,21 C             5.986,08           766.161,66        33.669.068,79 C
+1.2.3.8.1.01                (-) DEPRECIACAO ACUMULADA - BENS MOVEIS                                  32.908.893,21 C             5.986,08           766.161,66        33.669.068,79 C
+2                           PASSIVO E PATRIMONIO LIQUIDO                                             87.495.390,64 C         2.003.894,38         2.178.041,18        87.669.537,44 C
+2.1                         PASSIVO CIRCULANTE                                                          225.493,20 C         2.003.894,38         2.083.916,29           305.515,11 C
+2.1.3                       FORNECEDORES E CONTAS A PAGAR A CURTO PRAZO                                  97.010,59 C         1.779.455,90         1.974.407,27           291.961,96 C
+2.1.3.1                     FORNECEDORES E CONTAS A PAGAR NACIONAIS A CURTO PRAZO                        97.010,59 C         1.779.455,90         1.974.407,27           291.961,96 C
+2.1.3.1.1                   FORNECEDORES E CONTAS A PAGAR NACIONAIS A CURTO PRAZO - CONSOLIDA            97.010,59 C         1.779.455,90         1.974.407,27           291.961,96 C
+                              CAO
+2.1.3.1.1.01                FORNECEDORES E CONTAS A PAGAR                                                97.010,59 C         1.779.455,90         1.974.407,27           291.961,96 C
+PRODEMGE                                                                    ESTADO DE MINAS GERAIS                                                                       PAGINA:   2
+RGDRD34T/II                                                             B A L A N C E T E M E N S A L                                              DATA: 01/12/2026 - HORA: 21:19:59
+                                                                            REF.: NOVEMBRO DE 2026
+UNIDADE ORCAMENTARIA: 1251 - POLICIA MILITAR DO ESTADO DE MINAS GERAIS
+UNIDADE EXECUTORA: 1250 057 - CPE PMMG
+_____________________________________________________________________________________________________________________________________________________________________________________
+CONTA                       DESCRICAO                                                             SALDO ANTERIOR          DEBITO NO MES       CREDITO NO MES          SALDO ATUAL
+_____________________________________________________________________________________________________________________________________________________________________________________
+2.1.8                       DEMAIS OBRIGACOES A CURTO PRAZO                                             128.482,61 C           224.438,48           109.509,02            13.553,15 C
+2.1.8.8                     VALORES RESTITUIVEIS                                                          8.038,33 C            47.773,04            41.776,85             2.042,14 C
+2.1.8.8.1                   VALORES RESTITUIVEIS - CONSOLIDACAO                                           8.038,33 C            47.773,04            41.776,85             2.042,14 C
+2.1.8.8.1.01                IMPOSTO SOBRE A RENDA RETIDO NA FONTE                                             0,00              17.440,11            17.440,11                 0,00
+2.1.8.8.1.03                CONTRIBUICOES/RETENCOES/DESCONTOS INSTITUTOS/ENTIDADES DE PREVIDE             6.701,33 C            20.582,94            14.333,03               451,42 C
+                              NCIA
+2.1.8.8.1.88                OUTROS VALORES RESTITUIVEIS                                                   1.337,00 C             9.749,99            10.003,71             1.590,72 C
+2.1.8.9                     OUTRAS OBRIGACOES A CURTO PRAZO                                             120.444,28 C           176.665,44            67.732,17            11.511,01 C
+2.1.8.9.1                   OUTRAS OBRIGACOES A CURTO PRAZO - CONSOLIDACAO                              120.444,28 C           176.665,44            67.732,17            11.511,01 C
+2.1.8.9.1.01                OBRIG LIQ A PAGAR INVESTIMENTOS GRUPO DESPESA 4                             120.444,28 C           176.665,44            67.732,17            11.511,01 C
+2.3                         PATRIMONIO LIQUIDO                                                       87.269.897,44 C                 0,00            94.124,89        87.364.022,33 C
+2.3.6                       DEMAIS RESERVAS                                                                   0,00                   0,00            94.124,89            94.124,89 C
+2.3.6.1                     RESERVA DE REAVALIACAO                                                            0,00                   0,00            94.124,89            94.124,89 C
+2.3.6.1.1                   RESERVA DE REAVALIACAO - CONSOLIDACAO                                             0,00                   0,00            94.124,89            94.124,89 C
+2.3.6.1.1.01                RESERVA DE REAVALIACAO                                                            0,00                   0,00            94.124,89            94.124,89 C
+2.3.7                       RESULTADOS ACUMULADOS                                                    87.269.897,44 C                 0,00                 0,00        87.269.897,44 C
+2.3.7.1                     SUPERAVITS OU DEFICITS ACUMULADOS                                        87.269.897,44 C                 0,00                 0,00        87.269.897,44 C
+2.3.7.1.1                   SUPERAVITS OU DEFICITS ACUMULADOS - CONSOLIDACAO                         15.221.520,48 D                 0,00                 0,00        15.221.520,48 D
+2.3.7.1.1.02                SUPERAVITS OU DEFICITS DE EXERCICIOS ANTERIORES                          15.221.520,48 D                 0,00                 0,00        15.221.520,48 D
+2.3.7.1.2                   SUPERAVITS OU DEFICITS ACUMULADOS - INTRA OFSS                          102.491.417,92 C                 0,00                 0,00       102.491.417,92 C
+2.3.7.1.2.02                SUPERAVITS OU DEFICITS DE EXERCICIOS ANTERIORES                         102.491.417,92 C                 0,00                 0,00       102.491.417,92 C
+3                           VARIACAO PATRIMONIAL DIMINUTIVA                                          25.301.824,60 D        14.149.504,67             5.691,51        39.445.637,76 D
+3.3                         USO DE BENS, SERVICOS E CONSUMO DE CAPITAL FIXO                          20.480.608,15 D         2.985.039,68             4.891,04        23.460.756,79 D
+3.3.1                       USO DE MATERIAL DE CONSUMO                                                6.071.108,41 D           422.758,79                 0,00         6.493.867,20 D
+3.3.1.1                     CONSUMO DE MATERIAL                                                       6.071.108,41 D           422.758,79                 0,00         6.493.867,20 D
+3.3.1.1.1                   CONSUMO DE MATERIAL - CONSOLIDACAO                                        6.071.108,41 D           422.758,79                 0,00         6.493.867,20 D
+3.3.1.1.1.01                CONSUMO DE MATERIAL/MEDICAMENTOS                                          6.071.108,41 D           422.758,79                 0,00         6.493.867,20 D
+3.3.2                       SERVICOS                                                                  6.669.505,54 D         1.796.119,23             4.891,04         8.460.733,73 D
+3.3.2.1                     DIARIAS                                                                   2.887.566,83 D           441.282,86             3.624,00         3.325.225,69 D
+3.3.2.1.1                   DIARIAS - CONSOLIDACAO                                                    2.887.566,83 D           441.282,86             3.624,00         3.325.225,69 D
+3.3.2.1.1.01                DIARIAS DE VIAGEM-PESSOAL CIVIL/MILITAR                                   2.887.566,83 D           441.282,86             3.624,00         3.325.225,69 D
+3.3.2.2                     SERVICOS TERCEIROS - PF                                                       7.931,70 D               395,28                 0,00             8.326,98 D
+3.3.2.2.1                   SERVICOS TERCEIROS - PF - CONSOLIDACAO                                        7.931,70 D               395,28                 0,00             8.326,98 D
+3.3.2.2.1.01                SERVICOS TERCEIROS - PF                                                       7.931,70 D               395,28                 0,00             8.326,98 D
+3.3.2.3                     SERVICOS TERCEIROS - PJ                                                   3.774.007,01 D         1.354.441,09             1.267,04         5.127.181,06 D
+3.3.2.3.1                   SERVICOS TERCEIROS - PJ - CONSOLIDACAO                                    3.774.007,01 D         1.354.441,09             1.267,04         5.127.181,06 D
+3.3.2.3.1.01                SERVICOS TERCEIROS - PJ                                                   3.774.007,01 D         1.354.441,09             1.267,04         5.127.181,06 D
+3.3.3                       DEPRECIACAO, AMORTIZACAO E EXAUSTAO                                       7.739.994,20 D           766.161,66                 0,00         8.506.155,86 D
+3.3.3.1                     DEPRECIACAO                                                               7.739.994,20 D           766.161,66                 0,00         8.506.155,86 D
+3.3.3.1.1                   DEPRECIACAO - CONSOLIDACAO                                                7.739.994,20 D           766.161,66                 0,00         8.506.155,86 D
+3.3.3.1.1.01                DEPRECIACAO DE BENS MOVEIS                                                7.739.994,20 D           766.161,66                 0,00         8.506.155,86 D
+3.4                         VARIACOES PATRIMONIAIS DIMINUTIVAS FINANCEIRAS                                  911,93 D               299,92                 1,47             1.210,38 D
+3.4.2                       JUROS E ENCARGOS DE MORA                                                        911,93 D               299,92                 1,47             1.210,38 D
+3.4.2.3                     JUROS E ENCARGOS DE MORA DE AQUISICAO DE BENS E SERVICOS                        911,93 D               299,92                 1,47             1.210,38 D
+3.4.2.3.1                   JUROS E ENCARGOS DE MORA DE AQUISICAO DE BENS E SERVICOS - CONSOL               911,93 D               299,92                 1,47             1.210,38 D
+                              IDACAO
+3.4.2.3.1.01                JUROS E ENCARGOS DE MORA DE AQUISICAO DE BENS E SERVICOS                        911,93 D               299,92                 1,47             1.210,38 D
+3.5                         TRANSFERENCIAS E DELEGACOES CONCEDIDAS                                      102.733,97 D             4.928,51                 0,00           107.662,48 D
+3.5.1                       TRANSFERENCIAS INTRAGOVERNAMENTAIS                                          102.733,97 D             4.928,51                 0,00           107.662,48 D
+3.5.1.1                     TRANSFERENCIAS CONCEDIDAS PARA A EXECUCAO ORCAMENTARIA                      102.733,97 D             4.928,51                 0,00           107.662,48 D
+PRODEMGE                                                                    ESTADO DE MINAS GERAIS                                                                       PAGINA:   3
+RGDRD34T/II                                                             B A L A N C E T E M E N S A L                                              DATA: 01/12/2026 - HORA: 21:19:59
+                                                                            REF.: NOVEMBRO DE 2026
+UNIDADE ORCAMENTARIA: 1251 - POLICIA MILITAR DO ESTADO DE MINAS GERAIS
+UNIDADE EXECUTORA: 1250 057 - CPE PMMG
+_____________________________________________________________________________________________________________________________________________________________________________________
+CONTA                       DESCRICAO                                                             SALDO ANTERIOR          DEBITO NO MES       CREDITO NO MES          SALDO ATUAL
+_____________________________________________________________________________________________________________________________________________________________________________________
+3.5.1.1.2                   TRANSFERENCIAS CONCEDIDAS PARA A EXECUCAO ORCAMENTARIA - INTRA OF           102.733,97 D             4.928,51                 0,00           107.662,48 D
+                              SS
+3.5.1.1.2.99                OUTRAS MOVIMENTACOES ORCAMENTARIAS                                          102.733,97 D             4.928,51                 0,00           107.662,48 D
+3.5.1.1.2.99.02             OPERACOES FINANCEIRAS PASSIVAS ENTRE UNIDADES SETORIAIS                         298,74 D                 0,00                 0,00               298,74 D
+3.5.1.1.2.99.99             RESTITUICAO COTA FINANCEIRA RECEBIDA                                        102.435,23 D             4.928,51                 0,00           107.363,74 D
+3.5.1.1.2.99.99.03          RESTITUICAO COTA FINANCEIRA RECEBIDA UNIDADE FINANCEIRA ORGAO               102.435,23 D             4.928,51                 0,00           107.363,74 D
+3.6                         DESVALORIZACAO E PERDA DE ATIVOS E INCORPORACAO DE PASSIVOS                 129.045,15 D            16.228,53                 0,00           145.273,68 D
+3.6.1                       REAVALIACAO, REDUCAO A VALOR RECUPERAVEL E AJUSTE PARA PERDAS                     0,00              16.228,53                 0,00            16.228,53 D
+3.6.1.1                     REAVALIACAO DE IMOBILIZADO                                                        0,00              16.228,53                 0,00            16.228,53 D
+3.6.1.1.1                   REAVALIACAO DE IMOBILIZADO - CONSOLIDACAO                                         0,00              16.228,53                 0,00            16.228,53 D
+3.6.1.1.1.01                REAVALIACAO BENS MOVEIS                                                           0,00              16.228,53                 0,00            16.228,53 D
+3.6.5                       DESINCORPORACAO DE ATIVOS                                                   129.045,15 D                 0,00                 0,00           129.045,15 D
+3.6.5.1                     DESINCORPORACAO DE ATIVOS                                                   129.045,15 D                 0,00                 0,00           129.045,15 D
+3.6.5.1.1                   DESINCORPORACAO DE ATIVOS - CONSOLIDACAO                                    129.045,15 D                 0,00                 0,00           129.045,15 D
+3.6.5.1.1.02                OUTRAS DESINCORPORACOES DE ATIVOS-IMOBILIZADO                               128.948,36 D                 0,00                 0,00           128.948,36 D
+3.6.5.1.1.03                DESINCORPORACAO DE IMOBILIZADO - BENS MOVEIS                                     96,79 D                 0,00                 0,00                96,79 D
+3.7                         TRIBUTARIAS                                                                   2.144,07 D                 0,00                 0,00             2.144,07 D
+3.7.1                       IMPOSTOS, TAXAS E CONTRIBUICOES DE MELHORIA                                   2.144,07 D                 0,00                 0,00             2.144,07 D
+3.7.1.2                     TAXAS                                                                         2.144,07 D                 0,00                 0,00             2.144,07 D
+3.7.1.2.1                   TAXAS - CONSOLIDACAO                                                          2.144,07 D                 0,00                 0,00             2.144,07 D
+3.7.1.2.1.03                TAXA DE LIMPEZA PUBLICA E COLETA DE RESIDUOS                                  2.144,07 D                 0,00                 0,00             2.144,07 D
+3.9                         OUTRAS VARIACOES PATRIMONIAIS DIMINUTIVAS                                 4.586.381,33 D        11.143.008,03               799,00        15.728.590,36 D
+3.9.9                       DIVERSAS VARIACOES PATRIMONIAIS DIMINUTIVAS                               4.586.381,33 D        11.143.008,03               799,00        15.728.590,36 D
+3.9.9.6                     INDENIZACOES, RESTITUICOES E RESSARCIMENTOS                                   2.800,00 D                 0,00                 0,00             2.800,00 D
+3.9.9.6.1                   INDENIZACOES, RESTITUICOES E RESSARCIMENTOS - CONSOLIDACAO                    2.800,00 D                 0,00                 0,00             2.800,00 D
+3.9.9.6.1.01                INDENIZACOES E RESTITUICOES                                                   2.800,00 D                 0,00                 0,00             2.800,00 D
+3.9.9.9                     VARIACOES PATRIMONIAIS DIMINUTIVAS DECORRENTES DE FATOS GERADORES         4.583.581,33 D        11.143.008,03               799,00        15.725.790,36 D
+                                DIVERSOS
+3.9.9.9.1                   VARIACOES PATRIMONIAIS DIMINUTIVAS DECORRENTES DE FATOS GERADORES               366,00 D        10.834.004,73                 0,00        10.834.370,73 D
+                                DIVERSOS - CONSOLIDACAO
+3.9.9.9.1.06                BAIXA DE BENS E DIREITOS                                                        366,00 D        10.834.004,73                 0,00        10.834.370,73 D
+3.9.9.9.2                   VARIACOES PATRIMONIAIS DIMINUTIVAS DECORRENTES DE FATOS GERADORES         4.583.215,33 D           309.003,30               799,00         4.891.419,63 D
+                                DIVERSOS - INTRA OFSS
+3.9.9.9.2.09                BENS MOVEIS DESINCORPORADOS POR TRANSFERENCIA                             3.957.555,02 D           232.768,43                 0,00         4.190.323,45 D
+3.9.9.9.2.88                VARIACOES PATRIMONIAIS DIMINUTIVAS DECORRENTES DE FATOS GERADORES           625.660,31 D            76.234,87               799,00           701.096,18 D
+                                DIVERSOS - INTRA OFSS
+3.9.9.9.2.88.02             VARIACOES PATRIMONIAIS DIMINUTIVAS DECORRENTES DE OUTROS FATOS GE           625.660,31 D            76.234,87               799,00           701.096,18 D
+                              RADORES
+4                           VARIACAO PATRIMONIAL AUMENTATIVA                                         18.352.609,65 C                 0,00         5.107.836,62        23.460.446,27 C
+4.5                         TRANSFERENCIAS E DELEGACOES RECEBIDAS                                     7.713.304,08 C                 0,00         1.796.596,53         9.509.900,61 C
+4.5.1                       TRANSFERENCIAS INTRAGOVERNAMENTAIS                                        7.713.304,08 C                 0,00         1.796.596,53         9.509.900,61 C
+4.5.1.1                     TRANSFERENCIAS RECEBIDAS PARA A EXECUCAO ORCAMENTARIA                     7.713.304,08 C                 0,00         1.796.596,53         9.509.900,61 C
+4.5.1.1.2                   TRANSFERENCIAS RECEBIDAS PARA A EXECUCAO ORCAMENTARIA - INTRA OFS         7.713.304,08 C                 0,00         1.796.596,53         9.509.900,61 C
+                              S
+4.5.1.1.2.01                COTA FINANCEIRA RECEBIDA                                                  7.674.400,33 C                 0,00         1.764.841,34         9.439.241,67 C
+4.5.1.1.2.01.02             COTA FINANCEIRA RECEBIDA UNIDADE FINANCEIRA ORGAO                         7.674.400,33 C                 0,00         1.764.841,34         9.439.241,67 C
+4.5.1.1.2.02                REPASSES RECEBIDOS                                                           38.034,48 C                 0,00            31.463,21            69.497,69 C
+4.5.1.1.2.02.01             REPASSES RECEBIDOS RECURSOS DO TESOURO ESTADUAL                              38.034,48 C                 0,00            31.463,21            69.497,69 C
+4.5.1.1.2.99                OUTRAS MOVIMENTACOES ORCAMENTARIAS                                              869,27 C                 0,00               291,98             1.161,25 C
+4.5.1.1.2.99.02             OPERACOES FINANCEIRAS ATIVAS ENTRE UNIDADES SETORIAIS                           869,27 C                 0,00               291,98             1.161,25 C
+4.6                         VALORIZACAO E GANHOS COM ATIVOS E DESINCORPORACAO DE PASSIVOS             7.757.898,41 C                 0,00           563.462,72         8.321.361,13 C
+PRODEMGE                                                                    ESTADO DE MINAS GERAIS                                                                       PAGINA:   4
+RGDRD34T/II                                                             B A L A N C E T E M E N S A L                                              DATA: 01/12/2026 - HORA: 21:19:59
+                                                                            REF.: NOVEMBRO DE 2026
+UNIDADE ORCAMENTARIA: 1251 - POLICIA MILITAR DO ESTADO DE MINAS GERAIS
+UNIDADE EXECUTORA: 1250 057 - CPE PMMG
+_____________________________________________________________________________________________________________________________________________________________________________________
+CONTA                       DESCRICAO                                                             SALDO ANTERIOR          DEBITO NO MES       CREDITO NO MES          SALDO ATUAL
+_____________________________________________________________________________________________________________________________________________________________________________________
+4.6.3                       GANHOS COM INCORPORACAO DE ATIVOS                                         7.757.898,41 C                 0,00           563.462,72         8.321.361,13 C
+4.6.3.9                     OUTROS GANHOS COM INCORPORACAO DE ATIVOS                                  7.757.898,41 C                 0,00           563.462,72         8.321.361,13 C
+4.6.3.9.1                   OUTROS GANHOS COM INCORPORACAO DE ATIVOS - CONSOLIDACAO                   7.757.898,41 C                 0,00           563.462,72         8.321.361,13 C
+4.6.3.9.1.01                INCORPORACAO DE ESTOQUES                                                  5.852.681,41 C                 0,00           342.440,21         6.195.121,62 C
+4.6.3.9.1.03                INCORPORACAO DE BENS MOVEIS                                               1.905.217,00 C                 0,00           221.022,51         2.126.239,51 C
+4.9                         OUTRAS VARIACOES PATRIMONIAIS AUMENTATIVAS                                2.881.407,16 C                 0,00         2.747.777,37         5.629.184,53 C
+4.9.9                       DIVERSAS VARIACOES PATRIMONIAIS AUMENTATIVAS                              2.881.407,16 C                 0,00         2.747.777,37         5.629.184,53 C
+4.9.9.9                     VARIACOES PATRIMONIAIS AUMENTATIVAS DECORRENTES DE FATOS GERADORE         2.881.407,16 C                 0,00         2.747.777,37         5.629.184,53 C
+                              S DIVERSOS
+4.9.9.9.1                   VARIACOES PATRIMONIAIS AUMENTATIVAS DECORRENTES DE FATOS GERADORE            48.034,43 C                 0,00             1.140,00            49.174,43 C
+                              S DIVERSOS - CONSOLIDACAO
+4.9.9.9.1.09                REVERSAO DE DEPRECIACAO/AMORTIZACAO/EXAUSTAO E REAVALIACAO DE BEN            47.668,43 C                 0,00             1.140,00            48.808,43 C
+                              S
+4.9.9.9.1.77                VARIACOES PATRIMONIAIS AUMENTATIVAS - BALANCO FINANCEIRO                        366,00 C                 0,00                 0,00               366,00 C
+4.9.9.9.1.77.01             VARIACAO PATRIMONIAL AUMENTATIVA FATOS DIVERSOS BALANCO FINANCEIR               366,00 C                 0,00                 0,00               366,00 C
+                              O
+4.9.9.9.1.77.01.04          VARIACAO PATRIMONIAL AUMENTATIVA OBRIG LIQ PAGAR EXERC ANTERIOR R               366,00 C                 0,00                 0,00               366,00 C
+                              PP B.F.
+4.9.9.9.2                   VARIACOES PATRIMONIAIS AUMENTATIVAS DECORRENTES DE FATOS GERADORE         2.833.372,73 C                 0,00         2.746.637,37         5.580.010,10 C
+                              S DIVERSOS - INTRA OFSS
+4.9.9.9.2.11                BENS MOVEIS INCORPORADOS POR TRANSFERENCIA                                2.207.712,42 C                 0,00         2.671.201,50         4.878.913,92 C
+4.9.9.9.2.88                VARIACOES PATRIMONIAIS AUMENTATIVAS DECORRENTES DE FATOS GERADORE           625.660,31 C                 0,00            75.435,87           701.096,18 C
+                              S DIVERSOS - INTRA OFSS
+4.9.9.9.2.88.02             VARIACOES PATRIMONIAIS AUMENTATIVAS DECORRENTES DE OUTROS FATOS G           625.660,31 C                 0,00            75.435,87           701.096,18 C
+                              ERADORES
+5                           CONTROLES DA APROVACAO DO PLANEJAMENTO E ORCAMENTO                       12.598.672,16 D         2.683.677,23            27.410,53        15.254.938,86 D
+5.2                         ORCAMENTO APROVADO                                                       10.374.906,77 D         2.683.677,23            27.410,53        13.031.173,47 D
+5.2.2                       FIXACAO DA DESPESA                                                       10.374.906,77 D         2.683.677,23            27.410,53        13.031.173,47 D
+5.2.2.2                     MOVIMENTACAO DE CREDITOS RECEBIDOS                                       10.374.906,77 D         2.683.677,23            27.410,53        13.031.173,47 D
+5.2.2.2.9                   OUTRAS DESCENTRALIZACOES DE CREDITOS                                     10.374.906,77 D         2.683.677,23            27.410,53        13.031.173,47 D
+5.2.2.2.9.01                DESCENTRALIZACAO DE CREDITOS RECEBIDOS DO ORCAMENTO DA DESPESA              298.522,12 D             4.044,00                 0,00           302.566,12 D
+5.2.2.2.9.02                DESCENTRALIZACAO DE CREDITO RECEBIDO P/REPASSE                           10.076.384,65 D         2.679.633,23            27.410,53        12.728.607,35 D
+5.3                         INSCRICAO DE RESTOS A PAGAR                                               2.223.765,39 D                 0,00                 0,00         2.223.765,39 D
+5.3.1                       INSCRICAO DE RESTOS A PAGAR NAO PROCESSADOS                               2.152.242,32 D                 0,00                 0,00         2.152.242,32 D
+5.3.1.1                     RESTOS A PAGAR NAO PROCESSADOS INSCRITOS                                  2.152.242,32 D                 0,00                 0,00         2.152.242,32 D
+5.3.2                       INSCRICAO DE RESTOS A PAGAR PROCESSADOS                                      71.523,07 D                 0,00                 0,00            71.523,07 D
+5.3.2.1                     RESTOS A PAGAR PROCESSADOS INSCRITOS                                         71.523,07 D                 0,00                 0,00            71.523,07 D
+6                           CONTROLES DA EXECUCAO DO PLANEJAMENTO E ORCAMENTO                        12.598.672,16 C         6.918.190,69         9.574.457,39        15.254.938,86 C
+6.2                         EXECUCAO DO ORCAMENTO                                                    10.374.906,77 C         6.443.676,93         9.099.943,63        13.031.173,47 C
+6.2.2                       EXECUCAO DA DESPESA                                                      10.374.906,77 C         6.443.676,93         9.099.943,63        13.031.173,47 C
+6.2.2.1                     DISPONIBILIDADES DE CREDITO                                              10.374.906,77 C         6.443.676,93         9.099.943,63        13.031.173,47 C
+6.2.2.1.1                   CREDITO DISPONIVEL                                                          472.849,29 C         2.802.743,39         2.713.217,78           383.323,68 C
+6.2.2.1.3                   CREDITO UTILIZADO                                                         9.902.057,48 C         3.640.933,54         6.386.725,85        12.647.849,79 C
+6.2.2.1.3.01                CREDITO EMPENHADO A LIQUIDAR                                              4.073.374,07 C         1.830.607,11         2.785.564,25         5.028.331,21 C
+6.2.2.1.3.02                CREDITO EMPENHADO EM LIQUIDACAO                                              15.085,40 C            87.061,01            75.435,87             3.460,26 C
+6.2.2.1.3.03                CREDITO EMPENHADO LIQUIDADO A PAGAR                                         202.369,47 C         1.718.065,46         1.815.708,70           300.012,71 C
+6.2.2.1.3.04                CREDITO EMPENHADO LIQUIDADO PAGO                                          5.611.228,54 C             5.199,96         1.710.017,03         7.316.045,61 C
+6.3                         EXECUCAO DE RESTOS A PAGAR                                                2.223.765,39 C           474.513,76           474.513,76         2.223.765,39 C
+6.3.1                       EXECUCAO DE RESTOS A PAGAR NAO PROCESSADOS                                2.152.242,32 C           474.513,76           474.513,76         2.152.242,32 C
+6.3.1.1                     RESTOS A PAGAR NAO PROCESSADOS A LIQUIDAR                                   693.771,74 C           237.256,88                 0,00           456.514,86 C
+6.3.1.3                     RESTOS A PAGAR NAO PROCESSADOS LIQUIDADOS A PAGAR                                 0,00             237.256,88           237.256,88                 0,00
+PRODEMGE                                                                    ESTADO DE MINAS GERAIS                                                                       PAGINA:   5
+RGDRD34T/II                                                             B A L A N C E T E M E N S A L                                              DATA: 01/12/2026 - HORA: 21:19:59
+                                                                            REF.: NOVEMBRO DE 2026
+UNIDADE ORCAMENTARIA: 1251 - POLICIA MILITAR DO ESTADO DE MINAS GERAIS
+UNIDADE EXECUTORA: 1250 057 - CPE PMMG
+_____________________________________________________________________________________________________________________________________________________________________________________
+CONTA                       DESCRICAO                                                             SALDO ANTERIOR          DEBITO NO MES       CREDITO NO MES          SALDO ATUAL
+_____________________________________________________________________________________________________________________________________________________________________________________
+6.3.1.4                     RESTOS A PAGAR NAO PROCESSADOS PAGOS                                      1.271.953,11 C                 0,00           237.256,88         1.509.209,99 C
+6.3.1.9                     RESTOS A PAGAR NAO PROCESSADOS CANCELADOS                                   186.517,47 C                 0,00                 0,00           186.517,47 C
+6.3.2                       EXECUCAO DE RESTOS A PAGAR PROCESSADOS                                       71.523,07 C                 0,00                 0,00            71.523,07 C
+6.3.2.2                     RESTOS A PAGAR PROCESSADOS PAGOS                                             71.157,07 C                 0,00                 0,00            71.157,07 C
+6.3.2.9                     RESTOS A PAGAR PROCESSADOS CANCELADOS                                           366,00 C                 0,00                 0,00               366,00 C
+7                           CONTROLES DEVEDORES                                                      12.423.012,35 D           352.154,73               941,47        12.774.225,61 D
+7.1                         ATOS POTENCIAIS                                                          12.423.012,35 D           352.154,73               941,47        12.774.225,61 D
+7.1.2                       ATOS POTENCIAIS PASSIVOS                                                 12.423.012,35 D           352.154,73               941,47        12.774.225,61 D
+7.1.2.3                     OBRIGACOES CONTRATUAIS                                                   12.346.928,39 D           352.154,73                 0,00        12.699.083,12 D
+7.1.2.3.1                   CONTRATOS DE FORNECIMENTO                                                   861.315,15 D           306.301,54                 0,00         1.167.616,69 D
+7.1.2.3.2                   CONTRATOS DE SERVICO                                                     11.485.613,24 D            45.853,19                 0,00        11.531.466,43 D
+7.1.2.9                     OUTROS ATOS POTENCIAIS PASSIVOS                                              76.083,96 D                 0,00               941,47            75.142,49 D
+7.1.2.9.1                   OUTROS ATOS POTENCIAIS PASSIVOS                                              76.083,96 D                 0,00               941,47            75.142,49 D
+8                           CONTROLES CREDORES                                                       12.423.012,35 C         1.064.669,96         1.415.883,22        12.774.225,61 C
+8.1                         EXECUCAO DOS ATOS POTENCIAIS                                             12.423.012,35 C         1.064.669,96         1.415.883,22        12.774.225,61 C
+8.1.2                       EXECUCAO DOS ATOS POTENCIAIS PASSIVOS                                    12.423.012,35 C         1.064.669,96         1.415.883,22        12.774.225,61 C
+8.1.2.3                     EXECUCAO DE OBRIGACOES CONTRATUAIS                                       12.346.928,39 C         1.063.728,49         1.415.883,22        12.699.083,12 C
+8.1.2.3.1                   CONTRATOS DE FORNECIMENTO                                                   861.315,15 C                 0,00           306.301,54         1.167.616,69 C
+8.1.2.3.1.01                CONTRATOS DE FORNECIMENTO - A EXECUTAR                                      372.460,44 C                 0,00           306.301,54           678.761,98 C
+8.1.2.3.1.02                CONTRATOS DE FORNECIMENTO - EXECUTADOS                                      488.854,71 C                 0,00                 0,00           488.854,71 C
+8.1.2.3.2                   CONTRATOS DE SERVICO                                                     11.485.613,24 C         1.063.728,49         1.109.581,68        11.531.466,43 C
+8.1.2.3.2.01                CONTRATOS DE SERVICO - A EXECUTAR                                         6.974.822,56 C         1.062.512,53            47.069,15         5.959.379,18 C
+8.1.2.3.2.02                CONTRATOS DE SERVICO - EXECUTADOS                                         4.510.790,68 C             1.215,96         1.062.512,53         5.572.087,25 C
+8.1.2.9                     EXECUCAO DE OUTROS ATOS POTENCIAIS PASSIVOS                                  76.083,96 C               941,47                 0,00            75.142,49 C
+8.1.2.9.1                   OUTROS ATOS POTENCIAIS PASSIVOS                                              76.083,96 C               941,47                 0,00            75.142,49 C
+8.1.2.9.1.08                BENS MOVEIS DE TERCEIROS ENTREGUES AO ESTADO P/ USO-CESSAO ONEROS            60.645,22 C               941,47                 0,00            59.703,75 C
+                              A-COMODATO
+8.1.2.9.1.16                BENS MOVEIS RECEBIDOS DE OUTRA UNIDADE ADM DO ESTADO                         15.438,74 C                 0,00                 0,00            15.438,74 C
+_____________________________________________________________________________________________________________________________________________________________________________________
+  T O T A I S                                                                                                 0,00          40.738.651,96        40.738.651,96                 0,00
+_____________________________________________________________________________________________________________________________________________________________________________________
+FONTE: SIAFI-MG
+
+                          CERTIFICAMOS A EXATIDAO DA MOVIMENTACAO CONTABIL EVIDENCIADA NESTE BALANCETE.
+
+
+
+      __________________________________________________                   __________________________________________________
+                           CONTADOR
+
