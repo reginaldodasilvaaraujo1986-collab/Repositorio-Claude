@@ -72,6 +72,7 @@ Despesas da fonte 73.10 (PRF) para pesquisar saldo de empenho (lista da SOFi, ou
 
 - Convênio PMMG x Superintendência da PRF em MG nº 01/2017 = nº SIAFI 9210809 (auxiliar da conta BB traz "2017·11·9210809")
 - 14º TA (assinado 09/11/2026, DOE 14/11/2026): prestação de contas das metas do 4º tri/2026 antecipada para 30/11/2026 (metas proporcionais a out–nov); repasse do 4º tri antecipado para ser executado ainda em 2026 (encerramento do exercício 31/12/2026); término do convênio mantido em 05/01/2027
+- Informado pelo usuário em 03/12/2026: o convênio atual vence (fim em 05/01/2027) e será feito um NOVO; tudo da fonte 73 deve ser finalizado em 2026 (empenhar, liquidar e pagar). RP de 73 após a vigência: confirmar com DF4
 - Contratos do CPE p/ o BPMRv (Pregão 0250457 000036/2026, SEI 1250.01.0024222/2026-09): nº 9525645 Tech Master (CNPJ 49.835.498/0001-00), 93 scanners OBD2 + 93 kits ferramentas + 93 parafusadeiras + 93 boroscópios, 126.237,27, vig. 13/11/2026–12/11/2027 · nº 9525660 Epinet (CNPJ 14.984.352/0001-33), 200 cones tipo barril, 37.600,00, vig. 16/11/2026–15/11/2027
 
 ## Dotação (PARO 2026, Anexo VII e VIII)
