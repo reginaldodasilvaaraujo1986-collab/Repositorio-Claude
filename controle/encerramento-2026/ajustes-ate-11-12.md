@@ -52,3 +52,7 @@ Fontes do Tesouro (52.2, 60.2, 83.2): saldo não usado não passa para 2027 → 
 | 4374 · 3390 · 73·1·0 | 92.419,66 | Convênio PRF (custeio) | empenhar até 31/12; convênio termina 05/01/2027 |
 | 4374 · 4490 · 73·1·0 | 155.962,93 | Convênio PRF (capital) | empenhar até 31/12 |
 Após as anulações previstas o crédito volta para cá: 716 → +650.000 (83.2) · 331 → +771,06 (60.2) · excesso 718 → 52.2
+
+## 9.9.8.0.2.14 – Recebimento provisório pendente de OLP em 03/12/2026: 9.674,41 D (= mesmos valores da 6.2.2.1.3.02)
+Empenhos confirmados pelo auxiliar (ano+empenho): 3036 (3.133,01) · 3277 · 3278 · 3279 · 3280 · 3281 · 3288 · 3289 · 3290 · 3291 · 3322 (4.395,40)
+Causa: recebimento PROVISÓRIO registrado no SIAD/Portal, falta o definitivo/OLP → por isso a liquidação ficou "em liquidação". Ação com o almoxarifado: efetivar recebimento definitivo + OLP e liquidar, ou cancelar o recebimento provisório. Prazo: 31/12 (ambas as contas zeradas)
