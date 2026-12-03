@@ -1,0 +1,170 @@
+<title>Guias de ISS – CPE</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: cabeçalho com resumo e filtros; grade de cartões por prefeitura; edição em painel lateral (gaveta). Paleta "guia de arrecadação": verde-azulado de DAM sobre papel frio. */
+:root{
+  --bg:#f4f6f5; --card:#ffffff; --ink:#17211f; --ink2:#5b6865; --line:#d7dedc;
+  --accent:#0f6b5e; --accent-soft:#e2f0ed; --warn:#9a5b00; --warn-soft:#fbefd9;
+  --m-sis:#1f7a4d; --m-sis-bg:#e3f3ea; --m-mail:#1d5fa8; --m-mail-bg:#e3edf8; --m-sofi:#6b3fa0; --m-sofi-bg:#efe7f8;
+  --m-tel:#a55a12; --m-tel-bg:#f8ece0; --m-conf:#5b6865; --m-conf-bg:#eceff0;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#101615; --card:#18201f; --ink:#e4ecea; --ink2:#9aaaa6; --line:#2a3533;
+  --accent:#5cc4b2; --accent-soft:#163430; --warn:#f0b35c; --warn-soft:#3a2a12;
+  --m-sis:#6fd39c; --m-sis-bg:#173324; --m-mail:#7fb2ee; --m-mail-bg:#172a40; --m-sofi:#c3a3ef; --m-sofi-bg:#2b2040;
+  --m-tel:#f0b27a; --m-tel-bg:#3a2617; --m-conf:#a7b3b0; --m-conf-bg:#232c2b; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#101615; --card:#18201f; --ink:#e4ecea; --ink2:#9aaaa6; --line:#2a3533;
+  --accent:#5cc4b2; --accent-soft:#163430; --warn:#f0b35c; --warn-soft:#3a2a12;
+  --m-sis:#6fd39c; --m-sis-bg:#173324; --m-mail:#7fb2ee; --m-mail-bg:#172a40; --m-sofi:#c3a3ef; --m-sofi-bg:#2b2040;
+  --m-tel:#f0b27a; --m-tel-bg:#3a2617; --m-conf:#a7b3b0; --m-conf-bg:#232c2b; color-scheme:dark}
+html,body{background:var(--bg);color:var(--ink)}
+body{font-family:var(--sans);font-size:15px;line-height:1.45}
+.wrap{max-width:1180px;margin:0 auto;padding-block:16px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:16px}
+h1{font-size:22px;margin:0;letter-spacing:-.01em;text-wrap:balance}
+.sub{margin:2px 0 0;color:var(--ink2);font-size:13.5px}
+.summary{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:inherit;font-size:13.5px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.chip b{font-variant-numeric:tabular-nums}
+.chip[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tools input[type=search]{font:inherit;flex:1 1 240px;min-width:0;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.tools label{display:inline-flex;gap:6px;align-items:center;font-size:14px;color:var(--ink2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.card.open{border-color:var(--warn)}
+.top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.name{font-weight:600;font-size:16px;margin:0}
+.cnpj{font-family:var(--mono);font-size:12.5px;color:var(--ink2)}
+.pill{font-size:12px;font-weight:600;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.kv{display:grid;grid-template-columns:92px 1fr;gap:4px 8px;font-size:13.5px}
+.kv dt{color:var(--ink2)}
+.kv dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.kv a{color:var(--accent)}
+.muted{color:var(--ink2)}
+.iss{background:var(--warn-soft);color:var(--warn);border-radius:8px;padding:6px 10px;font-size:13px}
+.iss b{font-variant-numeric:tabular-nums}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;color:var(--ink2)}
+button.edit,.btn{font:inherit;font-size:13.5px;font-weight:600;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:6px 12px;cursor:pointer}
+.btn.main{background:var(--accent);border-color:var(--accent);color:var(--card)}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.copy{font:inherit;font-size:11.5px;border:1px solid var(--line);background:transparent;color:var(--ink2);border-radius:6px;padding:1px 6px;margin-left:6px;cursor:pointer}
+.note{font-size:13px;color:var(--ink2);background:var(--card);border:1px dashed var(--line);border-radius:8px;padding:10px 12px}
+.drawer{position:fixed;inset:0;background:rgba(0,0,0,.35);display:flex;justify-content:flex-end;z-index:20}
+.panel{background:var(--card);width:min(460px,100%);height:100%;overflow:auto;padding-block:calc(16px + env(safe-area-inset-top,0px)) calc(16px + env(safe-area-inset-bottom,0px));padding-left:20px;padding-right:max(20px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:12px}
+.panel h2{margin:0;font-size:18px}
+.field{display:flex;flex-direction:column;gap:4px;font-size:13px}
+.field span{color:var(--ink2)}
+.field input,.field select,.field textarea{font:inherit;font-size:14px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.field textarea{min-height:90px;resize:vertical}
+.hint{font-size:12px;color:var(--warn)}
+.row{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+.status{font-size:13px;color:var(--ink2);min-height:1em}
+.empty{padding:32px;text-align:center;color:var(--ink2);background:var(--card);border:1px dashed var(--line);border-radius:10px}
+@media (prefers-reduced-motion:no-preference){.card{transition:border-color .15s}}
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Guias de ISS – onde e como emitir</h1>
+    <p class="sub">SOFi/CPE · 38 prefeituras em que o CPE retém ISS · clique em <b>Editar</b> para completar e-mail, telefone, link, login e a SOFi da região</p>
+  </header>
+  <div class="summary" id="summary" role="group" aria-label="Filtrar por forma de obter a guia"></div>
+  <div class="tools">
+    <input type="search" id="q" placeholder="Buscar prefeitura ou CNPJ" aria-label="Buscar prefeitura ou CNPJ">
+    <label><input type="checkbox" id="onlyOpen"> Só com ISS em aberto</label>
+  </div>
+  <p class="note" id="note">Carregando os dados…</p>
+  <div class="grid" id="grid" aria-live="polite"></div>
+</div>
+<div class="drawer" id="drawer" hidden>
+  <form class="panel" id="form" autocomplete="off">
+    <h2 id="fTitle">Editar</h2>
+    <label class="field"><span>Como obter a guia</span><select id="f_como"></select></label>
+    <label class="field"><span>Link do sistema (https://…)</span><input id="f_link" type="url" inputmode="url"></label>
+    <label class="field"><span>Login (usuário)</span><input id="f_login"></label>
+    <label class="field"><span>Senha – onde está guardada</span><input id="f_senha" placeholder="ex.: cofre da SOFi, com o chefe"><em class="hint">Quem abre o painel vê este campo. Anote onde a senha está, não a senha.</em></label>
+    <label class="field"><span>E-mail</span><input id="f_email" type="email" inputmode="email"></label>
+    <label class="field"><span>Telefone</span><input id="f_tel" inputmode="tel"></label>
+    <label class="field"><span>SOFi / UE mais próxima</span><input id="f_ue" placeholder="ex.: SOFi do 10º BPM – UE 12500xx"></label>
+    <label class="field"><span>Passo a passo / observações</span><textarea id="f_obs"></textarea></label>
+    <p class="status" id="fStatus"></p>
+    <div class="row"><button type="button" class="btn" id="fCancel">Cancelar</button><button type="submit" class="btn main" id="fSave">Salvar</button></div>
+  </form>
+</div>
+
+<script>
+const METODOS=[
+  {k:"Sistema da prefeitura",c:"sis"},{k:"E-mail",c:"mail"},{k:"SOFi da região",c:"sofi"},
+  {k:"Telefone / presencial",c:"tel"},{k:"A confirmar",c:"conf"}];
+const cls=k=>(METODOS.find(m=>m.k===k)||METODOS[4]).c;
+let rows=[],filtro=null,canWrite=null,db=null,editing=null;
+const $=id=>document.getElementById(id);
+const brl=v=>Number(v).toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2});
+function el(tag,attrs,...kids){const e=document.createElement(tag);for(const[k,v]of Object.entries(attrs||{})){if(k==="class")e.className=v;else if(k==="style")e.style.cssText=v;else e.setAttribute(k,v)}for(const c of kids){if(c==null)continue;e.append(c.nodeType?c:document.createTextNode(String(c)))}return e}
+function copyBtn(text){const b=el("button",{type:"button",class:"copy","aria-label":"Copiar "+text},"copiar");b.onclick=()=>{try{navigator.clipboard.writeText(text).then(()=>{b.textContent="copiado"},()=>{b.textContent="selecione"})}catch(e){b.textContent="selecione"}};return b}
+function pill(k){const c=cls(k);return el("span",{class:"pill",style:`background:var(--m-${c}-bg);color:var(--m-${c})`},k||"A confirmar")}
+function renderSummary(){
+  const s=$("summary");s.textContent="";
+  const all=el("button",{type:"button",class:"chip","aria-pressed":String(filtro===null)},"Todas ",el("b",{},rows.length));all.onclick=()=>{filtro=null;render()};s.append(all);
+  for(const m of METODOS){const n=rows.filter(r=>(r.como||"A confirmar")===m.k).length;
+    const b=el("button",{type:"button",class:"chip","aria-pressed":String(filtro===m.k)},el("span",{class:"dot",style:`background:var(--m-${m.c})`}),m.k+" ",el("b",{},n));
+    b.onclick=()=>{filtro=filtro===m.k?null:m.k;render()};s.append(b)}
+}
+function dd(label,val,opts){const v=val&&String(val).trim();let node;
+  if(!v)node=el("span",{class:"muted"},"—");
+  else if(opts&&opts.link){node=/^https:\/\//i.test(v)?el("a",{href:v,target:"_blank",rel:"noopener"},v.replace(/^https:\/\//,"")):el("span",{},v)}
+  else{node=el("span",{},v);if(opts&&opts.copy)node=el("span",{},v,copyBtn(v))}
+  return [el("dt",{},label),el("dd",{},node)]}
+function render(){
+  renderSummary();
+  const q=$("q").value.trim().toLowerCase(),only=$("onlyOpen").checked;
+  const list=rows.filter(r=>(!filtro||(r.como||"A confirmar")===filtro)&&(!only||r.iss_aberto>0)&&(!q||(r.nome||"").toLowerCase().includes(q)||(r.cnpj||"").replace(/\D/g,"").includes(q.replace(/\D/g,"")||"§")));
+  const g=$("grid");g.textContent="";
+  if(!list.length){g.append(el("div",{class:"empty"},rows.length?"Nenhuma prefeitura com esses filtros.":"Nenhuma prefeitura cadastrada ainda."));return}
+  for(const r of list){
+    const kv=el("dl",{class:"kv"});
+    [dd("Link",r.link,{link:1}),dd("E-mail",r.email,{copy:1}),dd("Telefone",r.telefone,{copy:1}),dd("SOFi / UE",r.ue),dd("Login",r.login,{copy:1}),dd("Senha",r.senha_local),dd("Fontes",r.fontes),dd("Anos",r.anos)].flat().forEach(x=>kv.append(x));
+    const card=el("article",{class:"card"+(r.iss_aberto>0?" open":"")},
+      el("div",{class:"top"},el("div",{},el("p",{class:"name"},r.num?r.num+". "+r.nome:r.nome),el("span",{class:"cnpj"},r.cnpj||""),r.cnpj?copyBtn(r.cnpj):null),pill(r.como)),
+      r.iss_aberto>0?el("div",{class:"iss"},"ISS em aberto em 03/12: R$ ",el("b",{},brl(r.iss_aberto)),r.obs_iss?" · "+r.obs_iss:""):null,
+      kv,
+      r.obs?el("p",{class:"muted",style:"margin:0;font-size:13px;white-space:pre-wrap"},r.obs):null,
+      el("div",{class:"foot"},el("span",{},r.atualizado_em?"Atualizado em "+r.atualizado_em:"Sem atualização"),canWrite===false?null:(()=>{const b=el("button",{type:"button",class:"edit"},"Editar");b.onclick=()=>openEdit(r);return b})()));
+    g.append(card)}
+}
+function openEdit(r){editing=r;$("fTitle").textContent="Editar · "+r.nome;
+  const s=$("f_como");s.textContent="";METODOS.forEach(m=>s.append(el("option",{value:m.k},m.k)));s.value=r.como||"A confirmar";
+  $("f_link").value=r.link||"";$("f_login").value=r.login||"";$("f_senha").value=r.senha_local||"";$("f_email").value=r.email||"";
+  $("f_tel").value=r.telefone||"";$("f_ue").value=r.ue||"";$("f_obs").value=r.obs||"";$("fStatus").textContent="";
+  $("drawer").hidden=false;$("f_como").focus()}
+function closeEdit(){$("drawer").hidden=true;editing=null}
+$("fCancel").onclick=closeEdit;
+$("drawer").addEventListener("click",e=>{if(e.target.id==="drawer")closeEdit()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("drawer").hidden)closeEdit()});
+$("form").addEventListener("submit",async e=>{e.preventDefault();if(!editing||!db)return;
+  const link=$("f_link").value.trim();
+  if(link&&!/^https:\/\//i.test(link)){$("fStatus").textContent="O link precisa começar com https://";return}
+  const d=new Date(),dt=d.toLocaleDateString("pt-BR");
+  const body={como:$("f_como").value,link,login:$("f_login").value.trim(),senha_local:$("f_senha").value.trim(),email:$("f_email").value.trim(),telefone:$("f_tel").value.trim(),ue:$("f_ue").value.trim(),obs:$("f_obs").value.trim(),atualizado_em:dt};
+  $("fSave").disabled=true;$("fStatus").textContent="Salvando…";
+  try{await db.collection("prefeituras").doc(editing.id).update(body);closeEdit()}
+  catch(err){$("fStatus").textContent=err&&err.code==="invalid_argument"?"Você não tem permissão para editar este painel.":"Não foi possível salvar agora. Tente de novo."}
+  finally{$("fSave").disabled=false}});
+$("q").addEventListener("input",render);$("onlyOpen").addEventListener("change",render);
+render();
+(async()=>{
+  db=await window.claude?.use?.("db");
+  if(!db){$("note").textContent="O painel não conseguiu carregar os dados nesta visualização. Abra pelo claude.ai com sua conta.";return}
+  try{const u=await window.claude.use("user");const w=u?await u.can("data.write"):null;canWrite=w===false?false:null}catch(e){}
+  db.collection("prefeituras").orderBy("nome").onSnapshot(snap=>{
+    rows=snap.docs.filter(d=>d.exists).map(d=>Object.assign({id:d.id},d.data()));
+    $("note").textContent="Edite um cartão para registrar como a guia é obtida. As mudanças aparecem para todos que abrem o painel.";
+    if(canWrite===false)$("note").textContent="Você pode consultar este painel, mas não editar.";
+    render()},err=>{$("note").textContent="Os dados não puderam ser carregados ("+(err&&err.code||"erro")+")."});
+})();
+</script>
