@@ -59,3 +59,7 @@ Causa: recebimento PROVISÓRIO registrado no SIAD/Portal, falta o definitivo/OLP
 
 ## 9.9.8.0.2.03.01 em 03/12/2026: 268.915,51 D (= crédito 260.905,24 − 64,38 [60.2 sem cota] + 8.074,65 [emenda sem crédito])
 - Cota emenda 4366 449052 10·8·1 8.074,65: CHEGOU HOJE 03/12/2026 10:13, doc 6761 "Descentralização de cota orçamentária", origem UE 1250001 (gestor – confirmar se é a PM6) → crédito deve vir em documento próprio; acompanhar 6.2.2.1.1 e perguntar à PM6 o objeto (empenhar até 31/12)
+
+## 9.9.8.0.2.03.02 – Cota a empenhar elemento/item em 03/12/2026: 835,44 D
+- 4365 · 339037 · 01 · 60·2·0 = 835,44 (sobras do 321 + 331, limpeza Tática) → bate com o crédito 4365 3390 60·2·0 (835,44). 37.01 fonte 60 é item controlado (cota por item). Ação 4365 ≠ ação do contrato atual (320 = 4374) → informar no ofício como ociosa (60.2)
+- 39.19 (Simpress) já não tem cota sobrando
