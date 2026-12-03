@@ -89,3 +89,4 @@ Modelo Word conferido com os Anexos B e C oficiais em 01/12/2026: notas numerada
 | 2025/5558 | 3.734,04 | Tática fonte 10 |
 | 2025/5560 | 13.368,61 | ? |
 Diferença antiga (95›07 = 94 mil) explicada: a 95›07 foi filtrada por 2025; os RPNP de 2023 e 2024 (116.046,31) ficaram de fora. Consultar 95›05 (extrato de RP) com ano 2023/2024
+Andamento 03/12/2026 (RPNP): enviados à seção da especificação para CANCELAMENTO: 2023/2568 (9.667,54, móveis Tecno 2000, 449052.14 fte 73) e 2025/4028 (5.595,92) · 2025/5558 (3.734,04, Tática fte 10): duas notas → liquidar · pendentes de decisão: 2024/7133 (106.378,77), 2025/3261, 3812, 5560, 172, 4029
