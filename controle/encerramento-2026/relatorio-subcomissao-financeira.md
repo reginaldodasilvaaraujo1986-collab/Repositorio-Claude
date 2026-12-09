@@ -60,7 +60,7 @@ A fazer: lista de contratos vigentes × saldo a executar; contratos vencidos com
 - [ ] Extrato BB da conta 22085-X em 30/11 e 31/12
 - [ ] 99 › 05 (contas correntes) de 30/11: fornecedores por credor, retenções por prefeitura, RPNP por empenho
 - [ ] 95 › 03 (liquidado a pagar) com documentos de cada credor
-- [ ] Explicar diferença RPNP 6.3.1.1 (693,8 mil) × 95 › 07 (94,1 mil)
+- [x] Diferença RPNP explicada (95›07 filtrada só por 2025; 6.3.1.1 = 209.594,61 em 03/12 e 09/12 = 9 empenhos de 2023–2025)
 - [ ] Lista de contratos vigentes do CPE (SIAD) × 8.1.2.3.x
 - [ ] Termos de comodato/cessão (validade)
 - [ ] UE 1250058: situação (pedir à DF2)
