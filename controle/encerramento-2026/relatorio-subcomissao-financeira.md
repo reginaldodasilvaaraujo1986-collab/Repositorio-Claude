@@ -90,3 +90,6 @@ Modelo Word conferido com os Anexos B e C oficiais em 01/12/2026: notas numerada
 | 2025/5560 | 13.368,61 | ? |
 Diferença antiga (95›07 = 94 mil) explicada: a 95›07 foi filtrada por 2025; os RPNP de 2023 e 2024 (116.046,31) ficaram de fora. Consultar 95›05 (extrato de RP) com ano 2023/2024
 Andamento 03/12/2026 (RPNP): enviados à seção da especificação para CANCELAMENTO: 2023/2568 (9.667,54, móveis Tecno 2000, 449052.14 fte 73) e 2025/4028 (5.595,92) · 2025/5558 (3.734,04, Tática fte 10): duas notas → liquidar · SERÃO JUSTIFICADOS (manter): 2024/7133 (106.378,77), 2025/4029 (65.698,65), 5560 (13.368,61), 3812 (4.500,00), 172 (339,46), 3261 (311,62) = 190.597,11
+
+Andamento 09/12/2026 (RPNP): 6.3.1.1 ainda 209.594,61 C (igual a 03/12 → 2568 e 4028 AINDA NÃO cancelados no SIAFI). 95›07 "Saldo de RP por Ano Origem" (informar o ano) 2025 = 93.548,30 (7 empenhos). GMIFP: 172 3900602 · 3261 3900832 · 3812 3900522 · 4028 3900731 · 4029 3900731 · 5558 3900101 · 5560 3900731.
+E-mail DF-2 de 09/12 ("Saldo de RPNP"): cancelar DE IMEDIATO saldo antes justificado — UE 1250057 R$ 8.234,04 (= 3812 SEMAD 4.500,00 + 5558 fonte 10 3.734,04) e UE 1250058 R$ 0,29.
