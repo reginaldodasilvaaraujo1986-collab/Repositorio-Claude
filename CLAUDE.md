@@ -42,6 +42,7 @@ Sempre que o usuário informar uma conta nova, atualize esta tabela.
 
 ## Elementos-item usados
 
+- Itens do 449052 (PARO 2026, Anexo X, controle/referencias/PARO-2026.pdf, texto na pág. 72): .03 armamento/equip. uso policial · .04 máquinas/utensílios uso industrial · .06 comunicação e telefonia · .07 informática · .08 som, vídeo, foto · .12 uso administrativo · .14 mobiliário · .17 veículos · .20 segurança eletrônica (lista parcial; .10 e .25 não constam, ver Classificador Econômico da LOA)
 - 15.01 diárias militar
 - 37.01 limpeza (cessão de mão de obra: INSS 11% + ISS na liquidação)
 - 39.12 energia (só faturas CEMIG pontuais; a CEMIG da PM é paga por setor centralizado)
