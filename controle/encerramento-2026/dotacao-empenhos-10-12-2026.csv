@@ -1,0 +1,123 @@
+empenho;acao;acao_nome;gmifp;natureza;fonte;elem_item;descricao_paro;item_marcado_siafi;quem_resolve;saldo
+318;2060;Assistência à Saúde (10 302 135);3900602;Custeio 3390 (aplicação direta);60.2 recursos diretamente arrecadados;39.19;Locação de máquinas e equipamentos;sim;;1339,60
+2456;2060;Assistência à Saúde (10 302 135);3900602;Custeio 3390 (aplicação direta);60.2 recursos diretamente arrecadados;30.03;Utensílios para copa, refeitório e cozinha;não;;373,61
+2457;2060;Assistência à Saúde (10 302 135);3900602;Custeio 3390 (aplicação direta);60.2 recursos diretamente arrecadados;30.05;Material para escritório;não;;3637,10
+2458;2060;Assistência à Saúde (10 302 135);3900602;Custeio 3390 (aplicação direta);60.2 recursos diretamente arrecadados;30.16;Material de informática;não;;1510,01
+2459;2060;Assistência à Saúde (10 302 135);3900602;Custeio 3390 (aplicação direta);60.2 recursos diretamente arrecadados;30.17;Artigos para limpeza e higiene;não;;357,44
+2460;2060;Assistência à Saúde (10 302 135);3900602;Custeio 3390 (aplicação direta);60.2 recursos diretamente arrecadados;30.30;Materiais para acondicionamento e embalagem;não;;480,56
+3473;4365;Policiamento Ostensivo Geral;4900981;Capital 4490 (aplicação direta);98.1 (convênio, descrição a identificar);52.01;Aeronaves e componentes estruturais;não;;148635,33
+3834;4365;Policiamento Ostensivo Geral;3900602;Custeio 3390 (aplicação direta);60.2 recursos diretamente arrecadados;30.16;Material de informática;não;;7159,70
+3902;4365;Policiamento Ostensivo Geral;3900602;Custeio 3390 (aplicação direta);60.2 recursos diretamente arrecadados;30.05;Material para escritório;não;;6250,00
+3903;4365;Policiamento Ostensivo Geral;3900602;Custeio 3390 (aplicação direta);60.2 recursos diretamente arrecadados;30.16;Material de informática;não;;15935,00
+4024;4365;Policiamento Ostensivo Geral;3900602;Custeio 3390 (aplicação direta);60.2 recursos diretamente arrecadados;33.01;Passagens (pessoa física);não;;507,07
+2938;4366;Estruturação e Modernização (IPE 1, projeto estratégico);4901108;Capital 4490 (aplicação direta);10.8 emenda parlamentar (IPE 1);52.07;Equipamentos de informática;não;;3430,00
+3116;4366;Estruturação e Modernização (IPE 1, projeto estratégico);4901108;Capital 4490 (aplicação direta);10.8 emenda parlamentar (IPE 1);52.08;Equipamentos de som, vídeo, fotográfico e cinematográfico;não;;11413,90
+3117;4366;Estruturação e Modernização (IPE 1, projeto estratégico);4901108;Capital 4490 (aplicação direta);10.8 emenda parlamentar (IPE 1);52.14;Mobiliário;não;;1800,00
+3635;4366;Estruturação e Modernização (IPE 1, projeto estratégico);3901108;Custeio 3390 (aplicação direta);10.8 emenda parlamentar (IPE 1);39.21;Reparos de equipamentos, instalações e material permanente;sim;;37400,00
+3900;4366;Estruturação e Modernização (IPE 1, projeto estratégico);4901108;Capital 4490 (aplicação direta);10.8 emenda parlamentar (IPE 1);52.07;Equipamentos de informática;não;;2650,80
+3901;4366;Estruturação e Modernização (IPE 1, projeto estratégico);4901108;Capital 4490 (aplicação direta);10.8 emenda parlamentar (IPE 1);52.08;Equipamentos de som, vídeo, fotográfico e cinematográfico;não;;542,20
+4388;4366;Estruturação e Modernização (IPE 1, projeto estratégico);4901108;Capital 4490 (aplicação direta);10.8 emenda parlamentar (IPE 1);52.14;Mobiliário;não;;8074,65
+320;4374;Policiamento Especializado;3900602;Custeio 3390 (aplicação direta);60.2 recursos diretamente arrecadados;37.01;Locação de serviços de conservação e limpeza;sim;;12311,58
+399;4374;Policiamento Especializado;3900832;Custeio 3390 (aplicação direta);83.2 multas de trânsito (DER/FUNTRANS);39.21;Reparos de equipamentos, instalações e material permanente;sim;;8341,13
+470;4374;Policiamento Especializado;3900832;Custeio 3390 (aplicação direta);83.2 multas de trânsito (DER/FUNTRANS);39.21;Reparos de equipamentos, instalações e material permanente;sim;;4215,00
+561;4374;Policiamento Especializado;3900832;Custeio 3390 (aplicação direta);83.2 multas de trânsito (DER/FUNTRANS);39.26;Encargos/multas e juros (usado p/ juros de ISS) — não consta no PARO;não;SOFi direta;1,47
+562;4374;Policiamento Especializado;3900832;Custeio 3390 (aplicação direta);83.2 multas de trânsito (DER/FUNTRANS);47.07;Taxa de resíduos sólidos — não consta no PARO;não;SOFi direta;6589,28
+646;4374;Policiamento Especializado;3900832;Custeio 3390 (aplicação direta);83.2 multas de trânsito (DER/FUNTRANS);39.13;Tarifa de água e esgoto;sim;SOFi direta;2032,25
+716;4374;Policiamento Especializado;3900832;Custeio 3390 (aplicação direta);83.2 multas de trânsito (DER/FUNTRANS);39.43;Serviços de administração e gerenciamento de frota de veículos;sim;;650000,00
+718;4374;Policiamento Especializado;3900522;Custeio 3390 (aplicação direta);52.2 taxa de fiscalização ambiental (SEMAD);39.43;Serviços de administração e gerenciamento de frota de veículos;sim;;888743,20
+825;4374;Policiamento Especializado;3900832;Custeio 3390 (aplicação direta);83.2 multas de trânsito (DER/FUNTRANS);39.43;Serviços de administração e gerenciamento de frota de veículos;sim;;116125,06
+853;4374;Policiamento Especializado;3900832;Custeio 3390 (aplicação direta);83.2 multas de trânsito (DER/FUNTRANS);39.12;Tarifa de energia elétrica;sim;SOFi direta;4381,84
+862;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);39.43;Serviços de administração e gerenciamento de frota de veículos;sim;;629676,89
+863;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);37.01;Locação de serviços de conservação e limpeza;sim;;16768,71
+864;4374;Policiamento Especializado;3900832;Custeio 3390 (aplicação direta);83.2 multas de trânsito (DER/FUNTRANS);37.01;Locação de serviços de conservação e limpeza;sim;;35301,14
+886;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);37.01;Locação de serviços de conservação e limpeza;sim;;66209,77
+983;4374;Policiamento Especializado;3900522;Custeio 3390 (aplicação direta);52.2 taxa de fiscalização ambiental (SEMAD);37.01;Locação de serviços de conservação e limpeza;sim;;26386,10
+984;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);37.01;Locação de serviços de conservação e limpeza;sim;;39062,51
+1080;4374;Policiamento Especializado;3900832;Custeio 3390 (aplicação direta);83.2 multas de trânsito (DER/FUNTRANS);39.13;Tarifa de água e esgoto;sim;SOFi direta;555,40
+1323;4374;Policiamento Especializado;3900832;Custeio 3390 (aplicação direta);83.2 multas de trânsito (DER/FUNTRANS);39.21;Reparos de equipamentos, instalações e material permanente;sim;;1494,00
+1339;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);39.52;Contratação de estagiários;não;;32577,26
+1431;4374;Policiamento Especializado;3900832;Custeio 3390 (aplicação direta);83.2 multas de trânsito (DER/FUNTRANS);39.13;Tarifa de água e esgoto;sim;SOFi direta;1846,73
+1440;4374;Policiamento Especializado;3900832;Custeio 3390 (aplicação direta);83.2 multas de trânsito (DER/FUNTRANS);39.12;Tarifa de energia elétrica;sim;SOFi direta;1200,00
+1441;4374;Policiamento Especializado;3900832;Custeio 3390 (aplicação direta);83.2 multas de trânsito (DER/FUNTRANS);39.12;Tarifa de energia elétrica;sim;SOFi direta;1398,66
+1442;4374;Policiamento Especializado;3900832;Custeio 3390 (aplicação direta);83.2 multas de trânsito (DER/FUNTRANS);39.13;Tarifa de água e esgoto;sim;SOFi direta;1650,00
+1444;4374;Policiamento Especializado;3900832;Custeio 3390 (aplicação direta);83.2 multas de trânsito (DER/FUNTRANS);39.13;Tarifa de água e esgoto;sim;SOFi direta;1348,71
+1445;4374;Policiamento Especializado;3900832;Custeio 3390 (aplicação direta);83.2 multas de trânsito (DER/FUNTRANS);39.13;Tarifa de água e esgoto;sim;SOFi direta;1357,24
+1446;4374;Policiamento Especializado;3900832;Custeio 3390 (aplicação direta);83.2 multas de trânsito (DER/FUNTRANS);39.13;Tarifa de água e esgoto;sim;SOFi direta;1269,47
+1447;4374;Policiamento Especializado;3900832;Custeio 3390 (aplicação direta);83.2 multas de trânsito (DER/FUNTRANS);39.13;Tarifa de água e esgoto;sim;SOFi direta;601,13
+1448;4374;Policiamento Especializado;3900832;Custeio 3390 (aplicação direta);83.2 multas de trânsito (DER/FUNTRANS);39.13;Tarifa de água e esgoto;sim;SOFi direta;1891,29
+1449;4374;Policiamento Especializado;3900832;Custeio 3390 (aplicação direta);83.2 multas de trânsito (DER/FUNTRANS);39.13;Tarifa de água e esgoto;sim;SOFi direta;1368,18
+1450;4374;Policiamento Especializado;3900832;Custeio 3390 (aplicação direta);83.2 multas de trânsito (DER/FUNTRANS);39.13;Tarifa de água e esgoto;sim;SOFi direta;1280,53
+1451;4374;Policiamento Especializado;3900832;Custeio 3390 (aplicação direta);83.2 multas de trânsito (DER/FUNTRANS);39.13;Tarifa de água e esgoto;sim;SOFi direta;400,69
+1465;4374;Policiamento Especializado;3900832;Custeio 3390 (aplicação direta);83.2 multas de trânsito (DER/FUNTRANS);39.19;Locação de máquinas e equipamentos;sim;;1586,62
+1521;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);40.04;Serviço de telecomunicação;sim;SOFi direta;1035,74
+1539;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);47.07;Taxa de resíduos sólidos — não consta no PARO;não;SOFi direta;7000,00
+1628;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);39.21;Reparos de equipamentos, instalações e material permanente;sim;;8094,55
+1641;4374;Policiamento Especializado;3900522;Custeio 3390 (aplicação direta);52.2 taxa de fiscalização ambiental (SEMAD);39.26;Encargos/multas e juros (usado p/ juros de ISS) — não consta no PARO;não;SOFi direta;12,29
+1804;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);39.55;Eventos — não consta no PARO;não;;69989,63
+1879;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);39.21;Reparos de equipamentos, instalações e material permanente;sim;;27130,50
+1944;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);39.26;Encargos/multas e juros (usado p/ juros de ISS) — não consta no PARO;não;SOFi direta;78,72
+2165;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);39.21;Reparos de equipamentos, instalações e material permanente;sim;;55800,00
+2461;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);39.55;Eventos — não consta no PARO;não;;15814,71
+2472;4374;Policiamento Especializado;3900522;Custeio 3390 (aplicação direta);52.2 taxa de fiscalização ambiental (SEMAD);39.55;Eventos — não consta no PARO;não;;2230,00
+2667;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);39.55;Eventos — não consta no PARO;não;;11597,95
+2668;4374;Policiamento Especializado;3900522;Custeio 3390 (aplicação direta);52.2 taxa de fiscalização ambiental (SEMAD);30.05;Material para escritório;não;;400,00
+2701;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);39.26;Encargos/multas e juros (usado p/ juros de ISS) — não consta no PARO;não;SOFi direta;9,00
+2756;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);39.26;Encargos/multas e juros (usado p/ juros de ISS) — não consta no PARO;não;SOFi direta;8,78
+2934;4374;Policiamento Especializado;3900522;Custeio 3390 (aplicação direta);52.2 taxa de fiscalização ambiental (SEMAD);39.26;Encargos/multas e juros (usado p/ juros de ISS) — não consta no PARO;não;SOFi direta;9,76
+2936;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);39.21;Reparos de equipamentos, instalações e material permanente;sim;;2,93
+3067;4374;Policiamento Especializado;3900522;Custeio 3390 (aplicação direta);52.2 taxa de fiscalização ambiental (SEMAD);39.26;Encargos/multas e juros (usado p/ juros de ISS) — não consta no PARO;não;SOFi direta;27,96
+3068;4374;Policiamento Especializado;3900522;Custeio 3390 (aplicação direta);52.2 taxa de fiscalização ambiental (SEMAD);39.26;Encargos/multas e juros (usado p/ juros de ISS) — não consta no PARO;não;SOFi direta;13,24
+3268;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);30.17;Artigos para limpeza e higiene;não;;897,75
+3269;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);30.17;Artigos para limpeza e higiene;não;;2219,50
+3270;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);30.03;Utensílios para copa, refeitório e cozinha;não;;109,50
+3274;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);30.17;Artigos para limpeza e higiene;não;;5594,90
+3275;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);30.03;Utensílios para copa, refeitório e cozinha;não;;562,90
+3276;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);30.17;Artigos para limpeza e higiene;não;;4395,40
+3277;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);30.13;não consta no PARO;não;;190,50
+3278;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);30.22;Ferramentas, ferragens e utensílios;não;;55,00
+3279;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);30.24;Peças e acessórios para equipamentos e outros materiais permanentes;não;;315,00
+3280;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);30.03;Utensílios para copa, refeitório e cozinha;não;;165,00
+3281;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);30.19;Material para manutenção e reparos de imóveis de propriedade da Administração Pública;não;;375,00
+3282;4374;Policiamento Especializado;3900522;Custeio 3390 (aplicação direta);52.2 taxa de fiscalização ambiental (SEMAD);30.17;Artigos para limpeza e higiene;não;;897,75
+3283;4374;Policiamento Especializado;3900522;Custeio 3390 (aplicação direta);52.2 taxa de fiscalização ambiental (SEMAD);30.03;Utensílios para copa, refeitório e cozinha;não;;109,50
+3284;4374;Policiamento Especializado;3900522;Custeio 3390 (aplicação direta);52.2 taxa de fiscalização ambiental (SEMAD);30.17;Artigos para limpeza e higiene;não;;2219,50
+3286;4374;Policiamento Especializado;3900522;Custeio 3390 (aplicação direta);52.2 taxa de fiscalização ambiental (SEMAD);30.17;Artigos para limpeza e higiene;não;;3082,55
+3288;4374;Policiamento Especializado;3900522;Custeio 3390 (aplicação direta);52.2 taxa de fiscalização ambiental (SEMAD);30.24;Peças e acessórios para equipamentos e outros materiais permanentes;não;;315,00
+3289;4374;Policiamento Especializado;3900522;Custeio 3390 (aplicação direta);52.2 taxa de fiscalização ambiental (SEMAD);30.03;Utensílios para copa, refeitório e cozinha;não;;165,00
+3290;4374;Policiamento Especializado;3900522;Custeio 3390 (aplicação direta);52.2 taxa de fiscalização ambiental (SEMAD);30.19;Material para manutenção e reparos de imóveis de propriedade da Administração Pública;não;;375,00
+3291;4374;Policiamento Especializado;3900522;Custeio 3390 (aplicação direta);52.2 taxa de fiscalização ambiental (SEMAD);30.13;não consta no PARO;não;;190,50
+3321;4374;Policiamento Especializado;3900522;Custeio 3390 (aplicação direta);52.2 taxa de fiscalização ambiental (SEMAD);30.17;Artigos para limpeza e higiene;não;;5594,90
+3322;4374;Policiamento Especializado;3900522;Custeio 3390 (aplicação direta);52.2 taxa de fiscalização ambiental (SEMAD);30.17;Artigos para limpeza e higiene;não;;4395,40
+3323;4374;Policiamento Especializado;3900522;Custeio 3390 (aplicação direta);52.2 taxa de fiscalização ambiental (SEMAD);30.03;Utensílios para copa, refeitório e cozinha;não;;562,90
+3430;4374;Policiamento Especializado;4900731;Capital 4490 (aplicação direta);73.1 acordo de cooperação com a União (PRF);52.08;Equipamentos de som, vídeo, fotográfico e cinematográfico;não;;23461,20
+3511;4374;Policiamento Especializado;3900602;Custeio 3390 (aplicação direta);60.2 recursos diretamente arrecadados;39.19;Locação de máquinas e equipamentos;sim;;748,54
+3641;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);30.17;Artigos para limpeza e higiene;não;;6370,00
+3651;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);39.22;Reparos de bens imóveis;não;;582,75
+3666;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);30.32;não consta no PARO;não;;12460,00
+3691;4374;Policiamento Especializado;3900522;Custeio 3390 (aplicação direta);52.2 taxa de fiscalização ambiental (SEMAD);30.19;Material para manutenção e reparos de imóveis de propriedade da Administração Pública;não;;1700,00
+3692;4374;Policiamento Especializado;3900522;Custeio 3390 (aplicação direta);52.2 taxa de fiscalização ambiental (SEMAD);30.22;Ferramentas, ferragens e utensílios;não;;127,32
+3693;4374;Policiamento Especializado;3900522;Custeio 3390 (aplicação direta);52.2 taxa de fiscalização ambiental (SEMAD);39.53;não consta no PARO;não;;330760,00
+3847;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);30.19;Material para manutenção e reparos de imóveis de propriedade da Administração Pública;não;;2407,20
+3898;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);30.25;Material de segurança, apetrechos operacionais e policiais;sim;;74940,00
+3899;4374;Policiamento Especializado;4900731;Capital 4490 (aplicação direta);73.1 acordo de cooperação com a União (PRF);52.01;Aeronaves e componentes estruturais;não;;622080,00
+3963;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);39.26;Encargos/multas e juros (usado p/ juros de ISS) — não consta no PARO;não;SOFi direta;4,57
+3964;4374;Policiamento Especializado;3900522;Custeio 3390 (aplicação direta);52.2 taxa de fiscalização ambiental (SEMAD);30.10;Material médico e hospitalar;não;;91500,00
+3965;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);30.23;Material para manutenção de veículos automotores;sim;;117252,60
+3966;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);39.26;Encargos/multas e juros (usado p/ juros de ISS) — não consta no PARO;não;SOFi direta;0,53
+3997;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);39.21;Reparos de equipamentos, instalações e material permanente;sim;;11203,00
+4008;4374;Policiamento Especializado;3900522;Custeio 3390 (aplicação direta);52.2 taxa de fiscalização ambiental (SEMAD);39.26;Encargos/multas e juros (usado p/ juros de ISS) — não consta no PARO;não;SOFi direta;17,01
+4037;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);30.41;não consta no PARO;não;;37600,00
+4038;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);30.23;Material para manutenção de veículos automotores;sim;;16339,17
+4039;4374;Policiamento Especializado;4900731;Capital 4490 (aplicação direta);73.1 acordo de cooperação com a União (PRF);52.10;não consta no PARO (ver 95›02);não;;109898,10
+4196;4374;Policiamento Especializado;4900731;Capital 4490 (aplicação direta);73.1 acordo de cooperação com a União (PRF);52.25;não consta no PARO (ver 95›02);não;;6756,00
+4197;4374;Policiamento Especializado;4900731;Capital 4490 (aplicação direta);73.1 acordo de cooperação com a União (PRF);52.04;Máquinas, aparelhos, utensílios e equipamentos de uso industrial;não;;1200,00
+4303;4374;Policiamento Especializado;3900522;Custeio 3390 (aplicação direta);52.2 taxa de fiscalização ambiental (SEMAD);30.19;Material para manutenção e reparos de imóveis de propriedade da Administração Pública;não;;5930,00
+4348;4374;Policiamento Especializado;4900731;Capital 4490 (aplicação direta);73.1 acordo de cooperação com a União (PRF);52.14;Mobiliário;não;;29031,62
+4383;4374;Policiamento Especializado;4900731;Capital 4490 (aplicação direta);73.1 acordo de cooperação com a União (PRF);52.08;Equipamentos de som, vídeo, fotográfico e cinematográfico;não;;26400,00
+4384;4374;Policiamento Especializado;4900731;Capital 4490 (aplicação direta);73.1 acordo de cooperação com a União (PRF);52.06;Equipamentos de comunicação e telefonia;não;;3100,00
+4385;4374;Policiamento Especializado;4900731;Capital 4490 (aplicação direta);73.1 acordo de cooperação com a União (PRF);52.07;Equipamentos de informática;não;;54600,00
+4386;4374;Policiamento Especializado;4900731;Capital 4490 (aplicação direta);73.1 acordo de cooperação com a União (PRF);52.25;não consta no PARO (ver 95›02);não;;2299,96
+4387;4374;Policiamento Especializado;4900731;Capital 4490 (aplicação direta);73.1 acordo de cooperação com a União (PRF);52.10;não consta no PARO (ver 95›02);não;;2596,98
+4442;4374;Policiamento Especializado;3900731;Custeio 3390 (aplicação direta);73.1 acordo de cooperação com a União (PRF);39.22;Reparos de bens imóveis;não;;51000,00
+4565;4374;Policiamento Especializado;4900731;Capital 4490 (aplicação direta);73.1 acordo de cooperação com a União (PRF);52.14;Mobiliário;não;;9667,20
+4566;4374;Policiamento Especializado;4900731;Capital 4490 (aplicação direta);73.1 acordo de cooperação com a União (PRF);52.14;Mobiliário;não;;9000,00
