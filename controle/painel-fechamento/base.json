@@ -1244,14 +1244,17 @@
 "nat": "Custeio",
 "item": "39.55",
 "desc": "Eventos",
-"credor": "",
+"credor": "MEI, CNPJ 54.844.825/0001-11",
 "saldo": 69989.63,
 "kind": "Saldo a liquidar",
 "bloco": "f73",
 "grupo": "Eventos",
 "decisao": "A definir",
 "prazo": "2026-12-11",
-"quem": "Fiscal / SOFi"
+"quem": "Fiscal / SOFi",
+"obs": "Extrato 95›01 de 10/12: empenho 104.490,00 (08/07) + reforços 5.538,45 (27/07) e 2.499,63 (22/10) = 112.528,08; liquidado 42.538,45 (liq. 1 em 07/08 com OP 2711; liq. 2 em 06/11 com OP 4613); saldo 69.989,63. Perguntar ao fiscal/seção quais eventos faltam até 31/12; anular o excedente.",
+"mov": "2026-11-06",
+"movTipo": "Liquidação 2 + OP 4613"
 },
 {
 "id": "E-1879",
