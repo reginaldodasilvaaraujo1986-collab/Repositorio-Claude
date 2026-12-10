@@ -2259,7 +2259,7 @@
 "nat": "Custeio",
 "item": "30.41",
 "desc": "Item 30.41 (fora do PARO; ver 95›02)",
-"credor": "Epinet (provável; conferir 95›01)",
+"credor": "Epinet Equipamentos de Proteção (14.984.352/0001-33)",
 "saldo": 37600.0,
 "kind": "Saldo a liquidar",
 "bloco": "f73",
@@ -2267,7 +2267,9 @@
 "decisao": "Aguardar entrega",
 "prazo": "2026-12-29",
 "quem": "Compras / almoxarifado",
-"obs": "Saldo 37.600,00 = contrato 9525660 (Epinet, 200 cones). Conferir credor no 95›01."
+"obs": "Extrato 95›01 de 10/12: empenho de 37.600,00 em 19/11/2026; sem liquidação. Credor e valor = contrato 9525660 (200 cones barril, vig. 16/11/2026-15/11/2027). Pedir data de entrega; IRRF 1,2% (~451,20).",
+"mov": "2026-11-19",
+"movTipo": "Emissão"
 },
 {
 "id": "E-4038",
@@ -2435,14 +2437,17 @@
 "nat": "Capital",
 "item": "52.07",
 "desc": "Equipamentos de informática",
-"credor": "",
+"credor": "MMO Importação e Distribuição (65.125.756/0001-02)",
 "saldo": 54600.0,
 "kind": "Saldo a liquidar",
 "bloco": "f73",
 "grupo": "Capital",
 "decisao": "Aguardar entrega",
 "prazo": "2026-12-29",
-"quem": "Compras"
+"quem": "Compras",
+"obs": "Extrato 95›01 de 10/12: só o empenho de 54.600,00 em 02/12/2026; sem liquidação. Informática (52.07). Pedir prazo de entrega; IRRF 1,2% (~655,20).",
+"mov": "2026-12-02",
+"movTipo": "Emissão"
 },
 {
 "id": "E-4386",
@@ -2492,14 +2497,17 @@
 "nat": "Custeio",
 "item": "39.22",
 "desc": "Reparos de bens imóveis",
-"credor": "",
+"credor": "Galfi Serviços e Locações (28.397.051/0001-18)",
 "saldo": 51000.0,
 "kind": "Saldo a liquidar",
 "bloco": "f73",
 "grupo": "Manutenção pontual",
 "decisao": "A definir",
 "prazo": "2026-12-29",
-"quem": "Fiscal"
+"quem": "Fiscal",
+"obs": "Extrato 95›01 de 10/12: só o empenho de 51.000,00 em 07/12/2026; sem liquidação. Reparos de imóvel (39.22). Perguntar ao fiscal o prazo de execução; sem execução até ~22/12, anular. IRRF 4,8% (~2.448,00); conferir INSS/ISS.",
+"mov": "2026-12-07",
+"movTipo": "Emissão"
 },
 {
 "id": "E-4565",
