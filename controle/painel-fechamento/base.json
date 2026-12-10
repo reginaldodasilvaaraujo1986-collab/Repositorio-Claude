@@ -2176,14 +2176,15 @@
 "nat": "Custeio",
 "item": "30.23",
 "desc": "Material para manutenção de veículos automotores",
-"credor": "",
+"credor": "Lukauto Pneumáticos e Peças (13.545.473/0001-16)",
 "saldo": 117252.6,
 "kind": "Saldo a liquidar",
 "bloco": "f73",
 "grupo": "Material de consumo",
 "decisao": "Aguardar entrega",
 "prazo": "2026-12-29",
-"quem": "Compras / almoxarifado"
+"quem": "Compras / almoxarifado",
+"obs": "Resumo 95›02 de 10/12: empenhado 94.838,00 + reforço 22.414,60 = 117.252,60; sem liquidação. Provável pneus e peças. Perguntar ao almoxarifado/Frota se houve entrega e NF; IRRF 1,2% (~1.407,03)."
 },
 {
 "id": "E-3966",

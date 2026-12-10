@@ -2,8 +2,8 @@
 import csv, json, re
 f = lambda s: float(s.replace('.', '').replace(',', '.'))
 rows = list(csv.DictReader(open('../encerramento-2026/dotacao-empenhos-10-12-2026.csv'), delimiter=';'))
-CRED = {'862':'Ticket Log','863':'Tática (limpeza)','886':'Master Clean','2936':'Elevtech','3898':'Aliança Militar','716':'Ticket Log','718':'Ticket Log','825':'Ticket Log','1080':'COPASA','1323':'Elevadores Milênio','3473':'NW Drones','3899':'Embratop Geo Tecnologias (03.497.158/0001-07)'}
-OBS = {'3899':'Extrato 95›01 de 10/12: só o empenho de 622.080,00 (emissão em __/11/2026, dia cortado na tela); sem liquidação. Objeto provável: drone/geotecnologia (confirmar no 95›02). Pedir data de entrega à Compras; IRRF 1,2% no pagamento (~7.464,96).'}
+CRED = {'862':'Ticket Log','863':'Tática (limpeza)','886':'Master Clean','2936':'Elevtech','3898':'Aliança Militar','716':'Ticket Log','718':'Ticket Log','825':'Ticket Log','1080':'COPASA','1323':'Elevadores Milênio','3473':'NW Drones','3899':'Embratop Geo Tecnologias (03.497.158/0001-07)','3965':'Lukauto Pneumáticos e Peças (13.545.473/0001-16)'}
+OBS = {'3965':'Resumo 95›02 de 10/12: empenhado 94.838,00 + reforço 22.414,60 = 117.252,60; sem liquidação. Provável pneus e peças. Perguntar ao almoxarifado/Frota se houve entrega e NF; IRRF 1,2% (~1.407,03).','3899':'Extrato 95›01 de 10/12: só o empenho de 622.080,00 (emissão em __/11/2026, dia cortado na tela); sem liquidação. Objeto provável: drone/geotecnologia (confirmar no 95›02). Pedir data de entrega à Compras; IRRF 1,2% no pagamento (~7.464,96).'}
 MOV = {'4565':('2026-12-10','Emissão'),'4566':('2026-12-10','Emissão'),'4388':('2026-12-03','Emissão'),
        '886':('2026-12-10','Liquidação (entre 09 e 10/12)'),'1080':('2026-12-10','Liquidação (entre 09 e 10/12)')}
 def flabel(g):
