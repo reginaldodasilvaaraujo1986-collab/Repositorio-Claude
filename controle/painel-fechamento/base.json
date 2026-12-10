@@ -2118,14 +2118,15 @@
 "nat": "Capital",
 "item": "52.01",
 "desc": "Aeronaves e componentes estruturais",
-"credor": "",
+"credor": "Embratop Geo Tecnologias (03.497.158/0001-07)",
 "saldo": 622080.0,
 "kind": "Saldo a liquidar",
 "bloco": "f73",
 "grupo": "Capital",
 "decisao": "Aguardar entrega",
 "prazo": "2026-12-29",
-"quem": "Compras"
+"quem": "Compras",
+"obs": "Extrato 95›01 de 10/12: só o empenho de 622.080,00 (emissão em __/11/2026, dia cortado na tela); sem liquidação. Objeto provável: drone/geotecnologia (confirmar no 95›02). Pedir data de entrega à Compras; IRRF 1,2% no pagamento (~7.464,96)."
 },
 {
 "id": "E-3963",
