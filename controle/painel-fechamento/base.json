@@ -803,7 +803,7 @@
 "nat": "Custeio",
 "item": "37.01",
 "desc": "Locação de serviços de conservação e limpeza",
-"credor": "Master Clean",
+"credor": "Master Clean (30.142.119/0001-60)",
 "saldo": 66209.77,
 "kind": "Saldo a liquidar",
 "bloco": "f73",
@@ -811,6 +811,7 @@
 "decisao": "A definir",
 "prazo": "2026-12-11",
 "quem": "SOFi + fiscal",
+"obs": "Resumo 95›02 de 10/12: empenhado 64.068,10 + reforçado 492.373,70 = 556.441,80; liquidado bruto 490.232,03 (líquido 426.307,45; retenções 63.924,58); saldo 66.209,77. Pedir parcela de dezembro ao fiscal; anular a sobra.",
 "mov": "2026-12-10",
 "movTipo": "Liquidação (entre 09 e 10/12)"
 },
@@ -843,14 +844,15 @@
 "nat": "Custeio",
 "item": "37.01",
 "desc": "Locação de serviços de conservação e limpeza",
-"credor": "",
+"credor": "Tática Soluções em Serviços (16.955.645/0001-18)",
 "saldo": 39062.51,
 "kind": "Saldo a liquidar",
 "bloco": "f73",
 "grupo": "Serviço continuado",
 "decisao": "A definir",
 "prazo": "2026-12-11",
-"quem": "SOFi + fiscal"
+"quem": "SOFi + fiscal",
+"obs": "Resumo 95›02 de 10/12 (nº do empenho cortado na tela, conferido pelo saldo): empenhado 5.300,00 + reforçado 62.408,33; liquidado bruto 28.645,82 (líquido 24.062,45; retenções 16%: INSS 11% + ISS 5%); saldo 39.062,51. Conferir parcela mensal e período com o fiscal."
 },
 {
 "id": "E-1080",
@@ -902,14 +904,15 @@
 "nat": "Custeio",
 "item": "39.52",
 "desc": "Contratação de estagiários",
-"credor": "",
+"credor": "Agência de Integração Empresa Escola (01.406.617/0001-74)",
 "saldo": 32577.26,
 "kind": "Saldo a liquidar",
 "bloco": "f73",
 "grupo": "Serviço continuado",
 "decisao": "A definir",
 "prazo": "2026-12-11",
-"quem": "SOFi + fiscal"
+"quem": "SOFi + fiscal",
+"obs": "Resumo 95›02 de 10/12: empenhado 100.000,00 + reforçado 158.519,98 − anulado 30.000,00 = 228.519,98; liquidado 195.942,72; saldo 32.577,26. Já houve anulação de 30.000,00. Pedir folha de dezembro à agência; anular a sobra."
 },
 {
 "id": "E-1431",
