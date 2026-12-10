@@ -1,0 +1,237 @@
+<title>Fechamento 2026 – CPE</title>
+<meta name="claude:search" content="Painel de acompanhamento do fechamento do exercício 2026 da Seção de Orçamento e Finanças do CPE. Lista restos a pagar, empenhos de até R$ 100 e a fonte 73, com decisão, prazo, status e dias sem movimentação. Funciona como um controle de pendências com exportação para Excel.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+/* Controle em lista: faixa grafite, quatro blocos como abas-resumo, cada empenho em uma linha editável. Laranja só para ação; vermelho/âmbar/verde só para prazo e status. */
+[hidden]{display:none!important}
+:root{
+  --bg:#f3f4f6; --card:#fff; --ink:#15181d; --ink2:#5d6570; --line:#e2e5ea; --soft:#f7f8fa;
+  --band:#1a1e25; --band-ink:#fff; --band-ink2:#a9b1bc;
+  --accent:#f26b1d; --accent-ink:#fff; --accent-soft:#fde8dc; --accent-text:#c4520f;
+  --ok:#3f7d2c; --ok-soft:#e5f1df; --warn:#a86400; --warn-soft:#fbefd2; --bad:#b3261e; --bad-soft:#fbe3e0; --info:#2f5f9e; --info-soft:#e3ecf8;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1115; --card:#171a20; --ink:#e8ebef; --ink2:#9aa3ae; --line:#2a2f37; --soft:#1c2027;
+  --band:#0b0d10; --accent:#ff7f36; --accent-ink:#1a0d05; --accent-soft:#3a2416; --accent-text:#ff9a5c;
+  --ok:#8fcf6e; --ok-soft:#1d2a17; --warn:#f0b954; --warn-soft:#33290f; --bad:#ff8a80; --bad-soft:#3a1a18; --info:#8db6ee; --info-soft:#19283c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1115; --card:#171a20; --ink:#e8ebef; --ink2:#9aa3ae; --line:#2a2f37; --soft:#1c2027;
+  --band:#0b0d10; --accent:#ff7f36; --accent-ink:#1a0d05; --accent-soft:#3a2416; --accent-text:#ff9a5c;
+  --ok:#8fcf6e; --ok-soft:#1d2a17; --warn:#f0b954; --warn-soft:#33290f; --bad:#ff8a80; --bad-soft:#3a1a18; --info:#8db6ee; --info-soft:#19283c; color-scheme:dark}
+html,body{background:var(--bg);color:var(--ink);margin:0}
+body{font-family:var(--sans);font-size:14.5px;line-height:1.4}
+button,select,input,textarea{font:inherit;color:inherit}
+.top{background:var(--band);color:var(--band-ink);padding:calc(12px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 12px max(16px,env(safe-area-inset-left,0px));display:flex;align-items:center;gap:12px}
+.badge{width:34px;height:34px;border-radius:9px;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:800;font-size:12px;flex:none}
+.top .t{flex:1;min-width:0;font-weight:800;font-size:15px;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top .t small{display:block;font-weight:500;font-size:11.5px;letter-spacing:0;text-transform:none;color:var(--band-ink2)}
+.btn{font-weight:700;font-size:13px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px;cursor:pointer;white-space:nowrap}
+.top .btn{background:transparent;color:var(--band-ink);border-color:#3a414c}
+.btn:hover{border-color:var(--accent)}
+.wrap{max-width:1040px;margin:0 auto;padding:18px max(16px,env(safe-area-inset-right,0px)) calc(48px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:14px}
+.dates{display:flex;gap:8px;flex-wrap:wrap}
+.dt{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;display:flex;flex-direction:column;min-width:0}
+.dt b{font-family:var(--mono);font-size:13px}
+.dt span{font-size:12px;color:var(--ink2)}
+.dt.hot{border-color:var(--bad);background:var(--bad-soft)}
+.dt.soon{border-color:var(--warn);background:var(--warn-soft)}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.tab{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;display:flex;flex-direction:column;gap:3px;min-width:0}
+.tab[aria-selected="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.tab .n{font-weight:800;font-size:14px}
+.tab .v{font-family:var(--mono);font-weight:600;font-size:15px}
+.tab .s{font-size:12px;color:var(--ink2)}
+.bar{height:5px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:4px}
+.bar i{display:block;height:100%;background:var(--ok)}
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.tools input[type=search],.tools select{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px;min-width:0}
+.tools input[type=search]{flex:1 1 180px}
+.list{display:flex;flex-direction:column;gap:8px}
+.row{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:8px}
+.row.s-andamento{border-left-color:var(--info)}
+.row.s-feito{border-left-color:var(--ok);opacity:.72}
+.row.late{border-left-color:var(--bad)}
+.r1{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.r1 .id{font-family:var(--mono);font-weight:600;font-size:15px}
+.r1 .sp{flex:1}
+.r1 .val{font-family:var(--mono);font-weight:600;font-size:15px;font-variant-numeric:tabular-nums}
+.chip{font-size:11.5px;font-weight:600;border-radius:6px;padding:2px 7px;background:var(--soft);border:1px solid var(--line);color:var(--ink2);white-space:nowrap}
+.chip.cap{background:var(--info-soft);color:var(--info);border-color:transparent}
+.chip.rp{background:var(--accent-soft);color:var(--accent-text);border-color:transparent}
+.r2{color:var(--ink2);font-size:13px;min-width:0;overflow-wrap:anywhere}
+.r3{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.pill{font-size:12px;font-weight:600;border-radius:999px;padding:3px 9px;background:var(--soft);border:1px solid var(--line)}
+.pill.bad{background:var(--bad-soft);color:var(--bad);border-color:transparent}
+.pill.warn{background:var(--warn-soft);color:var(--warn);border-color:transparent}
+.pill.ok{background:var(--ok-soft);color:var(--ok);border-color:transparent}
+.r3 select{background:var(--soft);border:1px solid var(--line);border-radius:7px;padding:5px 8px;font-size:13px;font-weight:600;min-width:0}
+.r3 .sp{flex:1}
+.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;border-top:1px dashed var(--line);padding-top:10px}
+.more label{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--ink2);min-width:0}
+.more input,.more select,.more textarea{background:var(--soft);border:1px solid var(--line);border-radius:7px;padding:7px 9px;color:var(--ink);min-width:0;width:100%;box-sizing:border-box}
+.more .wide{grid-column:1/-1}
+.more textarea{min-height:60px;resize:vertical}
+.grp{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);margin:8px 2px 0;display:flex;gap:10px;align-items:baseline}
+.grp b{font-family:var(--mono);letter-spacing:0;text-transform:none;font-weight:600}
+.empty{padding:28px;text-align:center;color:var(--ink2);background:var(--card);border:1px dashed var(--line);border-radius:10px}
+.foot{font-size:12px;color:var(--ink2);line-height:1.5}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom,0px));background:var(--band);color:#fff;padding:9px 14px;border-radius:9px;font-size:13px;z-index:20;max-width:90vw}
+@media (max-width:720px){.tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="top"><div class="badge">CPE</div><div class="t">Fechamento 2026<small>SOFi/CPE · posição de 10/12/2026 · sem diárias</small></div><button class="btn" id="exp" type="button">Exportar Excel</button></div>
+<div class="wrap">
+  <div class="dates" id="dates"></div>
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="tools">
+    <input type="search" id="q" placeholder="Buscar empenho, credor, item…" aria-label="Buscar">
+    <select id="fg" aria-label="Grupo"></select>
+    <select id="fs" aria-label="Status"><option value="">Todos os status</option><option value="pendente">Pendente</option><option value="andamento">Em andamento</option><option value="feito">Resolvido</option></select>
+    <select id="fm" aria-label="Movimentação"><option value="">Qualquer movimentação</option><option value="sem">Sem data de movimentação</option><option value="90">Mais de 90 dias parado</option></select>
+    <select id="so" aria-label="Ordenar"><option value="saldo">Maior saldo primeiro</option><option value="prazo">Prazo mais próximo</option><option value="dias">Mais dias parado</option><option value="num">Número</option></select>
+  </div>
+  <div class="list" id="list"></div>
+  <div class="foot" id="foot"></div>
+</div>
+<div class="toast" id="toast" hidden></div>
+<script type="application/json" id="base">__BASE__</script>
+<script>
+const BASE=JSON.parse(document.getElementById("base").textContent);
+const BLOCOS=[["rp","Restos a pagar","todas as fontes"],["m100","Até R$ 100","todas as fontes"],["f73","Fonte 73 (PRF)","por natureza"],["out","Outras fontes","a tratar depois"]];
+const DEC=["A definir","Anular","Liquidar e pagar","Liquidar","Cancelar RP","Justificar RPNP","Aguardar entrega","Manter (convênio vigente)"];
+const STA=[["pendente","Pendente"],["andamento","Em andamento"],["feito","Resolvido"]];
+const $=id=>document.getElementById(id);
+const brl=n=>Number(n).toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2});
+const dmy=iso=>iso?iso.split("-").reverse().join("/"):"";
+const today=(()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())})();
+const days=iso=>{if(!iso)return null;const[a,b,c]=iso.split("-").map(Number);return Math.round((today-new Date(a,b-1,c))/864e5)};
+const until=iso=>{const v=days(iso);return v===null?null:-v};
+let st={},db=null,canWrite=null,tab="rp",openId=null,timers={},busy={};
+const view={q:"",g:"",s:"",m:"",o:"saldo"};
+function el(t,a,...k){const e=document.createElement(t);for(const x in a||{}){if(x==="class")e.className=a[x];else if(x.startsWith("on"))e[x]=a[x];else if(a[x]!==false&&a[x]!=null)e.setAttribute(x,a[x])}for(const c of k.flat())if(c!=null)e.append(c.nodeType?c:document.createTextNode(c));return e}
+function toast(m){const t=$("toast");t.textContent=m;t.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>t.hidden=true,2600)}
+const get=(r,k)=>{const o=st[r.id];return o&&o[k]!==undefined?o[k]:r[k]};
+const label=r=>r.tipo==="RP"?r.ano+"/"+r.num:r.num;
+
+/* ---- gravação: um documento por empenho, uma escrita por vez ---- */
+function set(r,k,v){
+  st[r.id]=Object.assign({},st[r.id],{[k]:v});
+  try{localStorage.setItem("fech2026",JSON.stringify(st))}catch(e){}
+  if(!db||canWrite===false)return;
+  clearTimeout(timers[r.id]);
+  timers[r.id]=setTimeout(()=>flush(r.id),700)
+}
+async function flush(id){
+  if(busy[id]){timers[id]=setTimeout(()=>flush(id),400);return}
+  busy[id]=true;delete timers[id];
+  try{await db.collection("fechamento").doc(id).set(Object.assign({},st[id]))}
+  catch(e){toast("Não foi possível salvar ("+(e&&e.code||"erro")+")")}
+  busy[id]=false
+}
+
+/* ---- render ---- */
+function pool(){return BASE.filter(r=>r.bloco===tab)}
+function matches(r){
+  if(view.g&&r.grupo!==view.g)return false;
+  const s=get(r,"status")||"pendente";if(view.s&&s!==view.s)return false;
+  const d=days(get(r,"mov"));
+  if(view.m==="sem"&&get(r,"mov"))return false;
+  if(view.m==="90"&&!(d!==null&&d>90))return false;
+  if(view.q){const t=[r.num,r.ano,r.desc,r.credor,r.item,r.fonte,r.grupo,get(r,"obs")].join(" ").toLowerCase();if(!view.q.split(/\s+/).every(w=>t.includes(w)))return false}
+  return true
+}
+function tabs(){
+  const box=$("tabs");box.replaceChildren();
+  for(const[b,n,s]of BLOCOS){
+    const rs=BASE.filter(r=>r.bloco===b),tot=rs.reduce((a,r)=>a+r.saldo,0),ok=rs.filter(r=>get(r,"status")==="feito").length;
+    const btn=el("button",{class:"tab",type:"button",role:"tab","aria-selected":b===tab?"true":"false",onclick:()=>{tab=b;view.g="";openId=null;render()}},
+      el("span",{class:"n"},n),el("span",{class:"v"},"R$ "+brl(tot)),el("span",{class:"s"},rs.length+" itens · "+s+" · "+ok+" resolvidos"),
+      el("span",{class:"bar"},el("i",{style:"width:"+(rs.length?ok/rs.length*100:0)+"%"})));
+    box.append(btn)}
+}
+function dates(){
+  const box=$("dates");box.replaceChildren();
+  for(const[iso,t]of[["2026-12-11","anular saldo insubsistente"],["2026-12-15","gestor empenha / recolhe ocioso"],["2026-12-29","última OP, às 12h"],["2026-12-31","empenho, reforço e liquidação"],["2027-01-15","relatório à DF/2"]]){
+    const u=until(iso),cls=u<0?"":u<=2?"hot":u<=7?"soon":"";
+    box.append(el("div",{class:"dt "+cls},el("b",{},dmy(iso).slice(0,5)+(u<0?" · passou":u===0?" · hoje":" · em "+u+" d")),el("span",{},t)))}
+}
+function movInfo(r){
+  const m=get(r,"mov"),d=days(m);
+  if(!m)return el("span",{class:"pill warn"},"Sem data de movimentação");
+  const tipo=get(r,"movTipo")||"movimentação";
+  const cls=d>90?"bad":d>60?"warn":"";
+  return el("span",{class:"pill "+cls},"Últ. mov. "+dmy(m)+" · "+tipo+" · "+(d<0?"futuro":d+" dias"))
+}
+function row(r){
+  const s=get(r,"status")||"pendente",pz=get(r,"prazo"),u=until(pz),d=days(get(r,"mov"));
+  const late=s!=="feito"&&((u!==null&&u<0)||(d!==null&&d>90));
+  const open=openId===r.id;
+  const sel=(opts,val,k,cls)=>{const e=el("select",{"aria-label":k,class:cls||""},opts.map(o=>{const[v,t]=Array.isArray(o)?o:[o,o];return el("option",{value:v,selected:v===val},t)}));e.onchange=()=>{set(r,k,e.value);render(true)};return e};
+  const pzCls=s==="feito"?"ok":u===null?"":u<0?"bad":u<=2?"bad":u<=7?"warn":"";
+  const card=el("div",{class:"row s-"+s+(late?" late":""),id:"r-"+r.id},
+    el("div",{class:"r1"},el("span",{class:"id"},(r.tipo==="RP"?"RP ":"")+label(r)),
+      el("span",{class:"chip"+(r.nat==="Capital"?" cap":"")},r.nat+" "+(r.item!=="?"?"· "+r.item:"")),el("span",{class:"chip"},"Fonte "+r.fonte),el("span",{class:"chip"},"Ação "+r.acao),
+      r.tipo==="RP"?el("span",{class:"chip rp"},r.kind):null,el("span",{class:"sp"}),el("span",{class:"val"},"R$ "+brl(r.saldo))),
+    el("div",{class:"r2"},[r.desc,r.credor].filter(Boolean).join(" · ")),
+    el("div",{class:"r3"},movInfo(r),
+      pz?el("span",{class:"pill "+pzCls},"Prazo "+dmy(pz).slice(0,5)+(u===null?"":u<0?" · vencido":u===0?" · hoje":" · "+u+" d")):null,
+      el("span",{class:"sp"}),sel(DEC,get(r,"decisao")||"A definir","decisao"),sel(STA,s,"status"),
+      el("button",{class:"btn",type:"button",onclick:()=>{openId=open?null:r.id;render(true)}},open?"Fechar":"Detalhes")));
+  if(open){
+    const inp=(l,k,type,ph)=>{const i=el("input",{type,placeholder:ph||"",id:"f-"+k+"-"+r.id,value:get(r,k)||""});i.onchange=()=>{set(r,k,i.value);render(true)};return el("label",{},l,i)};
+    const ta=el("textarea",{id:"f-obs-"+r.id,placeholder:"Anotações, nº do ofício, resposta da empresa…"});ta.value=get(r,"obs")||"";ta.oninput=()=>set(r,"obs",ta.value);
+    const qs=["SOFi","SOFi + fiscal","Compras","Compras / almoxarifado","Fiscal","Seção (cobrar)","DF","Gestor / PM6"];const q0=get(r,"quem")||"";if(q0&&!qs.includes(q0))qs.push(q0);
+    const qe=el("select",{id:"f-quem-"+r.id},qs.map(o=>el("option",{value:o,selected:o===q0},o)));qe.onchange=()=>{set(r,"quem",qe.value);render(true)};
+    card.append(el("div",{class:"more"},inp("Data da última movimentação","mov","date"),inp("Tipo da movimentação","movTipo","text","ex.: Liquidação, OP, Emissão"),inp("Prazo","prazo","date"),el("label",{},"Quem resolve",qe),
+      el("label",{class:"wide"},"Observação",ta)))}
+  return card
+}
+function render(keep){
+  const ae=document.activeElement;
+  if(keep===true&&ae&&(ae.tagName==="TEXTAREA"||(ae.tagName==="INPUT"&&ae.type==="text")))return;
+  tabs();dates();
+  const grupos=[...new Set(pool().map(r=>r.grupo))];
+  const fg=$("fg");fg.replaceChildren(el("option",{value:""},"Todos os grupos"),grupos.map(g=>el("option",{value:g,selected:g===view.g},g)));
+  let rs=pool().filter(matches);
+  const key={saldo:(a,b)=>b.saldo-a.saldo,prazo:(a,b)=>(get(a,"prazo")||"9").localeCompare(get(b,"prazo")||"9")||b.saldo-a.saldo,dias:(a,b)=>(days(get(b,"mov"))??-1)-(days(get(a,"mov"))??-1),num:(a,b)=>String(a.num).localeCompare(String(b.num),"pt",{numeric:true})}[view.o];
+  rs.sort(key);
+  const list=$("list");list.replaceChildren();
+  if(!rs.length)list.append(el("div",{class:"empty"},"Nenhum item com esse filtro."));
+  else if(tab==="f73"&&view.o==="saldo"&&!view.g){
+    for(const g of grupos){const gr=rs.filter(r=>r.grupo===g);if(!gr.length)continue;
+      list.append(el("div",{class:"grp"},g,el("b",{},gr.length+" · R$ "+brl(gr.reduce((a,r)=>a+r.saldo,0)))));gr.forEach(r=>list.append(row(r)))}}
+  else rs.forEach(r=>list.append(row(r)));
+  const tot=rs.reduce((a,r)=>a+r.saldo,0);
+  $("foot").textContent=rs.length+" itens na tela · R$ "+brl(tot)+". Saldos de 10/12/2026 (95›04, 95›05, 95›06 e 95›07). Diárias ficam fora. Dias parado = hoje menos a última movimentação; passando de 90 dias, o empenho pode ser anulado (Dec. 37.924/96). Onde a data está em branco, falta o extrato 95›01 do empenho."+(db?"":" Sem banco de dados neste modo: o que você marcar fica só neste navegador.")+(canWrite===false?" Você só pode ler este painel.":"")
+}
+/* ---- exportar ---- */
+async function exportar(){
+  const rows=BASE.map(r=>{const d=days(get(r,"mov"));return[BLOCOS.find(b=>b[0]===r.bloco)[1],r.grupo,r.tipo,label(r),"Fonte "+r.fonte,r.acao,r.nat,r.item,r.desc,r.credor,r.kind,brl(r.saldo),get(r,"decisao")||"A definir",(STA.find(s=>s[0]===(get(r,"status")||"pendente"))||[])[1],dmy(get(r,"mov")),get(r,"movTipo")||"",d===null?"":d,dmy(get(r,"prazo")),get(r,"quem")||"",(get(r,"obs")||"")]});
+  const head=["Bloco","Grupo","Tipo","Empenho","Fonte","Ação","Natureza","Item","Descrição","Credor","Situação do saldo","Saldo (R$)","Decisão","Status","Última movimentação","Tipo da movimentação","Dias parado","Prazo","Quem resolve","Observação"];
+  const csv="﻿"+[head,...rows].map(l=>l.map(c=>'"'+String(c??"").replace(/"/g,'""')+'"').join(";")).join("\r\n");
+  try{const dl=await window.claude.use("downloads");if(!dl){toast("Exportar não está disponível neste modo");return}
+    await dl.save({filename:"fechamento-2026-cpe.csv",data:csv})}
+  catch(e){if(!e||e.code!=="declined")toast("Não foi possível exportar")}
+}
+$("exp").onclick=exportar;
+$("q").oninput=e=>{view.q=e.target.value.toLowerCase().trim();render()};
+$("fg").onchange=e=>{view.g=e.target.value;render()};
+$("fs").onchange=e=>{view.s=e.target.value;render()};
+$("fm").onchange=e=>{view.m=e.target.value;render()};
+$("so").onchange=e=>{view.o=e.target.value;render()};
+try{const x=JSON.parse(localStorage.getItem("fech2026")||"null");if(x&&typeof x==="object")st=x}catch(e){}
+render();
+(async()=>{
+  try{db=await window.claude?.use?.("db")}catch(e){db=null}
+  if(!db){db=null;render();return}
+  try{const u=await window.claude.use("user");const w=u?await u.can("data.write"):null;canWrite=w===false?false:null}catch(e){}
+  db.collection("fechamento").onSnapshot(snap=>{
+    const n={};snap.docs.filter(d=>d.exists).forEach(d=>{n[d.id]=d.data()});
+    for(const id in st)if(busy[id]||timers[id])n[id]=st[id]; // não sobrescrever o que está sendo salvo
+    st=n;render(true)},err=>toast("Os dados salvos não puderam ser carregados ("+(err&&err.code||"erro")+")"))
+})();
+</script>

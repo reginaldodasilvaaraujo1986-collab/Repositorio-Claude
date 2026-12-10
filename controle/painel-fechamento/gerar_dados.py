@@ -1,0 +1,64 @@
+# Gera base.json do painel a partir dos CSVs de controle/encerramento-2026 (posição 10/12/2026, sem diárias)
+import csv, json, re
+f = lambda s: float(s.replace('.', '').replace(',', '.'))
+rows = list(csv.DictReader(open('../encerramento-2026/dotacao-empenhos-10-12-2026.csv'), delimiter=';'))
+CRED = {'862':'Ticket Log','863':'Tática (limpeza)','886':'Master Clean','2936':'Elevtech','3898':'Aliança Militar','716':'Ticket Log','718':'Ticket Log','825':'Ticket Log','1080':'COPASA','1323':'Elevadores Milênio','3473':'NW Drones'}
+MOV = {'4565':('2026-12-10','Emissão'),'4566':('2026-12-10','Emissão'),'4388':('2026-12-03','Emissão'),
+       '886':('2026-12-10','Liquidação (entre 09 e 10/12)'),'1080':('2026-12-10','Liquidação (entre 09 e 10/12)')}
+def flabel(g):
+    return g[4:6] + '.' + g[-1]
+def desc(r):
+    e = r['elem_item']; d = r['descricao_paro']
+    if e == '39.26': return 'Juros e multas (encargos)'
+    if e == '39.55': return 'Eventos'
+    if e == '47.07': return 'Taxa de resíduos sólidos'
+    if 'não consta' in d: return 'Item ' + e + ' (fora do PARO; ver 95›02)'
+    return d
+out = []
+for r in rows:
+    s = f(r['saldo']); fo = r['gmifp'][4:6]; cap = r['gmifp'][0] == '4'; e = r['elem_item']
+    g = {'id': 'E-' + r['empenho'], 'tipo': 'Empenho', 'ano': 2026, 'num': r['empenho'], 'fonte': flabel(r['gmifp']),
+         'acao': r['acao'], 'nat': 'Capital' if cap else 'Custeio', 'item': e, 'desc': desc(r),
+         'credor': CRED.get(r['empenho'], ''), 'saldo': round(s, 2), 'kind': 'Saldo a liquidar'}
+    if s <= 100:
+        g.update(bloco='m100', grupo='Até R$ 100', decisao='Anular', prazo='2026-12-11', quem='SOFi')
+    elif fo == '73':
+        g['bloco'] = 'f73'
+        if cap: g.update(grupo='Capital', decisao='Aguardar entrega', prazo='2026-12-29', quem='Compras')
+        elif e in ('39.43', '37.01', '39.52'): g.update(grupo='Serviço continuado', decisao='A definir', prazo='2026-12-11', quem='SOFi + fiscal')
+        elif e in ('47.07', '40.04'): g.update(grupo='Faturas e guias (SOFi direta)', decisao='Liquidar e pagar', prazo='2026-12-29', quem='SOFi')
+        elif e.startswith('30.'): g.update(grupo='Material de consumo', decisao='Aguardar entrega', prazo='2026-12-29', quem='Compras / almoxarifado')
+        elif e in ('39.21', '39.22'): g.update(grupo='Manutenção pontual', decisao='A definir', prazo='2026-12-29', quem='Fiscal')
+        elif e == '39.55': g.update(grupo='Eventos', decisao='A definir', prazo='2026-12-11', quem='Fiscal / SOFi')
+        else: g.update(grupo='Outros', decisao='A definir', prazo='2026-12-29', quem='SOFi')
+    else:
+        fl = flabel(r['gmifp'])
+        g.update(bloco='out', grupo='Fonte ' + fl, decisao='A definir', quem='SOFi',
+                 prazo='2026-12-31' if fo in ('98', '10') else '2026-12-11')
+    if r['empenho'] in MOV: g['mov'], g['movTipo'] = MOV[r['empenho']]
+    out.append(g)
+
+def rp(id_, ano, num, fonte, acao, nat, item, desc_, cred, saldo, kind, decisao, prazo, quem, mov='', movTipo='', obs=''):
+    d = {'id': id_, 'tipo': 'RP', 'ano': ano, 'num': num, 'fonte': fonte, 'acao': acao, 'nat': nat, 'item': item, 'desc': desc_,
+         'credor': cred, 'saldo': saldo, 'kind': kind, 'bloco': 'rp', 'grupo': 'RP ' + str(ano), 'decisao': decisao, 'prazo': prazo, 'quem': quem}
+    if mov: d['mov'], d['movTipo'] = mov, movTipo
+    if obs: d['obs'] = obs
+    return d
+R = [
+ rp('RP-2024-7133-pagar', 2024, '7133', '73.1', '4374', 'Custeio', '39.21', 'Manutenção (liquidação 3, sem OP)', 'ELEC Ind. e Com. de Equipamentos (07.791.107/0001-44)', 246350.00, 'Liquidado a pagar', 'Liquidar e pagar', '2026-12-29', 'SOFi', '2026-12-01', 'Liquidação 3', 'OP até 29/12 às 12h. IRRF 4,8% = 11.824,80; líquido 234.525,20; depois DAE do IRRF. Conferir saldo da conta 22.085-X (96›09).'),
+ rp('RP-2024-7133', 2024, '7133', '73.1', '4374', 'Custeio', '39.21', 'Manutenção (RPNP, inscrito 819.164,00)', 'ELEC Ind. e Com. de Equipamentos (07.791.107/0001-44)', 106378.77, 'RPNP a liquidar', 'Justificar RPNP', '2027-01-15', 'SOFi', '2026-12-01', 'Liquidação 3'),
+ rp('RP-2025-4029', 2025, '4029', '73.1', '4374', 'Custeio', '39.41', 'INMETRO (certificados e registros)', 'INMETRO (00.662.270/0003-20)', 65698.65, 'RPNP a liquidar', 'Justificar RPNP', '2027-01-15', 'SOFi', '2026-10-06', 'Última liquidação (37.923,79)', 'Inscrito 273.194,60 em 09/01/2026; 6 liquidações.'),
+ rp('RP-2025-5560', 2025, '5560', '73.1', '4374', 'Custeio', '?', 'Objeto a confirmar (extrato 95›06)', 'CNPJ 02.421.421/0001-11', 13368.61, 'RPNP a liquidar', 'Justificar RPNP', '2027-01-15', 'SOFi'),
+ rp('RP-2023-2568', 2023, '2568', '73.1', '4374', 'Capital', '52.14', 'Móveis (Tecno 2000)', 'CNPJ 21.306.287/0001-52', 9667.54, 'RPNP a liquidar', 'Cancelar RP', '2026-12-11', 'Seção (cobrar)'),
+ rp('RP-2025-4028', 2025, '4028', '73.1', '4374', 'Custeio', '37.01', 'Limpeza e conservação', 'JS Serviços e Conservação (27.968.525/0001-71)', 5595.92, 'RPNP a liquidar', 'Cancelar RP', '2026-12-11', 'Seção (cobrar)'),
+ rp('RP-2025-3812', 2025, '3812', '52.2', '4374', 'Custeio', '39.xx', 'Contrato 9468317 (Kepler)', 'Kepler (07.132.995/0001-93)', 4500.00, 'RPNP a liquidar', 'Cancelar RP', '2026-12-11', 'SOFi (ordem da DF-2)', '', '', 'Cancelar de imediato (e-mail DF-2 de 09/12).'),
+ rp('RP-2025-5558', 2025, '5558', '10.1', '4374', 'Custeio', '37.01', 'Limpeza (1 parcela, Tática)', 'Tática (16.955.645/0001-18)', 3734.04, 'RPNP a liquidar', 'Cancelar RP', '2026-12-11', 'SOFi (ordem da DF-2)', '', '', 'Cancelar de imediato (e-mail DF-2 de 09/12). Nota anterior de 03/12 dizia "liquidar"; vale a ordem da DF-2.'),
+ rp('RP-2025-0172', 2025, '0172', '60.2', '2060', 'Custeio', '39.19', 'Locação de impressoras (Simpress)', 'Simpress (07.432.517/0001-07)', 339.46, 'RPNP a liquidar', 'A definir', '2026-12-15', 'SOFi', '2026-07-24', 'Liquidação 8 + OP 2514', 'Inscrito 1.361,28; liquidado e pago 1.021,82. Perguntar à Simpress se há cobrança de 2025; se não, cancelar.'),
+ rp('RP-2025-3261', 2025, '3261', '83.2', '4374', 'Custeio', '40.02', 'Serviços de TI (NEXT)', 'NEXT Telecomunicações (07.231.825/0001-66)', 311.62, 'RPNP a liquidar', 'Justificar RPNP', '2026-12-15', 'SOFi'),
+]
+out = R + out
+json.dump(out, open('base.json', 'w'), ensure_ascii=False, indent=0)
+from collections import Counter
+print(Counter(o['bloco'] for o in out), len(out))
+for b in ('rp', 'm100', 'f73', 'out'):
+    print(b, round(sum(o['saldo'] for o in out if o['bloco'] == b), 2))
