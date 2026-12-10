@@ -2253,14 +2253,15 @@
 "nat": "Custeio",
 "item": "30.41",
 "desc": "Item 30.41 (fora do PARO; ver 95›02)",
-"credor": "",
+"credor": "Epinet (provável; conferir 95›01)",
 "saldo": 37600.0,
 "kind": "Saldo a liquidar",
 "bloco": "f73",
 "grupo": "Material de consumo",
 "decisao": "Aguardar entrega",
 "prazo": "2026-12-29",
-"quem": "Compras / almoxarifado"
+"quem": "Compras / almoxarifado",
+"obs": "Saldo 37.600,00 = contrato 9525660 (Epinet, 200 cones). Conferir credor no 95›01."
 },
 {
 "id": "E-4038",
@@ -2272,14 +2273,15 @@
 "nat": "Custeio",
 "item": "30.23",
 "desc": "Material para manutenção de veículos automotores",
-"credor": "",
+"credor": "Tech Master (provável; conferir 95›01)",
 "saldo": 16339.17,
 "kind": "Saldo a liquidar",
 "bloco": "f73",
 "grupo": "Material de consumo",
 "decisao": "Aguardar entrega",
 "prazo": "2026-12-29",
-"quem": "Compras / almoxarifado"
+"quem": "Compras / almoxarifado",
+"obs": "Provável parte de custeio do contrato 9525645 (Tech Master): 109.898,10 (4039) + 16.339,17 = 126.237,27. Conferir credor no 95›01."
 },
 {
 "id": "E-4039",
@@ -2291,14 +2293,17 @@
 "nat": "Capital",
 "item": "52.10",
 "desc": "Item 52.10 (fora do PARO; ver 95›02)",
-"credor": "",
+"credor": "Tech Master Soluções Integradas (49.835.498/0001-00)",
 "saldo": 109898.1,
 "kind": "Saldo a liquidar",
 "bloco": "f73",
 "grupo": "Capital",
 "decisao": "Aguardar entrega",
 "prazo": "2026-12-29",
-"quem": "Compras"
+"quem": "Compras",
+"obs": "Contrato 9525645 (Pregão 0250457 000036/2026, SEI 1250.01.0024222/2026-09, vig. 13/11/2026-12/11/2027): 93 scanners OBD2, kits, parafusadeiras e boroscópios, 126.237,27 = 4039 (109.898,10) + 4038 (16.339,17). Emitido 19/11/2026; sem liquidação. Pedir prazo de entrega; IRRF 1,2% (~1.318,78).",
+"mov": "2026-11-19",
+"movTipo": "Emissão"
 },
 {
 "id": "E-4196",
