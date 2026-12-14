@@ -99,7 +99,8 @@ function abrirPainel() {
  * (google.script.run não transporta objetos Date).
  */
 function getDadosPainel(forcar, ano) {
-  const ss = planilha_(ano);
+  // Sem ano escolhido, o painel abre no ano mais recente (ex.: 2027 quando a planilha de 2027 já existe).
+  const ss = planilha_(ano || anoPadrao_());
   const anoPlan = anoDaPlanilha_(ss);
   if (!forcar) {
     const emCache = lerCache_(anoPlan);
@@ -1210,7 +1211,40 @@ function planilha_(ano) {
   if (id && !(base && base.getId() === id)) return SpreadsheetApp.openById(id);
   if (base && (!ano || anoDaPlanilha_(base) === Number(ano))) return base;
   if (!base) throw new Error('Script sem planilha vinculada.');
+  const achada = alvo ? descobrirAno_(alvo) : null;
+  if (achada) return achada;
   throw new Error('Não há planilha cadastrada para ' + ano + '.');
+}
+
+/**
+ * Procura no Drive a planilha "Controle de Cursos <ano>" (a mais recente, se houver cópias) e a cadastra no painel.
+ * Usada quando o ano ainda não está registrado (ex.: planilha criada fora do painel).
+ */
+function descobrirAno_(ano) {
+  try {
+    const it = DriveApp.searchFiles('title contains "Controle de Cursos ' + ano + '" and mimeType = "application/vnd.google-apps.spreadsheet" and trashed = false');
+    let melhor = null;
+    while (it.hasNext()) {
+      const f = it.next();
+      if (!/\(por unidade\)/i.test(f.getName()) && (!melhor || f.getLastUpdated() > melhor.getLastUpdated())) melhor = f;
+    }
+    if (!melhor) return null;
+    registrarAno_(Number(ano), melhor.getId());
+    return SpreadsheetApp.openById(melhor.getId());
+  } catch (e) {
+    return null;
+  }
+}
+
+/** Ano em que o painel abre: o mais recente com planilha, até o ano que vem. */
+function anoPadrao_() {
+  const prox = new Date().getFullYear() + 1;
+  if (!anosRegistrados_()[prox]) {
+    const cache = CacheService.getScriptCache(), k = 'sem_planilha_' + prox;
+    if (!cache.get(k) && !descobrirAno_(prox)) cache.put(k, '1', 21600); // não procura de novo por 6 h
+  }
+  const anos = anosDisponiveis_().filter(a => a <= prox);
+  return anos.length ? Math.max.apply(null, anos) : null;
 }
 
 function anosDisponiveis_() {
