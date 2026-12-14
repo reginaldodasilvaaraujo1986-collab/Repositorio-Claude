@@ -1,0 +1,2981 @@
+MANUAL
+DE INSTRUÇÕES SOBRE
+
+  TOMADA DE
+CONTAS ESPECIAL
+
+
+
+
+         BELO HORIZONTE – MG
+                2023
+              GOVERNADOR DO ESTADO DE MINAS GERAIS
+                                              Romeu Zema Neto
+
+
+                            COMANDANTE-GERAL DA PMMG
+                           Cel PM Rodrigo Piassi do Nascimento
+
+
+                       CHEFE DO ESTADO-MAIOR DA PMMG
+                              Cel PM Marcelo Ramos de Oliveira
+
+
+                               AUDITOR SETORIAL DA PMMG
+                               Cel PM Renato Salgado Cintra Gil
+
+
+
+                                                 ELABORAÇÃO:
+                              Cap PM Luciano Donizete de Souza
+                                                        Contador
+Especialista em Contabilidade Pública e Auditoria Governamental
+
+                              2º Ten PM Robson Luiz das Chagas
+
+
+
+                                               COLABORADOR:
+                          3º Sgt PM Epitácio Dias de São Miguel,
+                                                        Contador
+                                        Especialista em Auditoria
+
+
+                                                       REVISÃO:
+                   Dra. Cíntia Pereira Machado, OAB/MG 108130
+                         Assessora Jurídica da Auditoria Setorial
+
+
+
+                          PROJETO GRÁFICO E EDITORAÇÃO
+                           1º Sgt QPR Aurélio Rodrigues de Lima
+
+
+
+                                 CONTATOS E INFORMAÇÕES
+                                AUDITORIA SETORIAL DA PMMG
+             Rodovia Papa João Paulo II, 4143, Bairro Serra Verde
+                Cidade Administrativa Presidente Tancredo Neves
+ Edifício Minas - 6º Andar - CEP 31.630-901 Belo Horizonte – MG
+                             Tel.: (31) 3915-7956 / (31) 3915-7957
+           RESOLUÇÃO Nº 5.297, DE 02 DE AGOSTO DE 2023
+
+
+                                   Atualiza o Manual de Instruções sobre
+                                   Tomadas de Contas Especial no âmbito
+                                   da Polícia Militar de Minas Gerais e dá
+                                   outras providências.
+
+
+O CORONEL PM COMANDANTE-GERAL DA POLÍCIA MILITAR DE MINAS
+GERAIS, no uso das competências que lhe confere o inciso III, § 1º, do art.
+93 da Constituição do Estado de Minas Gerais, de 21 de setembro de 1989,
+c/c com o art. 28 da Lei Delegada nº 174, de 26 de janeiro de 2007, e em
+conformidade com o art. 6º, incisos VI e XI, do R-100, aprovado pelo Decreto-
+Lei Estadual nº 18.445, de 15 de abril de 1977,
+
+
+RESOLVE:
+
+Art. 1º – Aprovar as atualizações inseridas no Manual de Instruções sobre
+Tomada de Contas Especial.
+
+Art. 2º – Revogar a Resolução nº 3.390, de 17 de outubro de 1997.
+
+Art. 3º – Esta Resolução entra em vigor na data de sua publicação.
+
+
+                                       Belo Horizonte, 02 de agosto de 2023.
+
+
+
+
+                RODRIGO PIASSI DO NASCIMENTO, CEL PM
+                          COMANDANTE-GERAL
+                      CONCEITOS E DEFINIÇÕES
+
+
+PRINCÍPIO DA VERDADE MATERIAL OU DA LIBERDADE DA PROVA – deve
+ser a busca incessante do encarregado pela verdade real dos fatos. Todas
+as provas admitidas em direito poderão ser utilizadas nos processos/
+procedimentos administrativos. O encarregado deve conhecer de novas
+provas que caracterizem a licitude, ilicitude ou inexistência do fato apurado
+em qualquer tempo do procedimento.
+
+PROCEDIMENTO – equivale a rito, ou seja, como o processo se realiza em
+cada caso. É de se ressaltar que existe procedimento sem processo, mas não
+existe processo sem procedimento.
+
+PROCEDIMENTO ADMINISTRATIVO – modalidade de processo ou de
+investigação administrativa de rito mais célere ou de caráter meramente
+investigativo, com o intuito de apurar conduta infracional, antiética ou passível
+de recompensa.
+
+PROCESSO ADMINISTRATIVO – é o conjunto de iniciativas da Administração,
+que envolvam o servidor, ou funcionário público, possibilitando-se a ampla
+defesa, incluindo o contraditório, antes da edição do ato final, absolutório ou
+condenatório, depois de analisar–lhe a conduta que, por ação ou omissão,
+teria configurado ilícito penal, administrativo, funcional ou disciplinar. Para
+se efetivar demissão ou reforma disciplinar do servidor público, é obrigatória
+a realização de Processo Administrativo Disciplinar.
+
+PRINCÍPIO DA ECONOMIA PROCESSUAL – entende-se que, entre duas
+alternativas, se deve escolher a menos onerosa às partes e ao próprio estado,
+traduzindo-se em um equilíbrio entre o máximo resultado da atividade
+jurisdicional e o emprego mínimo das atividades processuais.
+
+RACIONALIZAÇÃO ADMINISTRATIVA – é a desburocratização, facilitação e
+racionalização dos atos e procedimentos administrativos das pessoas físicas
+e jurídicas junto aos órgãos públicos, mediante a supressão ou a simplificação
+de formalidades ou exigências desnecessárias ou superpostas, cujo custo
+econômico ou social, tanto para o erário como para o cidadão, seja superior
+ao eventual risco de fraude.
+                LISTA DE SIGLAS E ABREVIATURAS
+
+
+
+
+AUD SET – Auditoria Setorial;
+
+CGE – Controladoria Geral do Estado;
+
+CGU – Controladoria Geral da União;
+
+IPM – Inquérito Policial Militar;
+
+MAPPA – Manual de Processos e Procedimentos Administrativos das
+Instituições Militares do Estado de Minas Gerais;
+
+PAD – Processo Administrativo Demissionário;
+
+PADS – Processo Administrativo Demissionário Sumário;
+
+PMMG – Polícia Militar de Minas Gerais;
+
+SAD – Sindicância Administrativa Disciplinar;
+
+TCE – Tomada de Contas Especial;
+
+TCEMG – Tribunal de Contas do Estado de Minas Gerais;
+
+TCU – Tribunal de Contas da União;
+SUMÁRIO
+
+APRESENTAÇÃO ....................................................................................................................................1
+
+
+TOMADA DE CONTAS ESPECIAL ...........................................................................................................1
+           Seção I                Da definição ......................................................................................................1
+           Seção II               Da finalidade .....................................................................................................2
+           Seção III              Das Medidas Administrativas Internas............................................................2
+           Seção IV               Da Instauração da Tomada de Contas Especial .............................................5
+			Subseção I                                             Dos Fatos Ensejadores.............................................................5
+			Subseção II                                            Dos Pressupostos.....................................................................6
+			                               Subseção III            Dano ao Erário..........................................................................7
+			                               Subseção IV             Agente Responsável.................................................................8
+			                               Subseção V              Fato Irregular............................................................................9
+			                               Subseção VI             Jurisdição e Competência do Tribunal de Contas do Estado .9
+			Subseção VII Da Instauração........................................................................10
+			Subseção VIII Da Portaria..............................................................................11
+			                               Subseção IX             Do Tomador de Contas...........................................................11
+			Subseção X                                             Da Autuação ........................................................................12
+			Subseção XI                                            Dos Prazos..............................................................................13
+           Seção V                Da Instrução....................................................................................................14
+			Subseção I                                             Atualização dos valores do débito..........................................19
+			                               Subseção II             Do relatório de Tomada de Contas.........................................21
+           Seção VI               Do órgão de controle interno ........................................................................23
+			Subseção I                                             Dos atos do Comandante–Geral............................................25
+			                               Subseção II             Do encaminhamento dos autos após a fase interna ............27
+           Seção VIII             Das Penalidades..............................................................................................29
+           Seção XI               Das Disposições Finais ..................................................................................29
+
+
+REFERÊNCIAS .....................................................................................................................................32
+ANEXOS ................................................................................................................................................34
+APRESENTAÇÃO
+
+
+
+Este Manual tem por finalidade oferecer orientações básicas sobre Tomada de
+Contas Especial – TCE, considerando as suas características, os pressupostos
+para a instauração do procedimento, a sua formalização, o cálculo do débito
+e a legislação aplicável, além de outros elementos que possam, de algum
+modo, nortear as ações dos policiais militares que serão encarregados
+de conduzir o processo. O presente trabalho tem o propósito de oferecer
+algumas informações sobre o assunto, sem a pretensão de esgotá–lo, tendo
+em vista que, diante da diversidade de casos e aspectos em que se insere o
+tema, muito há que se pesquisar, especialmente na jurisprudência formulada
+pelo Tribunal de Contas da União – TCU – e do Estado de Minas Gerais –
+TCEMG. Cabe registrar que esse Manual foi elaborado em consonância com
+a Instrução Normativa – IN – nº 03, de 27 de fevereiro de 2013 do TCEMG,
+que dispõe sobre os procedimentos da TCE no âmbito dos órgãos e entidades
+das Administrações Direta e Indireta, estaduais e municipais e dá outras
+providências, além de ter se balizado no Manual de Instruções sobre TCE
+elaborado pela Controladoria Geral do Estado – CGE.
+
+
+
+
+                                                                               11
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+                          TOMADA DE CONTAS ESPECIAL
+
+                                        Seção I
+
+                                     Da definição
+
+     Art. 1º – As contas dos administradores e responsáveis pela gestão dos
+     recursos públicos estaduais e municipais são submetidas, anualmente,
+     a julgamento do Tribunal de Contas do Estado de Minas Gerais – TCEMG,
+     na forma de tomada ou prestação de contas, de acordo com o disposto no
+     Regimento Interno e em atos normativos daquela Corte.
+     § 1º – As prestações de contas ordinárias dos órgãos do Poder Executivo
+     são encaminhadas, anualmente, ao Tribunal de Contas, até 90 (noventa)
+     dias após o encerramento de cada exercício, com o objetivo de demonstrar a
+     movimentação dos bens e recursos geridos pelo órgão.
+     § 2º – A tomada de contas especial – TCE – é apresentada, a qualquer
+     momento, ao Tribunal de Contas, em virtude de circunstâncias especiais,
+     destinada a identificar eventuais prejuízos na guarda e aplicação de recursos
+     públicos com vistas ao ressarcimento ao erário.
+
+     Art. 2º – TCE é o procedimento instaurado pela autoridade administrativa
+     competente, depois de esgotadas as medidas administrativas internas,
+     ou pelo Tribunal, de ofício, com o objetivo de promover a apuração dos
+     fatos, a identificação dos responsáveis e a quantificação do dano, quando
+     caracterizado pelo menos um dos seguintes fatos:
+     I – omissão no dever de prestar contas;
+     II – falta de comprovação da aplicação de recursos repassados pelo estado ou
+     pelo município, mediante convênio, acordo, ajuste ou instrumento congênere;
+     III – ocorrência de desfalque ou desvio de dinheiro, bens ou valores públicos;
+     ou
+     IV – prática de qualquer ato ilegal, ilegítimo ou antieconômico, de que resulte
+     dano ao erário.
+
+     Art. 3º – A TCE é dividida em duas fases: interna e externa.
+     I – A fase interna compete à Polícia Militar de Minas Gerais – PMMG,
+     abrangendo todos os atos do momento da instauração do procedimento
+     administrativo até o seu envio ao Tribunal de Contas.
+        a) A fase interna se caracteriza por seu aspecto investigativo e inquisitivo,
+           não havendo, portanto, autor ou réu nessa etapa.
+
+12   II – A fase externa compete exclusivamente ao TCEMG, sendo que ela se
+     inicia com a chegada do procedimento administrativo ao TCEMG e segue até
+     o julgamento das contas.
+
+
+                                                  POLÍCIA MILITAR DE MINAS GERAIS
+                                  Seção II
+                               Da finalidade
+
+Art. 4º – A finalidade maior de uma TCE é o ressarcimento dos cofres públicos.
+Se não pelo próprio procedimento administrativo no âmbito da PMMG, pela
+obtenção, ao fim de seu julgamento, de um título executivo emitido pelo
+Tribunal de Contas do Estado, para cobrança judicial da dívida.
+
+Art. 5º – A TCE é o instrumento de que dispõe a Administração Pública para
+ressarcir eventuais prejuízos que lhe forem causados, sendo o processo
+revestido de rito próprio e somente instaurado depois de esgotadas as
+medidas administrativas para reparação do dano ao erário.
+
+
+
+                                  Seção III
+                 Das Medidas Administrativas Internas
+
+
+Art. 6º – As medidas administrativas objetivam coletar dados e informações
+que elucidem o possível fato irregular ou que caracterizem a ocorrência de
+dano ao erário e seu responsável.
+Parágrafo único – Sendo conhecido o responsável pela irregularidade, este
+deverá ser cientificado acerca da instauração de TCE e deverá ser chamado
+a se manifestar sobre os fatos que lhe são imputados ou ressarcir o dano.
+
+Art. 7º – As medidas administrativas internas constituem ações mais céleres
+e menos onerosas podendo ser reconhecidas, no que tange ao ressarcimento
+ao erário, como mais eficazes que o próprio processo de TCE, posto que
+essa exige designação de tomador de contas, edição e publicação de ato
+administrativo, bem como julgamento pela Corte de Contas.
+
+Art. 8º – As medidas administrativas internas que precedem a instauração
+da TCE podem constituir-se em diligências, notificações, comunicações ou
+outros procedimentos devidamente formalizados destinados a promover,
+além do caráter disciplinar ou penal, a prestação de contas ou o ressarcimento
+ao erário.
+§ 1º – Na PMMG, podem ser consideradas como medidas administrativas
+internas a Sindicância Administrativa Disciplinar – SAD, o Processo
+Administrativo de Viatura – PAV, o Relatório de Investigação Preliminar – RIP,
+o Processo Administrativo Disciplinar – PAD e o Processo Administrativo
+Disciplinar Sumário – PADS, o Inquérito Policial Militar – IPM, ou qualquer
+outro procedimento que produza provas aceitas no direito relacionadas ao         13
+fato motivador.
+
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+     § 2º – As medidas administrativas internas mencionadas no parágrafo
+     primeiro deverão ser instauradas em até 180 (cento e oitenta) dias, contados:
+     I – da data fixada para a apresentação da prestação de contas, nos casos de
+     omissão no dever de prestar contas ou nos casos de falta de comprovação da
+     aplicação de recursos repassados pelo estado ou pelo município, mediante
+     convênio, acordo, ajuste ou outro instrumento congênere; ou
+     II – da data do evento ou, quando desconhecida, da data da ciência do fato
+     pela autoridade administrativa, nos casos de desfalque ou desvio de dinheiro,
+     bens ou valores públicos e de caracterização de qualquer ato ilegal, ilegítimo
+     ou antieconômico, de que resulte dano ao erário.
+     § 3º – O procedimento da TCE não será instaurado quando, no decorrer do
+     prazo assinalado no § 2º, ocorrer:
+     I – o recolhimento do débito ou a recomposição dos bens ou dos valores
+     públicos; ou
+     II – a apresentação da prestação de contas e a sua aprovação pelo órgão ou
+     pela entidade competente.
+     § 4º – O prazo descrito no § 2º deste artigo não modifica os prazos já
+     estabelecidos em legislações específicas internas ou estabelecidas em
+     conjunto com outras instituições, apenas define o prazo máximo que se pode
+     aguardar para a conclusão das medidas administrativas internas, antes da
+     instauração da TCE.
+
+     Art. 9º – As diversas medidas administrativas internas possíveis são reguladas
+     por normas próprias.
+
+     Art. 10 – Considerando o princípio da economia processual, em todos
+     os procedimentos e processos administrativos no âmbito da PMMG o
+     encarregado deverá registrar claramente no relatório se foi identificado, ou
+     não, as situações descritas nos incisos do art. 47, da Lei Complementar nº
+     102/2008, reproduzida no art. 17 deste Manual, para auxiliar na tomada de
+     decisão da autoridade administrativa competente, bem como na fiscalização
+     dos órgãos de controle.
+     Parágrafo único – Na ocorrência das situações citadas no caput, o encarregado
+     deverá descrevê-las de forma precisa e detalhada, registrando os valores
+     atualizados e o responsável. Deverá, ainda, informar se o dano foi ressarcido
+     e a forma de ressarcimento.
+
+     Art. 11 – Ainda que os processos e procedimentos de proteção ao erário em
+     vigor na PMMG possuam características e finalidades diferentes da TCE, por
+     racionalidade administrativa, os encarregados de procedimentos e processos
+     administrativos na PMMG também deverão realizar todos os esforços para
+14   que o dano ao erário presente no fato investigado seja ressarcido durante as
+     apurações as quais conduzem, ou outra irregularidade prevista no art. 2º seja
+     sanada, evitando a instauração de TCE desnecessárias.
+
+
+                                                 POLÍCIA MILITAR DE MINAS GERAIS
+Art. 12 – No caso de qualquer dano ao erário identificado, o encarregado das
+medidas administrativas ou procedimentos regulares deverá abrir vistas ao
+acusado, emitindo notificação contendo pelo menos os seguintes elementos,
+além daqueles relacionados às possíveis transgressões disciplinares:
+I – descrição do fato irregular;
+II – o prazo de 5 (cinco) dias úteis para manifestação sobre os fatos;
+III – valor original apurado e atualizado monetariamente do dano ao erário;
+IV – aviso de que se não houver manifestação pelo responsável acerca do
+dano identificado, se as justificativas apresentadas não forem acatadas ou se
+não houver a quitação, ou acordo para a quitação do débito, será instaurada
+TCE conforme determina o art. 47 da Lei Complementar nº 102/2008 e o art.
+2º da Instrução Normativa TCEMG nº 03/2013.
+Parágrafo único – É necessário que junto à notificação seja entregue o
+Documento de Arrecadação Estadual – DAE – com o valor devido atualizado
+e que nesta notificação conste, de forma clara, que o envio do DAE visa
+facilitar o pagamento do débito, caso seja interesse do acusado, cabendo a
+ele, exclusivamente, a decisão de quitá–lo ou não.
+
+Art. 13 – Os documentos que comprovem a adoção das medidas administrativas
+devem ser juntados à TCE para que fiquem demonstrados todos os esforços
+realizados pela autoridade administrativa e as oportunidades concedidas ao
+interessado para o conhecimento e regularização do débito.
+
+
+                                   Seção IV
+                           Da Instauração da TCE
+
+
+Art. 14 – A TCE é um processo de exceção, por isso, antes de sua instauração,
+é imprescindível que se esgotem todas as medidas administrativas internas
+objetivando o ressarcimento do dano ao erário, conforme determinação da
+Resolução TCEMG n° 12/2008 e da Instrução Normativa TCEMG n° 03/2013.
+
+Art. 15 – Esgotadas as medidas administrativas internas no prazo de até
+180 (cento e oitenta) dias e apurada a ocorrência de qualquer das hipóteses
+descritas no art. 2º deste Manual, estando presentes os fatos ensejadores e
+pressupostos, a autoridade administrativa competente adotará providências
+com vistas à instauração da TCE, sob pena de responsabilidade solidária.
+§ 1º – Caso a autoridade administrativa competente não instaure a TCE, o
+TCEMG, ao tomar conhecimento da omissão, e decorrido o prazo para adoção
+das medidas administrativas internas, determinará a imediata instauração
+                                                                                15
+do procedimento, fixando prazo para o cumprimento da determinação.
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+     § 2º – Descumprida a determinação a que se refere o § 1º deste artigo, o
+     TCEMG instaurará, de ofício, a TCE, passando a autoridade administrativa
+     competente a responder solidariamente pelo dano ao erário, nos termos do
+     caput do art. 47 da Lei Complementar Estadual nº 102, de 17 de janeiro de
+     2008.
+
+     Art. 16 – O Tribunal Pleno, as Câmaras ou o Relator poderão, a qualquer
+     tempo, determinar a instauração da TCE, se presentes os pressupostos para
+     a adoção da medida.
+
+
+                                      Subseção I
+                               Dos Fatos Ensejadores
+
+
+     Art. 17 – São fatos ensejadores da instauração da TCE:
+     I – omissão no dever de prestar contas: na omissão no dever de prestar contas
+     há presunção da existência de um dano ao erário, basta a simples omissão, a
+     ausência de ação, inércia, o não fazer, independentemente de prejuízo, para
+     que as contas sejam julgadas irregulares;
+     II – falta de comprovação da aplicação de recursos repassados pelo estado ou
+     pelo município, mediante convênio, acordo, ajuste ou instrumento congênere:
+     o não atendimento a normas específicas, no que tange à obrigatoriedade de
+     prestação de contas, que regulamentam acordos, ajustes e instrumentos
+     congêneres deverá ensejar a instauração de TCE, motivo pelo qual o recebedor
+     de recursos repassados pelo Estado de Minas Gerais ou município, deverá
+     comprovar, mediante prestação de contas, a fiel aplicação desses recursos
+     no objeto pretendido e a obediência às normas pertinentes;
+     III – ocorrência de desfalque ou desvio de dinheiro, bens ou valores públicos:
+     o desfalque é a diminuição ou redução de uma quantidade, que possa
+     ser notada no valor ou no preço de algum bem, também sendo possível o
+     desfalque em um grupo de bens ou acervo de bens o qual será indicado pela
+     falta de um dele; já no desvio de dinheiro, bens ou valores públicos, o agente
+     no exercício de sua administração decide empregá-los em finalidade diversa
+     da inicialmente prevista em lei; ou
+     IV – prática de qualquer ato ilegal, ilegítimo ou antieconômico, de que resulte
+     dano ao erário:
+     a) o ato ilegal é aquele contrário a lei ou a prática de um ato não previsto em
+     lei e que gere despesa impondo o dever de ressarcimento, ou seja, é um ato
+
+16   ilegal, aquele que é danoso ao erário, podendo ser uma conduta comissiva ou
+     omissiva, intencional ou não (conduta voluntária, negligente ou imprudente),
+     que resulta em prejuízo, em sede de TCE;
+
+
+                                                 POLÍCIA MILITAR DE MINAS GERAIS
+b) o ato ilegítimo é o que não atende aos requisitos legais, pois a prática do
+ato administrativo, deixou de ser legítimo ao não apresentar o fundamento na
+norma legal que o autorizou e o interesse público nele contido;
+c) o ato antieconômico é aquele contrário à economia, quando os recursos
+públicos não são geridos de maneira eficiente.
+Parágrafo único – A existência de algum dos fatos ensejadores de TCE não
+implica em sua instantânea instauração, já que antes dessa deverão ser
+esgotadas as medidas administrativas internas, com o objetivo de sanar as
+irregularidades, e estar presentes todos os pressupostos.
+
+
+
+                                Subseção II
+                             Dos Pressupostos
+
+
+Art. 18 – Consideram-se como pressupostos de instauração da TCE:
+I – o dano ao erário;
+II – o agente responsável;
+III – o fato irregular;
+IV – jurisdição e competência do TCEMG.
+
+Art. 19 – Pressuposto é circunstância ou fato considerado como antecedente
+necessário de outro, sendo um requisito para a constituição e desenvolvimento
+do processo, sendo que a sua ausência pode levar ao arquivamento do
+processo sem julgamento do mérito.
+
+Art. 20 – A instauração da TCE pressupõe a presença de seus elementos
+fundamentais de constituição e desenvolvimento, sem os quais não deverá
+ser instaurada.
+Parágrafo único – A autoridade competente para a instauração da TCE deverá
+fundamentar a decisão de não instauração da tomada de contas, explicitando
+os pressupostos ausentes.
+
+
+
+
+                                                                                 17
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+                                     Subseção III
+
+                                    Dano ao Erário
+
+
+     Art. 21 – Na gestão do patrimônio público, a pré–existência do dano ao erário
+     é condição fundamental para a ocorrência da TCE, já que o agente que
+     promover a prática de qualquer ato ilegal, ilegítimo ou antieconômico, seja
+     doloso ou culposo, estará incorrendo em um possível ou presumido dano ao
+     erário, que pode ser caracterizado como perda, extravio, desvio de recursos
+     ou pode ser consequência de presunções legais, a exemplo de omissão no
+     dever de prestar contas.
+
+     Art. 22 – Ressalta-se que este pressuposto deve possuir os seguintes
+     atributos:
+
+     I – ser economicamente justificável: o dano deve possuir significado econômico
+     de modo a justificar o processo especial de apuração e cobrança, vez que a
+     TCE é onerosa para o estado;
+
+     II – ser quantificável: o dano deve ser mensurável, ou seja, deve ser possível
+     medí-lo monetariamente;
+
+     III – ser quantificado: deve-se determinar o valor do dano para a instrução do
+     processo e para o respectivo registro contábil, podendo este ser presumido
+     ou estimado, na ausência do exato valor atribuído ao dano.
+
+     Art. 23 – O valor do dano estimado decorre da fixação de um valor devidamente
+     fundamentado em pesquisas de mercado, registros contabilizados, bens
+     equivalentes, ou outro meio que possa servir de parâmetro.
+
+     Art. 24 – O dano ao erário aqui tratado refere-se, exclusivamente, ao prejuízo
+     causado ao tesouro estadual, já que, no caso de dano ao erário federal,
+     compete à União a instauração de TCE.
+
+     Art. 25 – Falhas na gestão de recursos oriundos da União, aplicados pelo
+     governo estadual, direta ou indiretamente, não acarretam, a princípio, a
+     instauração de TCE pelo estado, mas sim pela União.
+
+     §1º – Caso o Policial Militar venha ressarcir a União, haverá um dano ao
+     erário estadual e caberá a instauração de TCE.
+
+     §2º – No caso de identificação de dano ao erário federal por servidores da
+18   PMMG, deverá ser feita representação junto ao Tribunal de Contas da União
+     –TCU.
+
+
+                                                 POLÍCIA MILITAR DE MINAS GERAIS
+                                Subseção IV
+
+                           Agente Responsável
+
+
+Art. 26 – Configurada uma conduta culposa ou dolosa, deve ser identificado o
+responsável pelo prejuízo e caracterizada a relação de causa e efeito entre a
+sua conduta e o dano.
+
+Art. 27 – A atribuição de responsabilidade, em regra, é pessoal, podendo
+atingir o órgão ou entidade responsável pela gestão dos recursos.
+§1º – Cabe ao agente que deu causa ao prejuízo, individualmente, o
+ressarcimento ao erário, incidindo sobre ele o ônus da prova da boa e regular
+gestão dos recursos e patrimônios públicos.
+§2º – O responsável precisa estar perfeitamente identificado para fins de
+cobrança do ressarcimento aos cofres públicos.
+
+Art. 28 – A responsabilidade pelo dano poderá recair sobre:
+I – o agente público;
+II – o particular com dever de prestar contas;
+III – o particular em corresponsabilidade com o agente público.
+
+Art. 29 – Ocorrendo dano ao erário e, no curso da TCE, ou antes, for
+constatado que o causador foi exclusivamente um terceiro, sem vínculo
+com a Administração Pública, impõe-se o encerramento da TCE, cabendo à
+autoridade administrativa buscar a reparação do dano pela via administrativa
+ou judicial, sob pena de ser responsabilizada pela omissão.
+§1º – A administração deverá demonstrar para o particular as evidências de
+sua responsabilização, notificando-o do débito.
+§2º – Na negativa de ressarcimento, os autos deverão ser encaminhados
+para a Advocacia Geral do Estado, conforme fluxo estabelecido pela PMMG.
+
+
+
+                                Subseção V
+                               Fato Irregular
+
+
+Art. 30 – Fato irregular para efeitos de TCE é o evento que contraria os
+princípios que regem a Administração Pública, ou seja, é qualquer ato ilegal,
+ilegítimo ou antieconômico, culposo ou doloso, que gere dano ao erário.         19
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+                                     Subseção VI
+
+          Jurisdição e Competência do Tribunal de Contas do Estado
+
+
+     Art. 31 – A jurisdição e a competência do TCEMG para julgar a TCE devem
+     alcançar o agente responsável, o fato irregular e o dano ao erário.
+
+     Art. 32 – Somente os agentes jurisdicionados ao TCEMG poderão ser
+     responsabilizados em uma TCE instaurada no âmbito do Poder Executivo
+     Estadual e julgada pela Corte de Contas Mineira.
+
+     Art. 33 – Os agentes são aqueles elencados no art. 2º, da Lei Complementar
+     nº 102/2008, quais sejam:
+
+     I – a pessoa física ou jurídica, pública ou privada, que utilize, arrecade,
+     guarde, gerencie ou administre dinheiro, bens ou valores públicos estaduais
+     ou municipais ou pelos quais responda o Estado ou o Município;
+
+     II – a pessoa física ou jurídica, pública ou privada, que assuma, em nome do
+     Estado ou de Município ou de entidade da administração indireta estadual ou
+     municipal, obrigações de natureza pecuniária;
+
+     III – aquele que der causa a perda, extravio ou outra irregularidade de que
+     resulte dano ao erário estadual ou municipal;
+
+     IV – aquele que deva prestar contas ao Tribunal ou cujos atos estejam sujeitos
+     a sua fiscalização por expressa disposição de lei;
+
+     V – o responsável pela aplicação de recurso repassado pelo estado ou por
+     município, mediante convênio, acordo, ajuste ou instrumento congênere;
+
+     VI – o responsável por entidade dotada de personalidade jurídica de direito
+     privado que receba contribuições parafiscais e preste serviço de interesse
+     público ou social;
+
+     VII – o dirigente ou liquidante de empresa encampada ou sob intervenção, ou
+     que, de qualquer modo, venha a integrar, provisória ou permanentemente, o
+     patrimônio do estado, de município ou de outra entidade pública estadual ou
+     municipal;
+
+     VIII – os sucessores dos administradores e responsáveis a que se refere este
+     artigo, até o limite do valor do patrimônio transferido, nos termos do inciso
+     XLV do art. 5º da Constituição da República.
+
+20
+
+
+                                                 POLÍCIA MILITAR DE MINAS GERAIS
+                                Subseção VII
+                          Da Instauração da TCE
+
+
+Art. 34 – A instauração da TCE na PMMG compete ao Comandante-Geral.
+
+Parágrafo único – A autoridade que tomar conhecimento de fatos ensejadores
+da instauração da TCE praticada no âmbito da PMMG, deverá encaminhar
+toda a documentação à Auditoria Setorial – Aud Set, em até 05 (cinco) dias
+úteis, sob pena de responsabilidade.
+
+Art. 35 – A TCE será instaurada por intermédio de portaria:
+I – por determinação da autoridade militar superior;
+II – por determinação do TCEMG.
+§ 1º – Quando o somatório atualizado dos débitos de um mesmo responsável
+perante um mesmo órgão ou entidade for igual ou superior ao valor
+estabelecido pelo Tribunal, a autoridade administrativa competente deverá
+consolidá-los em um único processo de TCE e encaminhá-lo ao Tribunal de
+Contas.
+§ 2º – A portaria terá numeração fornecida pelo controle interno da Instituição
+(Aud Set), com publicação em Boletim Geral da Polícia Militar – BGPM.
+§ 3º – As Unidades que necessitarem instaurar o processo de TCE deverão
+encaminhar toda a documentação para Aud Set, via Sistema Eletrônico de
+Informação – SEI, para análise quanto aos pressupostos básicos para sua
+instauração.
+
+
+                               Subseção VIII
+                                Da Portaria
+
+
+Art. 36 – Na portaria, deverão ser observados os seguintes aspectos, conforme
+modelo referencial:
+I – constar o nome, número de identificação e Cadastro de Pessoa Física –
+CPF – do(s) acusado(s);
+II – procurar relatar o fato de maneira clara, objetiva e precisa, o motivo da
+instauração da TCE;
+III – o valor do dano, ainda que estimado;
+IV – o valor do contrato, convênio, acordo, ajuste ou instrumento congênere
+celebrado pelos jurisdicionados, na hipótese de instauração da TCE pela
+ausência de prestação de contas; e                                                21
+V – dados do tomador de contas ou comissão.
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+     Art. 37 – A data da publicação da portaria é o marco inicial da contagem dos
+     prazos para a conclusão da TCE.
+
+     Art. 38 – A Aud Set, órgão de controle interno na PMMG, deverá informar ao
+     Tribunal de Contas de Minas Gerais, até o 5º (quinto) dia útil de cada mês, a
+     relação dos procedimentos instaurados no mês anterior pela PMMG.
+
+
+                                    Subseção IX
+                              Do Tomador de Contas
+
+
+     Art. 39 – A TCE será conduzida por oficial, subtenente ou sargento, possuidor
+     de precedência hierárquica em relação ao militar investigado.
+     § 1º – Se a pessoa investigada pertencer aos quadros civis, independerá o
+     posto ou graduação do tomador.
+     § 2º – Nos casos em que o acusado for militar da reserva, basta que o
+     encarregado da TCE seja de mesmo posto ou graduação.
+     § 3º – Considerando as características do fato motivador da tomada de contas,
+     poderá ser nomeada uma comissão.
+
+     Art. 40 – Compete ao militar tomador de contas, ou a comissão, a formalização
+     e a instrução do processo.
+     Art. 41 – O tomador ou comissão serão designados mediante portaria de TCE
+     pela autoridade competente, devidamente publicada.
+     § 1º – Os encarregados da TCE não poderão estar envolvidos com os fatos
+     a serem apurados, possuir qualquer interesse no resultado da TCE, bem
+     como integrar o controle interno, devendo firmar declaração de que não se
+     encontram impedidos de atuar no procedimento (Anexo IV) .
+     § 2º – A atuação anterior como encarregado de procedimentos ou processos
+     sobre o mesmo fato não é causa de suspeição ou impedimento para a
+     nomeação como tomador de contas; pelo contrário, considerando a afinidade
+     com as apurações e a racionalização processual, sempre que possível, a
+     autoridade competente deverá nomear como tomador de contas o mesmo
+     militar encarregado das medidas administrativas internas.
+
+     Art. 42 – A TCE será realizada com independência e imparcialidade, cabendo
+     à autoridade administrativa competente assegurar os meios necessários ao
+     desenvolvimento dos trabalhos.
+
+     Art. 43 – A comissão ou o militar designado para conduzir o processo de
+22   TCE são responsáveis pela autenticidade das informações encaminhadas
+     ao controle interno (Aud Set), e por elas responderão, pessoalmente, caso
+     venham a ser apuradas divergências ou omissões.
+
+
+                                                POLÍCIA MILITAR DE MINAS GERAIS
+                                Subseção X
+                               Da Autuação
+
+
+Art. 44 – A autuação, que é o termo lavrado pelo sindicante para a reunião
+da portaria, e demais peças que a acompanham e que deram origem a TCE,
+será inserida na capa do processo, devendo ser em papel resistente, para
+preservar adequadamente os autos e será elaborada da seguinte forma:
+I – será a folha de nº 01 (um), cuja numeração ficará no alto e à direita do
+referido documento;
+II – na metade superior frontal, constará o nome e o posto/graduação do
+tomador e do investigado, bem como o objeto da apuração e, na metade
+inferior, constará o termo de Autuação da Portaria e outros documentos de
+origem;
+III – a autuação deverá, em regra, ocorrer até a data da elaboração do termo
+de abertura da TCE, podendo as datas de ambas coincidir ou não;
+IV – no caso de vários investigados, citar no campo “investigado” apenas o
+nome do mais antigo e a expressão “e outros”;
+V – o campo “objeto” deve ser uma síntese do fato narrado na portaria.
+
+Art. 45 – O processo de TCE será autuado e numerado, contendo o ato de
+instauração e os documentos exigidos na nota de conferência constante do
+anexo da Instrução Normativa 03/2013 do TCEMG e neste Manual (Anexo XI).
+
+
+
+                               Subseção XI
+                                Dos Prazos
+
+
+
+Art. 46 – A agilidade no exame e na instrução da TCE é um aspecto fundamental
+para sua eficácia, pois o longo decurso de prazo pode aumentar o dano
+decorrente do prejuízo ocorrido, dificultar ou até mesmo impossibilitar seu
+ressarcimento.
+
+Art. 47 – Os autos da TCE serão encaminhados ao Tribunal, para julgamento,
+em até 120 (cento e vinte) dias, contados da data da instauração do
+procedimento.
+Parágrafo único – Os autos não serão encaminhados, salvo por determinação
+em contrário do TCEMG, quando o valor atualizado do dano for inferior ao
+valor estabelecido pelo Tribunal, mediante decisão normativa daquela Corte
+                                                                                23
+de Contas.
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+     Art. 48 – O prazo regulamentar para elaboração da TCE pelo tomador de
+     contas é de 30 (trinta) dias corridos, podendo ser prorrogado por até 30 (trinta)
+     dias corridos em casos de necessidade, pela autoridade militar competente
+     (Comandante-Geral ou Auditor Setorial), quando tempestivo e devidamente
+     motivado pelo tomador.
+
+     § 1º – Em regra, a TCE não poderá ser sobrestada, sendo que, quando esta
+     medida for imprescindível, o tomador de contas deverá solicitar a dilação do
+     prazo à autoridade delegante, explicitando os motivos e as circunstâncias que
+     impedem a conclusão do processo no prazo estabelecido, a ser encaminhada
+     ao TCEMG por intermédio do Comandante-Geral.
+     § 2º – O sobrestamento fica vinculado a autorização do TCEMG, devendo ser
+     juntado aos autos.
+     § 3º – Os atos de prorrogação não necessitam de publicação, bastando juntar
+     aos autos o despacho da autoridade competente; também deve-se alimentar,
+     de imediato, o Sistema Informatizado da Instituição, quando houver.
+     § 4º – O meio eletrônico pode ser utilizado para o cumprimento do especificado
+     neste artigo e seus parágrafos, quando possível.
+
+     Art. 49 – Os prazos previstos nesta seção são contínuos e ininterruptos, salvo
+     quando vencerem em dia em que não houver expediente administrativo na
+     Unidade, caso em que serão considerados prorrogados até o primeiro dia útil
+     imediato.
+     Parágrafo único – A contagem do prazo inicia-se no primeiro dia útil
+     seguinte ao do recebimento da portaria pelo tomador, não o desobrigando
+     de adotar as providências imediatas que a apuração requeira, especialmente
+     levantamentos no local do fato, entrevistas, coletas de documentos e
+     quaisquer outras diligências prementes.
+
+     Art. 50 – No caso de sobrestamento (suspensão), a contagem do prazo
+     restante será de acordo com as determinações do TCEMG.
+
+
+
+                                        Seção V
+                                     Da Instrução
+
+
+
+     Art. 51 – Instrução é o trabalho de apuração propriamente dito, durante o qual
+     o tomador buscará as provas existentes e pertinentes ao fato investigado,
+     com a finalidade de descobrir e comprovar a sua autoria, materialidade e seu
+24   nexo de causalidade.
+
+
+
+
+                                                  POLÍCIA MILITAR DE MINAS GERAIS
+Art. 52 – São peças comuns que, em regra, compõem, sequencialmente, a
+instrução da TCE:
+I – autuação da portaria de instauração e demais documentos existentes
+(Anexo I);
+II – portaria da TCE, devidamente formalizada, emanado da autoridade
+competente, contendo a descrição sucinta dos fatos e a expressa menção à
+data e à forma pela qual deles tomou conhecimento, bem como a designação
+de servidor efetivo ou de comissão de TCE, acompanhado de declaração de
+que esses não se encontram impedidos de atuar no procedimento (Anexo II);
+III – cópia da publicação em BGPM;
+IV – declaração de não impedimento para atuar no processo;
+V – cópia da comunicação ao TCEMG da instauração da TCE (Anexo III);
+VI – cópia da solução das medidas administrativas internas instauradas;
+VII – notificação da instauração da TCE e apresentação de defesa prévia
+(Anexo V);
+VIII – diligências solicitadas pelo investigado e pela comissão;
+IX – juntada de provas materiais e documentos pertinentes à apuração
+ainda não coletados, (cópias dos comprovantes de despesas, comunicações,
+pareceres, depoimentos colhidos etc.);
+X – outras provas conforme o caso;
+XI – notificação para quitação do débito, com abertura de vista dos autos, caso
+persista a responsabilização (Anexo VI);
+XII – manifestações finais do notificado;
+XIII – relatório circunstanciado do militar designado ou da comissão de TCE
+(Anexo VII);
+XIV – relatório do Auditor Interno (Anexo VIII);
+XV – certificado do Auditor Interno (Anexo IX);
+XVI – solução do Comandante-Geral com indicação das medidas adotadas
+para saneamento das deficiências ou irregularidades porventura constatadas
+(Anexo X);
+XVII – inscrição na conta “diversos responsáveis”;
+XVIII – notificação aos responsáveis;
+XIX – outros documentos que possam subsidiar o julgamento do TCEMG;
+XX – Nota de conferência, conforme anexo da Instrução Normativa nº 03/2013
+do TCEMG;
+XXI – comprovantes de quitação do débito, se houver;                              25
+XXII – ofícios de encaminhamento ou comunicação ao TCEMG.
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+     Art. 53 – Aplica-se subsidiariamente nos atos probatórios da TCE, as
+     orientações estabelecidas no capítulo VI, do Manual de Processos e
+     Procedimentos Administrativos das Instituições Militares do Estado de Minas
+     Gerais, salvo disposição diferente deste Manual de TCE ou do próprio Tribunal
+     de Contas.
+
+     Art. 54 – Caso o Tribunal de Contas entenda que há pressupostos de constituição
+     válidos e regulares, será iniciada a fase externa da TCE, oportunidade em que
+     se torna obrigatória a observância dos princípios do contraditório e da ampla
+     defesa.
+     Parágrafo único – Ainda que somente na fase externa haja a obrigatoriedade
+     de se assegurar os princípios do contraditório e da ampla defesa, é
+     recomendado que sejam observados na fase interna, buscando-se assim um
+     adequado esclarecimento dos fatos.
+
+     Art. 55 – Após autuação da portaria e demais documentos, o tomador de
+     contas deverá notificar o investigado, dando-o ciência da existência de TCE
+     em seu desfavor, dos fatos e fundamentos cuja responsabilidade está sendo
+     a ele imputada, bem como o valor do débito atualizado.
+     I – Neste mesmo ato de notificação, o tomador de contas também deverá
+     notificar o investigado para apresentação, facultativa, no prazo de 05 (cinco)
+     dias úteis, de defesa prévia.
+     II – Durante o período de notificação, os autos ficarão disponíveis para consulta
+     do acusado no Núcleo de Justiça e Disciplina da Unidade.
+     § 1º – A defesa prévia é o momento oportuno para que o sindicado apresente
+     provas preliminares, rol de testemunhas de defesa, estas limitadas a 03 (três),
+     advogado ou defensor e indique os meios de prova que pretende usar para
+     demonstrar sua inocência.
+     § 2º – O tomador de contas poderá rejeitar os requerimentos do acusado
+     contidos nas manifestações de defesa para produção de outras provas, quando
+     verificar a efetiva impertinência e a intenção procrastinatória do pedido
+     ou que as diligências requeridas já tenham sido realizadas nas medidas
+     administrativas internas com a observância dos princípios da ampla defesa e
+     do contraditório, devendo motivar o indeferimento nos autos do processo ou
+     no relatório, conforme o caso.
+     § 3º – Se as provas produzidas com a observância dos princípios da ampla
+     defesa e do contraditório nos processos e procedimentos das medidas
+     administrativas internas forem julgadas suficientes pelo tomador para a
+     elucidação dos fatos, não haverá necessidade de repetição de audições ou
+
+26   de diligências, já que, nesse caso, as provas produzidas já poderão embasar
+     o relatório do tomador de contas e as ações subsequentes, sem dispensar,
+     porém, as notificações.
+
+
+                                                  POLÍCIA MILITAR DE MINAS GERAIS
+Art. 56 – Juntamente com a notificação para a apresentação da defesa prévia,
+por questão de economia processual, o acusado poderá ser notificado de seu
+interrogatório, caso seja necessário, a ser realizado no prazo mínimo de 48
+(quarenta e oito) horas.
+Parágrafo único – Sugere-se que a data do interrogatório coincida com a data
+de entrega da defesa prévia, ocasião em que os autos serão recolhidos pelo
+tomador.
+
+Art. 57 – De ofício, o tomador poderá desenvolver diligências complementares
+para obtenção de provas.
+Parágrafo único – Meios de prova são os instrumentos utilizados pelo tomador
+de contas para formar sua convicção sobre os fatos apurados e que permitirão
+ao TCEMG formar seu entendimento quando do julgamento da TCE.
+
+Art. 58 – As provas que a parte quiser produzir perante o Tribunal devem
+sempre ser apresentadas na forma documental.
+
+Art. 59 – A quantificação do débito poderá ocorrer por verificação (quando
+for possível quantificar com exatidão o real valor devido ou por estimativa)
+quando, por meios confiáveis, apurar-se quantia que seguramente não
+excederia o real valor devido.
+Parágrafo único – Quantificar o dano ao erário é determinar o valor no qual os
+cofres públicos foram lesados e atualizá-lo monetariamente, demonstrando
+a memória de cálculo do valor original, do valor atualizado e dos valores das
+parcelas eventualmente recolhidas.
+
+Art. 60 – A identificação correta e adequada do(s) agente(s) responsável(is)
+pelo dano ao erário é essencial para a imputação de tal responsabilidade.
+§ 1º – No ato da identificação, o tomador de contas deve apontar a legislação
+específica não observada e infringida pelo responsável e demonstrar se ele
+agiu dolosamente ou culposamente. Deve-se, ainda, evidenciar a relação
+entre o ato praticado e o dano a ele imputado.
+§ 2º – Ressalta-se que a responsabilidade pode ser atribuída em razão da
+ocorrência de condutas lesivas comissivas ou omissivas.
+
+Art. 61 – A responsabilidade, em regra, é individual e, excepcionalmente, ela
+poderá ser solidária.
+§ 1º – Ao relatar os fatos o tomador de contas deve buscar a individualização
+da conduta de cada agente definindo com clareza e objetividade a
+responsabilidade pelo dano ao erário.
+§ 2º – O recolhimento parcial do débito por um dos devedores solidários não
+o exonera da responsabilidade pela quantia restante, vez que a solidariedade
+imputada impede que seja dada quitação a qualquer dos responsáveis
+                                                                                 27
+solidários, enquanto o débito não for recolhido em sua totalidade.
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+     Art. 62 – Após a finalização da coleta de provas, persistindo a atribuição de
+     responsabilidade ao acusado, antes de elaborar o relatório, o tomador de
+     contas deverá notificá–lo para a quitação do débito, especificando os fatos
+     imputados, a fundamentação legal e o valor do débito.
+     § 1º – Deverá ser entregue outro DAE com valores atualizados, além de
+     permitir nova vista dos autos, nesse momento.
+     § 2º – Caso seja interesse do acusado, dentro do prazo de 5 (cinco) dias úteis,
+     ele poderá entregar as manifestações finais de defesa para ser analisada no
+     relatório do tomador de contas.
+     § 3º – Nas tomadas de contas especiais com mais de um acusado, o prazo
+     será comum de 10 (dez) dias úteis para que os interessados tenham vista dos
+     autos no Núcleo de Justiça e Disciplina da Unidade.
+
+     Art. 63 – Apresentada a defesa, o tomador de contas procederá sua apreciação
+     e elaborará o seu relatório, demonstrando sua análise em relação aos fatos
+     apurados, as provas colhidas nos autos, as razões de defesa apresentadas,
+     propondo, então, justificadamente, a responsabilização ou não, identificando
+     a legislação aplicável.
+     Parágrafo único – A justificativa deve ser clara, suficiente e coerente com os
+     fatos e fundamentos apresentados.
+
+     Art. 64 – Quando se tratar de mais de um responsável o tomador de contas
+     demonstrará em seu relatório, separadamente, o acolhimento ou não da
+     defesa apresentada individualmente.
+
+     Art. 65 – Faz parte do direito de defesa, a análise ponto a ponto pelo tomador
+     de contas das razões apresentadas, manifestando fundamentadamente o seu
+     acolhimento ou não.
+
+     Art. 66 – O responsável tem o direito de ver seus argumentos contemplados
+     pelo tomador de contas, que envolve não só o dever de tomar conhecimento,
+     mas de considerar as razões de defesa apresentadas.
+
+     Art. 67 – No decorrer da instrução da TCE, se o tomador de contas identificar o
+     cometimento de crimes, contravenções ou transgressões disciplinares, ações
+     ou omissões que fogem aos objetivos e finalidades da TCE, deverá notificar
+     as autoridades competentes e seguir normalmente o desenvolvimento da
+     tomada de contas.
+
+     Art. 68 – Os relatórios integrantes dos autos conterão as assinaturas dos
+     responsáveis pela sua elaboração e serão acompanhados da documentação
+     instrutória, que, se constituída por cópia, deverá ser autenticada e conter a
+28   identificação do responsável pela autenticação.
+
+
+
+
+                                                 POLÍCIA MILITAR DE MINAS GERAIS
+Art. 69 – Concluída a instrução, o tomador de contas emitirá relatório
+conclusivo, além de preencher os campos da nota de conferência que lhe
+compete.
+
+Parágrafo único – A nota de conferência deverá seguir os autos, contudo sem
+ser numerada e juntada (apartada dos autos).
+
+
+
+                                  Subseção I
+                    Atualização dos valores do débito
+
+
+
+Art. 70 – A atualização deve ser realizada para preservar o valor real, por força
+do princípio da indisponibilidade do interesse público pela Administração e,
+também, o pagamento atualizado impedirá que se fale em renúncia parcial
+do crédito, já que as perdas inflacionárias estarão sendo recompostas,
+permitindo que o valor restituído seja o realmente devido e não apenas o
+nominalmente o apurado.
+Parágrafo único – Os débitos apurados serão atualizados e acrescidos de
+encargos legais com base nos índices convencionados ou adotados pela
+legislação específica, observado o que se segue:
+I – a atualização monetária deve se iniciar na data do evento que deu causa ao
+dano ao erário, ciência do fato ensejador ou data do crédito em conta corrente
+bancária, conforme o caso e determinação do art. 25 da instrução Normativa
+TCEMG nº 03/2013;
+II – quando se tratar de desfalque ou desvio de bens, os juros de mora e a
+atualização monetária incidirão a partir da data do evento ou, se essa for
+desconhecida, a partir da ciência do fato pela autoridade administrativa
+competente, adotando-se como base de cálculo, no caso de desfalque, o valor
+da recomposição do bem e, no caso de desvio, o seu valor de mercado ou o de
+sua aquisição devidamente atualizado;
+III – quando se tratar de omissão no dever de prestar contas, glosa,
+impugnação de despesa, desvio ou ausência de comprovação da aplicação de
+recursos repassados mediante convênio, acordo, ajuste ou outro instrumento
+congênere, os juros de mora e a atualização monetária incidirão a partir
+da data do crédito na respectiva conta corrente bancária ou a partir do
+recebimento do recurso; e
+IV – a data final da atualização se dá no mês em que seu cálculo está sendo
+realizado, ou seja, na emissão do relatório do tomador de contas, na emissão
+do relatório do auditor interno ou na data de emissão do DAE, toda vez que          29
+este for emitido.
+
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+     Art. 71 – Se o responsável pelo dano manifestar interesse em realizar o
+     ressarcimento, a atualização monetária deverá ser até o mês do efetivo
+     recolhimento dos recursos ao erário conforme se pode inferir do art. 247, da
+     Resolução TCEMG nº 12/2008.
+
+     Art. 72 – Nos casos de TCE cujo objeto está relacionado a convênio, o Decreto
+     nº 43.635/2003 estabelece em seu art. 12, inc. XIII, que a atualização monetária
+     dos recursos a serem restituídos ao concedente deve ocorrer de acordo com
+     os índices aplicáveis à Fazenda Pública.
+     Parágrafo único – A Secretaria de Estado da Fazenda disciplinou por meio da
+     Resolução nº 2.880, de 13/10/1997, art. 1º, que os créditos tributários serão
+     acrescidos de multa e de juros de mora equivalentes à taxa referencial do
+     Sistema Especial de Liquidação e Custódia, SELIC, bem como a atualização
+     em TCE relacionada a convênio deve ocorrer pela taxa SELIC.
+
+     Art. 73 – Aos encargos legais entende-se que neles estão incluídos multa e
+     juros, além de outros encargos que a lei específica estabelecer.
+
+     Art. 74 – Para cobrança de multa é necessário que haja lei específica
+     regulamentando a matéria, o que não é o caso de multas para créditos não
+     tributários estaduais.
+
+     Art. 75 – Na ausência de lei específica, deve-se observar o art. 406 do Código
+     Civil, que estabelece que a taxa de juros em vigor deve ser aplicada para o
+     pagamento de impostos à Fazenda Nacional.
+     Parágrafo único – No que tange à definição de qual taxa de juros deve ser
+     adotada para atender ao disposto, deverá ser observada a taxa referencial
+     SELIC, por ser ela composta por juros e atualização monetária.
+
+     Art. 76 – Caso o dano tenha ocorrido antes da vigência das legislações
+     específicas, aplica-se a atualização convencionada e o Código Civil de 2002,
+     o qual estabelecia que na ausência de acordo prévio, os juros seriam de 6%
+     (seis por cento) ao ano.
+
+     Art. 77 – O crédito de natureza não tributária está sujeito a inscrição em dívida
+     ativa, conforme estatui o art. 39 da Lei Federal nº 4.320, de 17 de março de
+     1964.
+     Parágrafo único – A receita da dívida ativa, nos casos de inscrição do dano
+     ao erário, terão o débito atualizado monetariamente e aplicados os juros de
+     mora, pois este será composto do valor original, da atualização monetária, da
+     multa e dos juros de mora.
+
+30   Art. 78 – A taxa de juros SELIC acumulados na forma de juros simples é
+     utilizada pela Receita Federal do Brasil e pela Secretaria de Estado da
+     Fazenda de Minas Gerais nas atualizações dos créditos tributários. A taxa e
+
+
+                                                  POLÍCIA MILITAR DE MINAS GERAIS
+juros SELIC acumulados na forma de juros compostos, disponibilizada no site
+do Banco Central do Brasil, é utilizada em operações bancárias. Assim, para
+fins de atualização dos débitos decorrentes de dano ao erário, deverá ser
+adotada a forma de juros simples e não de juros compostos. A taxa SELIC na
+forma de juros simples se encontra disponível no site www.receita.fazenda.
+gov.br, na tabela “Taxa de Juros SELIC - Acumulados”.
+
+
+
+                                Subseção II
+                   Do relatório de Tomada de Contas
+
+
+
+Art. 79 – O relatório do tomador de contas deve ser completo, preciso e
+redigido em linguagem objetiva de forma clara, coerente, coesa e concisa,
+concluindo definitivamente sobre a questão que lhe deu origem.
+
+Art. 80 – O relatório do tomador de contas deve explicitar as análises
+realizadas durante a execução dos trabalhos, atendendo aos seus objetivos e
+às exigências do TCEMG.
+
+Art. 81 – Diante de sua importância e da necessidade que ele seja o mais
+completo possível, o TCEMG regulamentou os elementos que devem constar
+do relatório no item V, da Nota de Conferência (Anexo 1) da Instrução
+Normativa TCEMG nº 03/2013:
+I – descrição cronológica dos fatos apurados, especificando o motivo
+determinante da instauração, a origem e a data da ocorrência do fato ou do
+seu conhecimento;
+II – descrição das medidas administrativas internas adotadas nos primeiros
+180 (cento e oitenta) dias, contados da ocorrência do fato ou da sua ciência;
+III – descrição dos trabalhos de investigação, com a indicação das folhas
+nos autos dos documentos e instrumentos que respaldaram a conclusão da
+comissão ou do servidor efetivo;
+IV – demonstrativo financeiro do débito, contendo o valor original, o valor
+atualizado acompanhado da memória de cálculo e, se for o caso, o(s) valores
+da(s) parcela(s) recolhida(s) e a(s) data(s) do(s) recolhimento(s), com os
+respectivos acréscimos legais;
+V – recomendação de providências a serem adotadas pela autoridade
+administrativa competente, de modo a evitar a ocorrência de outros fatos
+ensejadores de TCE;
+VI – manifestação, quando da omissão de prestação de contas de recursos
+repassados pelo estado ou pelo município, ou de falta de comprovação da
+                                                                                31
+aplicação de recursos recebidos, acompanhada da documentação pertinente,
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+     sobre os seguintes elementos: cadastramento do termo de contrato,
+     convênio ou instrumento congênere pela unidade executora responsável;
+     retenção, pelo concedente, das parcelas vincendas, se for o caso; bloqueio do
+     beneficiário por parte do concedente; inclusão do beneficiário em cadastro
+     próprio de inadimplentes ou em situação irregular, se for o caso; devolução
+     do valor devidamente corrigido, destacando-se as receitas obtidas nas
+     aplicações financeiras realizadas; compatibilidade física e financeira da obra
+     com os recursos repassados, se for o caso; aplicação dos recursos no objeto
+     pactuado, incluídos os rendimentos auferidos em aplicações financeiras;
+     devolução integral de recursos não utilizados na execução do objeto da
+     avença, com indicação da origem dos recursos;
+     VII – relação dos responsáveis, contendo nome, CPF, endereço e, se servidor
+     público, cargo e matrícula, período de exercício, se for o caso, e elementos
+     que permitam caracterizar o nexo de causalidade entre a conduta e o dano,
+     bem como a culpa ou o dolo.
+
+     Art. 82 – Para atender a característica de relatório circunstanciado, o tomador
+     de contas deve ter em mente que a caracterização da circunstância é a
+     descrição detalhada dos eventos com os seus elementos constitutivos, quais
+     sejam: a própria ação ou fato (o quê), a pessoa (quem), o lugar e o espaço
+     (onde), o tempo (quando), a razão ou causa (por que), o modo (como) e os
+     meios (com o quê).
+
+     Art. 83 – O relatório deverá ser estruturado de acordo com o modelo
+     referencial, contendo, sempre que possível:
+     I – introdução;
+     II – pressupostos, fato ensejador e medidas administrativas;
+     III – apuração dos fatos;
+     a) descrição cronológica dos fatos até a instauração da TCE;
+     b) apurações realizadas pelo tomador de contas;
+     c) análise da defesa do(s) responsável(is);
+     IV – manifestação sobre os controles de convênios/convenentes inadimplentes;
+     V – demonstrativo financeiro do débito;
+     VI – relação dos responsáveis;
+     VII – recomendações;
+     VIII – conclusão.
+
+     Art. 84 – Após a emissão do relatório do tomador de contas, os autos
+     serão encaminhados para a autoridade instauradora do procedimento,
+32   que comunicará o conhecimento dos fatos apurados e indicará as medidas
+     adotadas para o saneamento das deficiências ou irregularidades porventura
+     constatadas, bem como para prevenir a ocorrência de falhas semelhantes.
+
+
+                                                   POLÍCIA MILITAR DE MINAS GERAIS
+§ 1º – A autoridade competente para a instauração do procedimento deverá
+fazer juntar aos autos a comprovação da inscrição na conta contábil “diversos
+responsáveis em apuração”, conforme plano de contas único do Estado de
+Minas Gerais, dos servidores apontados como responsáveis pelo tomador de
+contas, observado o direito da ampla defesa e contraditório.
+§ 2º – A inscrição citada no parágrafo anterior deverá ser solicitada pela
+autoridade competente à Diretoria de Finanças.
+
+
+
+
+                                 Seção VI
+                       Do órgão de controle interno
+
+
+
+Art. 85 – Após atestado da autoridade competente pela instauração, os autos
+serão encaminhados para a Aud Set da PMMG, que emitirá certificado de
+auditoria sobre a regularidade das contas e relatório conclusivo quanto a:
+I – apuração dos fatos, com indicação das normas ou dos regulamentos
+infringidos por cada um dos responsáveis;
+II – identificação dos responsáveis, indicando nome, CPF, endereço e, se
+servidor público, cargo e matrícula;
+III – quantificação do dano;
+IV – parcelas eventualmente recolhidas aos cofres públicos;
+V – inscrição, na conta contábil “Diversos Responsáveis” ou correspondente,
+das responsabilidades em apuração; e
+VI – providências adotadas para se prevenir a ocorrência de situações
+semelhantes.
+
+Art. 86 – O Relatório sobre o qual se refere o artigo anterior, trata-se de
+manifestação do Auditor Setorial quanto à conformidade da TCE, o qual
+conterá análise detalhada acerca de:
+I – adoção das medidas administrativas com vista à reparação do dano ao
+erário, especialmente a realização de notificações;
+II – observância do prazo de 180 (cento e oitenta) dias estabelecido pelas
+normas estaduais para a instauração do processo;
+III – coerência dos dados obtidos na apuração com os elementos de prova
+juntados ao processo;
+IV – identificação apropriada do responsável;                                   33
+V – quantificação correta do dano;
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+     VI – descrição adequada dos fatos, demonstrando o nexo de causalidade
+     entre as irregularidades apuradas, o valor do dano quantificado e a pessoa
+     responsável;
+     VII – existência de manifestação do responsável, com a respectiva análise
+     pelo tomador de contas;
+     VIII – existência nos autos de todos os documentos exigidos na Nota de
+     Conferência (Anexo 1) da Instrução Normativa TCEMG nº 03/2013;
+     IX – cumprimento dos requisitos formais de constituição do processo, por
+     exemplo: organização do processo em ordem cronológica, numeração das
+     folhas, autenticação dos documentos etc.
+
+     Art. 87 – O Relatório do Controle Interno é a manifestação do Auditor Setorial
+     quanto à conformidade da TCE.
+
+     Art. 88 – O Relatório do Auditor Setorial poderá ser produzido com base no
+     modelo referencial contido no Anexo VIII.
+
+     Art. 89 – Além do relatório, o Auditor Setorial expedirá o certificado sobre
+     a TCE manifestando sobre a regularidade ou irregularidade das contas
+     tomadas.
+     Parágrafo único – a sua avaliação deve ser efetuada analogamente na forma
+     dos ditames do TCEMG:
+     I – regulares, quando expressarem, de forma clara e objetiva, a exatidão dos
+     demonstrativos contábeis e a legalidade, a legitimidade, a economicidade e a
+     razoabilidade dos atos de gestão do responsável;
+     II – regulares, com ressalva, quando evidenciarem impropriedade ou qualquer
+     outra falta de natureza formal de que não resulte dano ao erário;
+     III – irregulares, quando comprovada qualquer das seguintes ocorrências:
+     a)   omissão do dever de prestar contas;
+     b)   prática de ato ilegal, ilegítimo ou antieconômico;
+     c)   infração grave a norma legal ou regulamentar de natureza contábil,
+          financeira, orçamentária ou patrimonial;
+     d)   dano injustificado ao erário, decorrente de ato de gestão ilegítimo ou
+          antieconômico;
+     e)   desfalque ou desvio de dinheiro, bens ou valores públicos.
+
+     Art. 90 – O Auditor Setorial da PMMG juntará o relatório e o certificado aos
+     autos e os encaminharão ao Comandante-Geral, titular do órgão, para que
+
+34   este tome ciência dos fatos apurados e das medidas a serem adotadas para
+     o saneamento das deficiências ou irregularidades porventura constatadas,
+     bem como para prevenir a ocorrência de falhas semelhantes.
+
+
+                                                POLÍCIA MILITAR DE MINAS GERAIS
+                                Subseção I
+                     Dos atos do Comandante-Geral
+
+
+Art. 91 – Recebendo os autos, o Comandante-Geral deverá atestar seu
+conhecimento dos fatos apurados e indicar as medidas adotadas para sanear
+as deficiências ou irregularidades porventura constatadas e prevenir a
+ocorrência de falhas semelhantes.
+
+Art. 92 – As medidas adotadas pelo Comandante-Geral para o saneamento
+das deficiências e irregularidades apontadas na TCE representam ações na
+busca de recuperação do dano ao erário e na prevenção da recorrência do
+ato lesivo, a exemplo: notificação aos responsáveis, inscrição em “Outras
+Responsabilidades”, implementação de consistentes mecanismos de
+controle nas áreas de origem do fato irregular, instauração de processo
+administrativo, localização do bem ou até mesmo, quando for o caso, medidas
+para recomposição do dano apurado, cobrança das prestações de contas
+devidas, dentre outras.
+
+Art. 93 – O Comandante-Geral, ao emitir o seu atestado, determinará,
+ainda, à Diretoria de Finanças a inscrição do (s) responsável (is) na conta
+contábil “Outras Responsabilidades” e a respectiva baixa na conta “Diversos
+Responsáveis em Apuração”, e notificará os responsáveis apontados na TCE
+informando-os do resultado das apurações e do seu encaminhamento ao
+TCEMG.
+
+Art. 94 – Observa-se que, no caso de divergências entre as conclusões do
+tomador de contas e do auditor interno quanto aos responsáveis identificados
+e ao valor do dano ao erário, o Comandante-Geral deverá manifestar-se
+quanto aos valores e responsáveis que serão inscritos na conta “Outras
+Responsabilidades”, os quais deverão ser notificados.
+
+Art. 95 – A notificação procedida pelo Comandante-Geral aos responsáveis
+qualificados na TCE conterá:
+I – valor apurado e atualizado do dano ao erário;
+II – prazo para quitação do débito contido no DAE, que deverá ser no máximo
+no último dia do mês de emissão da notificação;
+III – a informação de que o débito e os respectivos responsáveis foram
+inscritos na conta contábil “Outras Responsabilidades”;
+IV – a comunicação de que a fase interna da TCE foi concluída e o processo foi
+encaminhado ao TCEMG.                                                            35
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+     Art. 96 – O procedimento de notificação ao responsável, quanto à forma, é
+     realizado mediante ciência da parte, admitindo-se a notificação por meio
+     eletrônico, Painel Administrativo, ou qualquer outra forma, desde que fique
+     confirmada a entrega da comunicação ao destinatário.
+     § 1º – A notificação encaminhada ao responsável deverá ser acompanhada
+     de cópia do Relatório do Tomador de Contas, do Relatório e Certificado
+     do Auditor Interno sobre TCE, atestado do Comandante-Geral e ainda do
+     respectivo DAE, com valores atualizados, para possibilitar que seja efetuada
+     a devida quitação, se assim o responsável entender que deve.
+     § 2º – Após a publicação no BGPM, a autoridade com poder disciplinar
+     sobre o responsável deverá notificá-lo no prazo de 5 (cinco) dias corridos,
+     concedendo o prazo de 5 (cinco) dias úteis para realizar a quitação do débito
+     ou manifestar a forma que desejar realizar a quitação. Vencido o prazo, a
+     notificação original (ou termo de recusa) será juntada aos autos.
+
+
+
+                                     Subseção II
+               Do encaminhamento dos autos após a fase interna
+
+
+
+     Art. 97 – O Comandante-Geral encaminhará os autos ao TCEMG, por meio
+     de ofício dirigido ao Conselheiro-Presidente, após atestar ter tomado
+     conhecimento dos fatos apurados e das medidas adotadas para o saneamento
+     das deficiências ou irregularidades porventura constatadas, bem como para
+     prevenir a ocorrência de falhas semelhantes.
+
+     Art. 98 – O encaminhamento das tomadas de contas no âmbito da PMMG
+     ao TCEMG ou qualquer outro órgão se dará exclusivamente por atos do
+     Comandante-Geral.
+     Parágrafo único – Compete à Aud Set a preparação dos atos do Comandante-
+     Geral referentes à TCE e o seu encaminhamento para o TCEMG através do
+     sistema e-TCE.
+
+     Art. 99 – Os autos da TCE serão encaminhados ao Tribunal com a Nota de
+     Conferência constante do Anexo XI deste Manual, devidamente preenchida e
+     assinada, e com a documentação nela prevista.
+
+     Art. 100 – Os autos completos da TCE devem ser encaminhados ao TCEMG
+     para julgamento, no prazo de 120 (cento e vinte) dias, a contar da instauração,
+     quando seu valor atualizado for superior ao estabelecido anualmente pelo
+36   TCEMG por meio de decisão normativa.
+
+
+
+
+                                                 POLÍCIA MILITAR DE MINAS GERAIS
+Art. 101 – As informações das TCEs não encaminhadas na forma completa
+deverão ser remetidas pela Aud Set ao TCEMG por meio de demonstrativo até
+o 5º (quinto) dia útil do mês seguinte à conclusão da fase interna, conforme
+determinado pelo §1º do art. 18 da Instrução Normativa TCEMG nº 03/2013,
+quando:
+I – o valor atualizado do dano for inferior ao fixado anualmente pelo Tribunal
+de Contas;
+II – da apresentação e aprovação de prestação de contas durante a fase
+interna da TCE;
+III – do ressarcimento ao erário durante a fase interna da TCE;
+IV – outra situação que descaracterize o débito.
+
+§ 1º – O referido demonstrativo, consoante determina o § 1º do art. 18 da
+Instrução Normativa TCEMG nº 03/2013 deve conter:
+I – os fatos ensejadores do dano;
+II – as origens e as datas das ocorrências;
+III – as normas ou os regulamentos infringidos;
+IV – os nomes e os números do CPF dos responsáveis;
+V – os cargos, as funções e as matrículas dos responsáveis, se servidores
+públicos;
+VI – endereço residencial e profissional dos responsáveis;
+VII – valor original do dano e, se for o caso, indicação das parcelas recolhidas;
+e
+VIII – informações quanto à inclusão dos nomes dos responsáveis nos
+cadastros de inadimplência da Fazenda Pública Estadual.
+
+§ 2º – O encaminhamento da TCE por meio de demonstrativo não afasta a
+obrigatoriedade de adoção de medidas necessárias ao ressarcimento do
+dano e apuração das responsabilidades, conforme disposto no § 2º do art. 18
+da Instrução Normativa TCEMG nº 03/2013.
+§ 3º – Os autos da TCE deverão permanecer arquivados no órgão ou entidade
+que a instaurou para fins de exame in loco ou remessa quando requisitados
+pelo TCEMG, nos termos do art. 26 da Instrução Normativa TCEMG nº 03/2013.
+§ 4º – Quando o somatório atualizado dos débitos de diversas tomadas
+de contas especiais em que haja coincidência de responsável for igual ou
+superior ao limite estabelecido pelo Tribunal, estas deverão ser consolidadas
+e encaminhadas para julgamento, conforme determina o art. 19 da Instrução
+Normativa TCEMG nº 03/2013.                                                         37
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+     Art. 102 – As informações sobre a TCE também deverão fazer parte do
+     Relatório de Controle Interno que acompanha a Prestação de Contas Anual
+     do Gestor, conforme determinado pelo §1º do art. 248 da Resolução TCEMG
+     nº 12/2008, quando:
+     I – o valor atualizado do dano for inferior ao valor fixado anualmente pelo
+     Tribunal de Contas, conforme entendimento já exposto anteriormente;
+     II – houver o ressarcimento do dano ao erário.
+
+     Art. 103 – Os processos de TCE, cujos danos apurados possuem valores
+     inferiores ao de alçada, definidos pelo TCEMG através de decisões normativas,
+     deverão ser encaminhados para a Advocacia Geral do Estado – AGE para fins
+     de cobrança como créditos não tributários.
+
+
+
+                                       Seção VII
+                                  Das Penalidades
+
+
+
+     Art. 104 – O descumprimento do disposto no art. 2º deste Manual caracteriza
+     grave infração à norma legal, sujeitando a autoridade administrativa
+     competente à aplicação de multa, nos termos do inciso II do art. 85 da
+     Lei Complementar Estadual nº 102, de 17/01/2008, sem prejuízo da
+     responsabilidade solidária pelo dano causado ao erário.
+
+     Art. 105 – O não encaminhamento dos autos da TCE no prazo estabelecido no
+     art. 45 poderá ensejar a aplicação de multa, nos termos do inciso VII do art.
+     85 da Lei Complementar Estadual nº 102, de 17/01/2008.
+
+     Art. 106 – O descumprimento à determinação do TCEMG para que se
+     promova a complementação dos autos da TCE, nos termos do § 2º do art.
+     16 da Instrução Normativa 03/2013, sujeitará a autoridade administrativa à
+     sanção prevista no inciso VII do art. 85 da Lei Complementar Estadual nº 102,
+     de 17/01/2008.
+
+     Art. 107 – O Auditor Setorial, ao tomar conhecimento das ocorrências
+     referidas no art. 2º da Instrução Normativa 03/2013, alertará formalmente ao
+     Comandante-Geral para a adoção das medidas necessárias à promoção do
+     integral ressarcimento ao erário.
+     Parágrafo único – Verificada, nos procedimentos de fiscalização, irregularidade
+     ou ilegalidade que não tenha sido comunicada de forma tempestiva ao
+     TCEMG e caracterizada a omissão, o responsável pelo controle interno, na
+38   qualidade de responsável solidário, ficará sujeito às sanções previstas na Lei
+     Complementar nº 102, de 17/01/2008, sem prejuízo de outras penalidades
+     legalmente estabelecidas.
+
+
+                                                 POLÍCIA MILITAR DE MINAS GERAIS
+                                 Seção VIII
+
+                         Das Disposições Finais
+
+
+
+Art. 108 – Não há previsão de recursos na fase interna da TCE.
+
+Art. 107 – Os autos da TCE de que trata a Instrução Normativa TCEMG 03/2013,
+bem como a relação dos procedimentos instaurados a que se refere o seu art.
+6º e o demonstrativo a que se refere o art. 18 deverão, a critério do TCEMG,
+ser remetidos por meio de sistema informatizado (e–TCE).
+
+Art. 109 – Os documentos que instruem os procedimentos de tomadas de
+contas especiais ou outras medidas adotadas para o devido ressarcimento
+ao erário deverão estar disponíveis, ordenados e atualizados, nos órgãos e
+entidades jurisdicionados, à disposição do tribunal para exame in loco ou
+para remessa, quando requisitados.
+Parágrafo único – Os documentos a que se refere o caput, produzidos
+originalmente em formato digital, serão disponibilizados para acesso do
+tribunal em sistema informatizado e mantidos em base de dados que
+preserve a segurança, o compartilhamento, a confiabilidade e a integridade
+da informação.
+
+Art. 110 – Constatada a ausência de qualquer documento ou de informação
+essencial para o exame da TCE, o Conselheiro-Presidente ou o Relator,
+conforme o caso, fixará prazo para que o órgão ou a entidade de origem
+promova a devida complementação.
+§ 1º – Recebida a solicitação de diligências complementares, a autoridade
+instauradora deverá promovê-las no menor tempo possível, cumprindo os
+prazos estipulados pelo TCEMG.
+§ 2º – Na impossibilidade de cumprimento integral de prazos ou diligências
+o Comandante-Geral deverá ser comunicado formalmente, para que ele
+encaminhe as justificativas ao TCEMG.
+
+Art. 111 – As informações pertinentes ao procedimento de TCE ou às outras
+medidas adotadas para o devido ressarcimento ao erário serão encaminhadas
+ao Tribunal, por meio de demonstrativo, na hipótese prevista no parágrafo
+único do art. 17 da Instrução Normativa 03/2013 (Parágrafo único – Os
+autos não serão encaminhados, salvo por determinação em contrário do
+tribunal, quando o valor atualizado do dano for inferior ao valor estabelecido
+pelo tribunal mediante decisão normativa) ou se depois de instaurado o
+procedimento de TCE e antes do seu encaminhamento ao tribunal ocorrer:
+I – mesmo que extemporaneamente, a apresentação e a aprovação da
+                                                                                 39
+prestação de contas ou a regular comprovação da aplicação dos recursos;
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+     II – a devolução do dinheiro, dos bens ou dos valores ou o ressarcimento do
+     dano; ou
+     III – outra situação em que o débito for descaracterizado.
+
+     §1º – O demonstrativo a que se refere o caput será encaminhado ao tribunal até
+     o 5º (quinto) dia útil do mês subsequente ao da instauração do procedimento
+     ou da adoção das medidas para o ressarcimento do erário e conterá:
+     I – os fatos ensejadores do dano;
+     II – as origens e as datas das ocorrências;
+     III – as normas ou os regulamentos infringidos;
+     IV – os nomes e os números do CPF dos responsáveis;
+     V – os cargos, as funções e as matrículas dos responsáveis, se servidores
+     públicos;
+     VI – endereço residencial e profissional dos responsáveis;
+     VII – valor original do dano e, se for o caso, indicação das parcelas recolhidas;
+     e
+     VIII – informações quanto à inclusão dos nomes dos responsáveis no cadastro
+     de inadimplência da Fazenda Pública Estadual ou Municipal.
+
+     § 2º – O encaminhamento do demonstrativo não afasta a obrigatoriedade da
+     adoção das medidas necessárias ao ressarcimento do dano e apuração das
+     responsabilidades, na forma definida na legislação aplicável, devendo ser
+     observado o direito ao contraditório e à ampla defesa.
+
+     Art. 112 – Aplica-se no que couber, as orientações contidas no Manual de
+     Processos e Procedimentos Administrativos das Instituições Militares.
+
+     Art.113 – Revogam-se as disposições em contrário.
+
+
+
+
+40
+
+
+                                                   POLÍCIA MILITAR DE MINAS GERAIS
+REFERÊNCIAS
+
+
+BRASIL. Constituição (1988). Constituição da República Federativa do Brasil. Brasília,
+DF: Diário Oficial da União [da] República Federativa do Brasil, 5 out. 1988. Disponível
+em: <https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm>. Acesso
+em: 28 abr. 2023.
+
+MINAS GERAIS. Constituição (1989). Constituição do Estado de Minas Gerais.
+14 ed. Belo Horizonte, MG: Assembleia Legislativa do Estado de Minas Gerais.
+2011. Disponível em: <https://www.almg.gov.br/legislacao-mineira/texto/
+CON/1989/1989/?cons=1>. Acesso em: 28 abr. 2023.
+
+BRASIL. Lei Complementar nº 101, de 04 de maio de 2000.Estabelece normas
+de finanças públicas voltadas para responsabilidade na gestão fiscal e dá
+outras providências. Diário Oficial da União [da] República Federativa do
+Brasil. Brasília, 05 de maio de 2000. Disponível em: <http://www.planalto.gov.
+br/ccivil_03/leis/lcp/lcp101.htm>. Acesso em: 28 abr. 2023.
+
+BRASIL. Lei nº 4.320, de 17 de março de 1964. Estatui normas gerais de
+direito financeiro para elaboração e controle dos orçamentos e balanços da
+União, dos Estados, dos Municípios e do Distrito Federal. Diário Oficial da
+União [da] República Federativa do Brasil. Brasília, 23 mar. 1964. Disponível
+em: <https://www.planalto.gov.br/ccivil_03/leis/l4320.htm>. Acesso em: 28
+abr. 2023.
+
+BRASIL. Lei nº 8.429, de 02 de junho de 1992. Dispõe sobre as sanções
+aplicáveis aos agentes públicos nos casos de enriquecimento ilícito no
+exercício de mandato, cargo, emprego ou função na administração pública
+direta, indireta ou fundacional e dá outras providências. Diário Oficial da
+União [da] República Federativa do Brasil. Brasília, 03 jun. 1992. Disponível
+em: <https://www.planalto.gov.br/ccivil_03/leis/l8429.htm>. Acesso em: 28
+abr. 2023.
+
+BRASIL. Lei nº 14.133, de 1º de abril de 2021.Dispõe sobre normas gerais de
+licitação e contratação para as Administrações Públicas diretas, autárquicas
+e fundacionais da União, dos Estados, do Distrito Federal e dos Municípios
+e dá outras providências. Diário Oficial da União [da] República Federativa
+do Brasil. Brasília, 01 abr. 2021. Disponível em: <https://www.planalto.gov.br/
+ccivil_03/_ato2019-2022/2021/lei/l14133.htm>. Acesso em: 28 abr. 2023.
+                                                                                           41
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+     MINAS GERAIS. Decreto nº 37.924, de 16 de maio de 1996.Dispõe sobre a
+     execução orçamentária e financeira, estabelece normas gerais de gestão das
+     atividades patrimonial e contábil de órgãos e entidades integrantes do poder
+     Executivo e dá outras providências. Diário Oficial dos Poderes do Estado
+     [de] Minas Gerais. Caderno 1 – Diário do Executivo. Belo Horizonte, 17 mai.
+     1996. Disponível em: <https://www.almg.gov.br/legislacao-mineira/texto/
+     DEC/37924/1996/?cons=1>. Acesso em: 28 abr. 2023.
+
+     MINAS GERAIS. Decreto nº 45.242, de 11 de dezembro de 2009. Regulamenta
+     a gestão de material, no âmbito da Administração Pública Direta, Autárquica
+     e Fundacional do Poder Executivo. Diário Oficial dos Poderes do Estado
+     [de] Minas Gerais. Caderno 1 – Diário do Executivo. Belo Horizonte, 12 dez.
+     2009. Disponível em: <https://www.almg.gov.br/legislacao-mineira/texto/
+     DEC/45242/2009/?cons=1>. Acesso em: 28 abr. 2023.
+
+     MINA GERAIS. Tribunal de Contas. Instrução Normativa nº 03, de 27 de
+     fevereiro de 2013.Dispõe sobre os procedimentos da tomada de contas
+     especial no âmbito dos órgãos e entidades da Administração Pública Direta,
+     Autárquica e Fundacional do Poder Executivo. Diário Oficial de Contas de
+     Minas Gerais. Belo Horizonte, 08 mar. 2013, p.03. Disponível em:<http://
+     www.agricultura.mg.gov.br/images/documentos/Convenio/Instruo%20
+     Normativa%2003_2013.pdf>. Acesso em: 28 abr. 2023.
+
+     BRASIL. Tribunal de Contas da União. Decisão normativa nº 57/2004, de 05
+     de maio de 2004. Regulamenta a hipótese de responsabilização direta dos
+     Estados, do Distrito Federal e dos municípios, nos casos de transferência de
+     recursos públicos federais. Disponível em: < https://contas.tcu.gov.br/juris/
+     web/Juris/ConsultarAtoNormativo/ConsultarAtoNormativo.faces>. Acesso
+     em: 28 abr. 2023.
+
+     MINAS GERAIS. Lei Complementar nº 102, de 17 de janeiro de 2008. Dispõe
+     sobre a organização do Tribunal de Contas e dá outras providências. Diário
+     Oficial dos Poderes do Estado [de] Minas Gerais. Caderno 1 – Diário do
+     executivo de Belo Horizonte, 18 jan. 2008, p. 04.Disponível em: < https://www.
+     almg.gov.br/legislacao-mineira/texto/LCP/102/2008/?cons=1>. Acesso em:
+     28 abr. 2023.
+
+
+
+
+42
+
+
+                                                POLÍCIA MILITAR DE MINAS GERAIS
+                                    ANEXO I
+
+   (a que se refere o art. 52, inciso I do Manual de Instruções sobre Tomadas de
+          Contas Especial no âmbito da Polícia Militar de Minas Gerais)
+
+
+
+ Autuação Da Portaria De Instauração E Demais Documentos Existentes.
+
+
+
+
+                            TOMADA DE CONTAS ESPECIAL
+
+
+
+
+[Resolução/Portaria] nº XX, publicada em XX de XX de XX.
+Objeto: XX (motivo específico da instauração da TCE)
+Tomador de Contas: XX (comissão)
+
+
+
+                            TERMO DE AUTUAÇÃO
+
+
+Aos XX dias do mês de XX de XX, em [cidade]/MG autuo a tomada de contas
+especial instaurada por meio da [Resolução/Portaria] nº XX, publicada em XX
+de XX de XX, que passa a ser constituída dos seguintes documentos:
+
+ Folhas     Descrição
+
+    02      [Resolução/Portaria] nº XX/XX que designa o tomador de contas;
+
+            Publicação da [Resolução/Portaria] nº XX/XX que designa o to-
+    03
+            mador de contas;
+            [Resolução/Portaria] nº XX/XX que instaura a tomada de contas
+    04
+            especial;
+    ...                                        ...
+   200      O presente termo de autuação.
+
+
+                        Local e Data (Belo Horizonte, xx de________de xxxx).
+
+
+                  (Nome e nº do responsável pela autuação)
+
+                                                                                   43
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+                                                            ANEXO II
+          (a que se refere o art. 52, inciso II do Manual de Instruções sobre Tomadas de
+                  Contas Especial no âmbito da Polícia Militar de Minas Gerais)
+
+     Portaria da Tomada de Contas Especial, devidamente formalizada, emanado
+     da autoridade administrativa competente, contendo a descrição sucinta
+     dos fatos e a expressa menção à data e à forma pela qual deles tomou
+     conhecimento, bem como a designação de servidor efetivo ou de comissão
+     de tomada de contas especial, acompanhado de declaração de que esses
+     não se encontram impedidos de atuar no procedimento.
+
+
+
+
+                                                  COMANDO– GERAL
+
+               TOMADA DE CONTAS ESPECIAL – PORTARIA Nº XX/XXXX – CG
+
+
+              O CORONEL PM Comandante-Geral DA POLÍCIA MILITAR DE
+     MINAS GERAIS, no uso de suas atribuições legais, observando os preceitos
+     estabelecidos no art. 47, inciso IV, da Lei Complementar nº 102, de 18/01/2008;
+     art. 1º, inciso IV, da Instrução Normativa nº 03, de 08/03/2013, do Tribunal de
+     Contas do Estado de Minas Gerais e art. 3º, inciso IV, da Resolução–CG nº
+     3.869, de 18/07/2006;
+                 CONSIDERANDO que no Relatório de Investigação Preliminar de
+     despacho xxxx/xx–RIP/CPM, encaminhado à Auditoria Setorial em xx/xx/xxx,
+     há evidências de irregularidades administrativas que resultaram dano ao
+     erário em virtude do pagamento indevido de remuneração a ...........................
+     ..............................................................................................................................
+     ..............................................................................................................................
+     ..............................................................................................................................
+     ....................................................................................................
+                RESOLVE:
+             Designar o militar abaixo para, no prazo de 30 (trinta) dias, a contar
+     da publicação em BGPM, proceder à Tomada de Contas Especial de acordo
+     com a legislação vigente, visando quantificar o prejuízo ao erário e identificar
+     o(s) responsável(is), adotando as medidas possíveis para o ressarcimento do
+     dano identificado.
+     (nome, nº e P/G do militar encarregado).
+
+                                                                     Belo Horizonte, xx de ______ de xxxx.
+
+44                                                       – CORONEL PM
+                                                      COMANDANTE–GERAL
+
+
+                                                                            POLÍCIA MILITAR DE MINAS GERAIS
+                                                      ANEXO III
+     (a que se refere o art. 52, inciso V do Manual de Instruções sobre Tomadas de
+             Contas Especial no âmbito da Polícia Militar de Minas Gerais)
+
+Cópia da comunicação ao Tribunal de Contas da instauração da TCE.
+
+
+
+
+                                             COMANDO–GERAL
+
+
+                                                Of. n.xx/xxxx – CG
+
+        Anexo: cópia da Portaria de Tomada de Contas Especial n. xx/xxxx.
+
+                                                               Belo Horizonte, xx de ______ de xxxx.
+		
+Senhor Presidente,
+
+			             Com os meus cordiais cumprimentos e em conformidade ao
+prescrito no art. 6º da instrução Normativa n. 03/2013–TCEMG, incumbiu–me
+o Exmo. Sr. Comandante-Geral da PMMG de comunicar a V.S.ª, a instauração
+da Portaria de Tomada de Contas Especial n. xx/xxxx–CG, publicada no
+Boletim Geral da Polícia Militar – BGPM n. xx, de xx de _____ de xxxx.
+
+			                      O referido procedimento tem como objeto a apuração do
+cometimento de ato ilegal, ilegítimo e antieconômico por parte do n. xxx.
+xxx–x, P/G (nome e nº), que praticou atos que potencialmente resultaram em
+dano ao erário, uma vez que as informações acostadas nos autos revelam
+que o referido militar , em tese, ........................................................................
+..............................................................................................................................
+..............................................................................................................................
+...................................
+
+			           Aproveito a oportunidade para renovar minhas sinceras
+considerações de apreço.
+			
+Cordialmente,
+
+
+                                                  , CORONEL PM
+                                           COMANDANTE-GERAL
+
+Exmo. Sr.
+xxxxxxxxxxxxxxxxxxxxx
+Conselheiro Presidente do Tribunal de Contas do Estado de Minas Gerais
+                                                                                                                                 45
+Av Raja Gabaglia, 1.315 – Luxemburgo – CEP 30.380–435 – Belo Horizonte
+
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+                                        ANEXO IV
+      (a que se refere o art. 41, § 1º do Manual de Instruções sobre Tomadas de Contas
+                   Especial no âmbito da Polícia Militar de Minas Gerais)
+
+
+
+         Declaração do Tomador de Contas/membros da comissão que não
+            possuem interesse no processo (suspeição/impedimento).
+
+
+
+
+                       DECLARAÇÃO DO TOMADOR DE CONTAS
+
+
+     Declaro nos termos do parágrafo único do art. 8º da Instrução Normativa nº
+     03/2013 que não me encontro impedido de atuar na tomada de contas especial
+     instaurada por meio da [Resolução/Portaria] nº xx, de dd/mm/aaaa, publicada
+     no Minas Gerais de dd/mm/aaaa, em face da (o) [inserir o fato ensejador e o
+     objeto da instauração da TCE], ou seja, não estou envolvido com os fatos a
+     serem apurados, não possuo qualquer interesse no resultado da tomada de
+     contas especial e não integro a equipe da auditoria [setorial/seccional] deste
+     [órgão/fundação/autarquia], estando, portanto, apto a [conduzir as/participar
+     das] apurações da presente tomada de contas especial.
+
+
+
+                    Local e Data (Exemplo: Belo Horizonte, 01 de janeiro de 2013).
+
+
+
+                        (Nome, P/G e nº do tomador de contas)
+
+
+
+
+46
+
+
+                                                   POLÍCIA MILITAR DE MINAS GERAIS
+                                      ANEXO V
+    (a que se refere o art. 52, inciso VII do Manual de Instruções sobre Tomadas de
+            Contas Especial no âmbito da Polícia Militar de Minas Gerais)
+
+
+
+       Notificação instauração da TCE e apresentação de defesa prévia.
+
+
+
+
+                                                                        Local e Data
+
+
+Ao:
+Notificação nº xx/aaaa
+Assunto: Recomposição de valor
+Anexo: DAE nº xxxx
+
+
+       Foi realizada a (SAD/RIP/IPM...), instaurada por meio da Portaria de
+nº xx/xxx, de dd/mm/aaaa, a fim de apurar o extravio do (material/recurso
+financeiro) ou dano ao bem da Administração Pública. Em sua conclusão, o
+encarregado/comissão o apontou como o responsável ou um dos responsáveis
+pelo dano ao erário.
+
+        Diante disso, NOTIFICAMOS V.S.ª a recompor o erário estadual por
+meio de substituição do(s) material(is) por outro(s) de mesmas características
+ou de pagamento em espécie, através do Documento de Arrecadação
+Estadual (anexo), conforme disciplina o art. nº 59 do Decreto nº 45.242/2009,
+até o dia dd/mm/aaaa.1
+
+
+
+(nome cargo da autoridade administrativa competente para instaurar a TCE)
+
+
+
+
+1         O prazo para recomposição do material desaparecido ou avariado será a
+data de vencimento do DAE, ou seja, o último dia do mês corrente da emissão da
+notificação.
+                                                                                       47
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+                                        ANEXO VI
+       (a que se refere o art. 52, inciso XI do Manual de Instruções sobre Tomadas de
+               Contas Especial no âmbito da Polícia Militar de Minas Gerais)
+
+     Notificação para quitação do débito, com abertura de vista dos autos, caso
+                           persista a responsabilização.
+
+
+
+
+                              NOTIFICAÇÃO Nº XXX/AAAA
+                                                                          Local e Data
+     Assunto:     Notificação
+     Anexo: DAE no valor do dano apurado
+
+     Vocativo [Forma de tratamento apropriada ao cargo da autoridade destinatária
+     seguida do título do cargo da autoridade destinatária] (Exemplo: Senhor(a)
+     Diretor(a))
+
+     Considerando o encerramento da apuração dos fatos da Tomada de Contas
+     Especial nº xx, instaurada pela [Resolução/Portaria] nº XX, de (inserir data
+     do instrumento), publicada no BGPM n. de (inserir data de publicação), com
+     a finalidade de (inserir o motivo da instauração da TCE), informamos que dos
+     exames procedidos foi identificado V. Sa. como responsável pelo dano ao
+     erário, no valor de R$ xx.xxx,xx.
+     Fica V. Sa. ciente de que, caso se interesse, tem o prazo de 10 (dez) dias
+     contados do recebimento desta para apresentação de defesa escrita e vista
+     dos autos junto ao (nome do órgão ou entidade instaurador) no (endereço),
+     por meio de contato com (nome da pessoa) no telefone XX, no horário de XXh
+     às XXh.
+     Caso V.Sa. apresente defesa no prazo mencionado ela será objeto de análise
+     por este encarregado.
+     Após o prazo para apresentação de defesa será emitido o Relatório do
+     Tomador de Contas, indicando a responsabilização e o dano, o qual será
+     encaminhado para a Auditoria Setorial para análise e posteriormente ao
+     Tribunal de Contas do Estado para julgamento, conforme determina o art. 47
+     da Lei Complementar nº 102/2008.
+
+
+             (Nome e cargo do tomador de contas (presidente se for o caso))
+
+     [Forma de tratamento adequada ao destinatário]
+48   [Nome da autoridade destinatária]
+     [Cargo da autoridade destinatária, seguido do órgão ao qual pertence]
+     [Município e sigla do Estado de destino]
+
+
+                                                   POLÍCIA MILITAR DE MINAS GERAIS
+                                      ANEXO VII
+     (a que se refere o art. 52, inciso XIII do Manual de Instruções sobre Tomadas de
+              Contas Especial no âmbito da Polícia Militar de Minas Gerais)
+
+
+
+       Relatório circunstanciado do Tomador de Contas designado ou da
+       comissão de tomada de contas especial com todos os elementos
+                            solicitado pelo TCEMG.
+
+
+
+
+                       RELATÓRIO DO TOMADOR DE CONTAS
+
+
+1.        Introdução
+
+Autuamos, em [data], o presente processo de tomada de contas especial
+relativo ao [fato ensejador da TCE], em atendimento às disposições contidas
+no art. 47 da Lei Complementar nº 102/2008, nos arts. 245 a 249 da Resolução
+nº 12/2008 e na Instrução Normativa nº 03/2013, todos do Tribunal de Contas
+do Estado de Minas Gerais.
+
+O processo foi autuado com informações e documentos considerados
+relevantes, necessários e suficientes para a obtenção dos elementos de
+convicção sobre os fatos, responsáveis e danos, bem como para análise e
+identificação dos respectivos nexos de causalidade.
+
+Os procedimentos foram realizados de acordo com o Manual de Instruções
+sobre Tomada de Contas Especial da Controladoria–Geral do Estado de
+Minas Gerais e as análises conforme as disposições do XXXXX [citar principal
+legislação específica relacionada ao objeto da tomada de contas especial. Por
+exemplo: Decreto nº 43.635/2003].
+
+A seguir, os dados gerais da presente tomada de contas especial e do objeto
+que fundamentou sua instauração:
+
+
+
+
+                                                                                        49
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+                                     DADOS DO CONVÊNIO
+
+                      INSTRUMENTO ORIGINAL                        CONVÊNIO Nº
+     REGISTRO SIAFI
+     OBJETO DO CONVÊNIO
+     PROGRAMA DE TRABALHO
+     VIGÊNCIA DO CONVÊNIO
+     ÓRGÃO CONCEDENTE
+     CONVENENTE
+     CNPJ DO CONVENENTE
+     SIGNATÁRIO DO CONVENENTE
+     VALOR REPASSADO PELO ESTADO
+     VALOR DE CONTRAPARTIDA
+     CRÉDITO EM CONTA BANCÁRIA                                    DATA E VALOR
+
+                             DADOS DA TOMADA DE CONTAS ESPECIAL
+
+     Nº DA TCE
+     DATA DA INSTAURAÇÃO
+     FATO ENSEJADOR
+     NOME E CARGO DO PRESIDENTE DA TCE
+     NOME E CARGO DO MEMBRO DA TCE
+     NOME E CARGO DO MEMBRO DA TCE
+     VALOR ORIGINAL DO DÉBITO
+     VALOR ATUALIZADO DO DÉBITO
+
+       OU
+
+                                     DADOS DO MATERIAL
+
+     DESCRIÇÃO DO MATERIAL
+     REGISTRO NO SIAD
+     DATA DO DESAPARECIMENTO OU CONHECIMENTO DO FATO
+     Nº E DATA DO BOLETIM DE OCORRÊNCIA
+     VALOR DO MATERIAL
+
+                             DADOS DA TOMADA DE CONTAS ESPECIAL
+
+     Nº DA TCE
+     DATA DA INSTAURAÇÃO
+     FATO ENSEJADOR
+     NOME E CARGO DO PRESIDENTE DA TCE
+     NOME E CARGO DO MEMBRO DA TCE
+     NOME E CARGO DO MEMBRO DA TCE
+
+50   VALOR ORIGINAL DO DÉBITO
+     VALOR ATUALIZADO DO DÉBITO
+
+
+
+
+                                                  POLÍCIA MILITAR DE MINAS GERAIS
+2.     Pressupostos, fato ensejador e medidas administrativas
+
+
+
+2.1.   Pressupostos
+
+Procedemos à análise das informações e dos documentos para verificação
+da existência e validade dos pressupostos de instauração desta tomada
+de contas especial a partir dos quais concluímos que constam todos os
+pressupostos para a constituição deste procedimento, quais sejam: o dano
+ao erário, o agente responsável, o fato irregular e a jurisdição e competência
+do TCEMG.
+
+
+2.2.   Fato ensejador
+
+Verificamos que o fato irregular objeto desta tomada de contas especial
+se enquadra como fato ensejador nos termos do inciso (XXXXX) do art. 47
+da Lei Complementar nº 102/2008, qual seja, (inserir o fato ensejador e os
+dados relevantes do objeto da TCE – Ex: a omissão de prestação de contas do
+Convênio nº 001/2012, celebrado em [data], entre [concedente e convenente].
+
+
+2.3.   Medidas administrativas
+
+Quanto à adoção das medidas administrativas, foi verificada a emissão do
+respectivo relatório evidenciando as providências adotadas pelo órgão/
+entidade com vista à recuperação do dano, bem como, toda documentação
+comprobatória de tais ações.
+
+Concluímos assim, que essas medidas adotadas foram adequadas, suficientes
+e exaustivas, porém, não lograram êxito em obter o ressarcimento integral
+do dano ao erário, demonstrando a necessidade da instauração da presente
+TCE.
+
+OU
+
+Quanto à adoção das medidas administrativas, não foi verificada a emissão
+do respectivo relatório evidenciando as providências adotadas pelo órgão/
+entidade com vista à reparação do dano, porém identificamos a existência de
+documentação comprobatória das ações realizadas para tal fim, relacionadas
+a seguir:
+
+[juntar quadro relacionando as medidas que foram adotadas e seus
+resultados]
+
+Concluímos assim, que apesar da ausência do relatório as medidas adotadas
+foram adequadas, suficientes e exaustivas, porém, não lograram êxito em
+obter o ressarcimento integral do dano ao erário, confirmando a devida
+instauração da presente TCE.
+                                                                                 51
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+     OU
+
+     Quanto à adoção das medidas administrativas, não foi verificada a emissão
+     do respectivo relatório, evidenciando as providências adotadas pelo órgão/
+     entidade com vista à reparação do dano, tão pouco identificamos a existência
+     de documentação comprobatória de ações realizadas para tal fim.
+
+     Concluímos assim, que não foram adotadas medidas administrativas pelo
+     órgão/entidade com vista ao ressarcimento ao erário, descumprindo o art.
+     246 da Resolução nº 12/2008 do TCEMG e não oferecendo subsídios de
+     fundamentação para instauração desta TCE.
+
+
+
+     3.     Apuração dos Fatos
+
+     Apresentamos a seguir a descrição dos fatos até a instauração da tomada de
+     contas especial, as apurações realizadas e a análise da defesa apresentada,
+     referenciando as folhas dos autos que comprovam os fatos, bem como, as
+     normas e regulamentos infringidos.
+
+
+     3.1.   Descrição cronológica dos fatos até a instauração da TCE
+
+     [Iniciar com a descrição cronológica dos fatos fundamentada na documentação
+     inicial (Ex: parecer da área técnica do concedente, boletim de ocorrência,
+     inventário de bens patrimoniais etc.) desde a detecção do fato irregular,
+     passando pelas medidas administrativas adotadas e culminando com a
+     instauração da TCE. [Por exemplo: narrar a celebração de um convênio, a
+     análise de sua prestação de contas, as ações para reparar as irregularidades
+     e a decisão fundamentada de instaurar a tomada de contas especial].
+
+     Na análise da documentação inicial da TCE verificamos sua suficiência para
+     caracterização do fato irregular, do dano ao erário e da identificação dos
+     responsáveis, quais sejam, [descrever o fato irregular, o valor do dano e seu
+     responsável fundamentando nas folhas dos autos e indicando a legislação
+     infringida].
+
+     (Exemplo: Com base no parecer da área técnica competente nº xxxx, de
+     dd/mm/aaaa, de folhas xxx dos autos, que concluiu pela não aprovação da
+     prestação de contas, por ter utilizado o recurso para finalidade diversa do
+     termo de convênio, que também foi comprovado pela documentação de
+     folhas xxx, referente a prestação de contas do convênio, concluímos que
+     restou comprovado o dano ao erário no montante de R$ xxx).
+
+52   (Exemplo: Indicamos como responsável pelo dano ao erário no montante de
+     R$ xxx, o senhor xxxx, prefeito da cidade de xxxx, por ter sido signatário do
+     termo de convênio nº xx/xxxx, de folhas xxxx).
+
+
+                                                POLÍCIA MILITAR DE MINAS GERAIS
+OU
+[Iniciar com a descrição cronológica dos fatos fundamentada na documentação
+inicial (ex: parecer da área técnica do concedente, boletim de ocorrência,
+inventário de bens patrimoniais etc.) desde a detecção do fato irregular,
+passando pelas medidas administrativas adotadas e culminando com a
+instauração da TCE. [Por exemplo: narrar a celebração de um convênio, a
+análise de sua prestação de contas, as ações para reparar as irregularidades
+e a decisão fundamentada de instaurar a tomada de contas especial].
+
+
+3.2.   Apurações realizadas pelo tomador de contas
+
+Na análise da documentação inicial da TCE verificamos sua insuficiência
+para caracterização do fato irregular, do dano ao erário e da identificação
+dos responsáveis. Diante disso, promovemos a execução dos seguintes
+procedimentos: (Elencar os fatos cronologicamente, os procedimentos, seus
+resultados, tais como: diligências, notificações, visitas in loco, coleta de
+depoimentos etc.).
+
+[Descrever os documentos e instrumentos (questionários, check list,
+circularização, entrevistas, softwares, exames ou verificações, fotografias,
+depoimentos, inventários, termo formalizador da avença, documentos da
+prestação de contas) que fundamentaram a conclusão do tomador de contas,
+indicando, inclusive as folhas que respaldam tal conclusão].
+
+
+3.3.   Defesa
+
+Certificamos que foi encaminhado ao(à) Sr.(a) Xxxxxxxxx a Notificação nº
+xx/aaaa, no dia dd/mm/aaaa, conforme folhas xxx (para vista dos autos e
+apresentação de defesa / a fim de assegurar–lhe o direito de vista aos autos
+e apresentação de defesa).
+
+O(A) Sr.(a) Xxxxxxxxx apresentou defesa do prazo estipulado na Notificação nº
+xx/aaaa, ou seja, em dd/mm/aaaa, conforme folhas xxx.
+
+A defesa apresentada pelo responsabilizado foi analisada e foi acatada/não
+foi acatada, pois (apresentar os motivos que levaram à aceitação ou não de
+cada um dos argumentos/razões apresentadas para defesa).
+OU
+Certificamos que foi encaminhado ao(à) Sr.(a) Xxxxxxx a Notificação nº xx/
+aaaa, no dia dd/mm/aaaa, conforme folhas xxx (para vista dos autos e
+apresentação de defesa/a fim de assegurar–lhe o direito de vista aos autos e
+apresentação de defesa).
+
+O(A) Sr.(a) Xxxxxxx não apresentou nenhuma alegação em sua defesa no prazo
+estipulado na referida notificação, assim como não efetuou o pagamento do
+                                                                                53
+débito cobrado.
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+     4.    Manifestação sobre os controles de convênios/convenentes
+     inadimplentes
+
+     Restou evidenciada a omissão no dever de prestar contas / a falta de
+     comprovação da aplicação dos recursos repassados pelo Estado ao
+     (descrição do convenente, ex: Prefeitura Municipal de Belo Horizonte, por
+     meio do Convênio nº xxx/aaaa, de dd/mm/aaaa, registrado no no SIAFI em
+     dd/m/aaaa), conforme Parecer Conclusivo de folhas xxx, no qual o ordenador
+     de despesas reprovou as contas do referido convênio em dd/mm/aaaa.
+
+     Ao reprovar as contas do convênio, o gestor tomou as seguintes providências
+     em relação ao convenente: (especificar uma ou mais medidas adotadas pelo
+     gestor, e outras não especificadas aqui).
+        •   retenção, pelo concedente, das parcelas vincendas, em dd/mm/aaaa,
+            conforme documentos de folhas xxx;
+        •   bloqueio do beneficiário por parte do concedente, no SIAFI, no dia dd/
+            mm/aaaa, conforme documentos de folhas xxx;
+        •   inclusão do beneficiário em cadastro próprio de inadimplentes ou
+            em situação irregular, no dia dd/mm/aaaa, conforme documentos de
+            folhas xxx.
+
+     O convenente ao ser notificado das pendências na comprovação da prestação
+     de contas adotou as seguintes medidas (especificar uma ou mais medidas
+     adotadas pelo convenente, e outras não especificadas aqui).
+        •   devolução do valor devidamente corrigido, no dia dd/mm/aaaa,
+            conforme documentos de folhas xxx;
+        •   comprovação da compatibilidade física e financeira da obra com os
+            recursos repassados, conforme documentos de folhas xxx, aprovado
+            pela área técnica competente, em dd/mm/aaaa;
+        •   comprovação da aplicação dos recursos no objeto pactuado, incluídos
+            os rendimentos auferidos em aplicações financeiras, conforme
+            documentos de folhas xxx e aprovado pela área técnica competente,
+            em dd/mm/aaaa.
+
+
+
+
+54
+
+
+                                                POLÍCIA MILITAR DE MINAS GERAIS
+     5.       Demonstrativo financeiro do débito
+
+     O valor do dano ao erário, atualizado monetariamente, até a emissão deste
+     relatório é de R$ xxx conforme demonstrado a seguir:
+
+     Demonstrativo Financeiro do Débito a partir de 2003
+
+                                  1.Cálculo do Débito                                   Valor
+A     Valor original do débito                                                           R$
+B     Data da ocorrência do débito                                                       / /
+C     Taxa SELIC                                                                          %
+D     Valor da atualização                                                            R$ (A x C)
+E     Valor original atualizado                                                       R$ (A + D)
+                             2.Cálculo do Ressarcimento                                 Valor
+F     Valor ressarcido                                                                   R$
+G     Data do ressarcimento (DAE)                                                        / /
+H     Taxa SELIC                                                                          %
+ I    Valor da atualização                                                            R$ (F x H)
+J     Valor ressarcido atualizado                                                     R$ (F + I)
+TOTAL (Diferença entre o valor original atualizado e o valor ressarcido atualizado)   R$ (E – J)
+
+     Instruções para o preenchimento do Demonstrativo Financeiro do Débito:
+
+          •   A – Valor original do débito – valor apurado pelo tomador de contas que
+              corresponde ao dano efetivamente sofrido pelo patrimônio público;
+          •   B – Data de ocorrência do dano – é a data do evento que deu a causa
+              ao dano ao erário, ciência do fato ensejador ou data de crédito em
+              conta corrente bancária, conforme art. 25 da Instrução Normativa
+              TCEMG nº 03/2013;
+          •   C – Taxa SELIC – deve ser utilizada a tabela “Taxa de Juros SELIC
+              – Acumulados” disponível no site http://www.receita.fazenda.gov.br/
+              pagamentos/jrselic.htm consultando o percentual na linha e coluna
+              correspondente ao mês e ano, respectivamente, da data de ocorrência do
+              dano.
+
+     OU
+
+     Verificamos que não houve dano ao erário, em face (relatar o motivo da
+     inexistência do dano).
+
+
+
+
+                                                                                                   55
+
+
+     MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+        6.        Relação dos responsáveis
+
+        Foram identificados nesta tomada de contas especial os seguintes
+        responsáveis pelo dano ao erário, assim qualificados:
+
+                                          FICHA DE QUALIFICAÇÃO
+
+     Nome completo
+
+     Número do CPF
+
+     Endereço residencial
+
+     Endereço profissional
+
+     Números de telefone
+
+     E–mail
+
+     Cargo / MASP (se servidor público)
+
+     Período de gestão do responsável
+              [utilizar uma ficha de qualificação para cada responsável identificado]
+
+        OU
+
+        Verificamos a inexistência de dano ao erário, porém, foi identificada nesta
+        tomada de contas especial irregularidades formais que ensejaram a
+        identificação dos seguintes responsáveis, assim qualificados:
+
+                                          FICHA DE QUALIFICAÇÃO
+
+     Nome completo
+
+     Número do CPF
+
+     Endereço residencial
+
+     Endereço profissional
+
+     Números de telefone
+
+     E–mail
+
+     Cargo / MASP (se servidor público)
+
+     Período de gestão do responsável
+
+        [utilizar uma ficha de qualificação para cada responsável identificado]
+
+        OU
+
+        Verificamos que não foi possível a identificação dos responsáveis (detalhar os
+        motivos da impossibilidade de identificação dos responsáveis).
+
+56
+
+
+                                                         POLÍCIA MILITAR DE MINAS GERAIS
+7.       Recomendações
+
+Diante dos fatos apurados recomendamos à autoridade administrativa a
+adoção das seguintes ações:
+
+     •   Notificar o(a) Sr.(a) [nome do responsável] ao ressarcimento do débito
+         apurado.
+     •   Descrever as demais recomendações.
+
+
+
+
+8.       Conclusão
+
+À vista dos documentos analisados e dos fatos apurados constatamos (a
+inexistência de dano ao erário / a ocorrência de [omissão no dever de prestar
+contas / falta de comprovação da aplicação dos recursos repassados pelo
+Estado mediante convênio, acordo, ajuste ou instrumento congênere /
+ocorrência de desfalque, desvio de dinheiro, bens ou valores públicos / prática
+de ato ilegal, ilegítimo ou antieconômico]).
+
+Considerando as informações e manifestações constantes desta tomada de
+contas especial, concluímos pela existência de dano ao erário na importância
+de R$ xxx (valor por extenso), atualizado monetariamente até a emissão deste
+relatório, sendo identificado(s) como responsável(is) o(s) (elencar somente o
+nome do responsável(is)).
+
+Assim, encerramos os trabalhos de apuração dos fatos apresentando este
+relatório, observadas as exigências da Instrução Normativa nº 03/2013 de 08
+de março de 2013, do Tribunal de Contas de Minas Gerais.
+
+
+                                                                  Local e data.
+
+
+
+
+     Tomador de contas – Presidente           Tomador de contas – Membros
+
+               Nome e nº                                 Nome e nº
+
+
+
+
+                                                                                  57
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+                                        ANEXO VIII
+       (a que se refere o art. 52, inciso XIII do Manual de Instruções sobre Tomadas de
+                Contas Especial no âmbito da Polícia Militar de Minas Gerais)
+
+
+                              Relatório do Auditor Interno.
+
+
+
+
+     Relatório do Auditor Interno sobre Tomada de Contas Especial nº xx/xxxx
+
+
+        1. Introdução
+
+     Em atendimento à determinação do art. 12, da Instrução Normativa nº
+     03/2013 do Tribunal de Contas do Estado de Minas Gerais, procedeu-se a
+     análise nos autos da tomada de contas especial nº (inserir número da TCE, se
+     houver), instaurada pelo (nome órgão ou entidade), por meio da [Resolução/
+     Portaria] nº (inserir nº do instrumento), de (inserir data da publicação), com
+     finalidade de apurar fatos relativos à (inserir motivo da instauração da TCE),
+     instaurada pelo tomador de contas (nome dos membros da Comissão da TCE)
+     designado por meio da [Resolução/Portaria] nº (inserir nº do instrumento),
+     de (inserir data da publicação.
+
+     O relatório está estruturado em tópicos de acordo com as exigências previstas
+     no art. 12 da Instrução Normativa nº 03/2013 do Tribunal de Contas do Estado
+     de Minas Gerais, TCEMG.
+
+
+        2. Objetivo
+
+     O objetivo deste trabalho é manifestar, conforme a disposição no art. 12, da
+     Instrução Normativa nº 03/2013 do TCEMG, quanto à:
+        •   Apuração dos fatos, indicando as normas ou regulamentos infringidos
+            pelo responsável;
+        •   Indicação dos responsáveis, indicando o nome, CPF, endereço e
+            matrícula, se for o caso;
+        •   Quantificação do dano com indicação das parcelas eventualmente
+            recolhidas;
+        •   Inscrição na conta contábil “Diversos Responsáveis”                       ou
+            correspondentes, das responsabilidades em apuração;
+58      •   Providencias adotada para prevenir situações semelhantes;
+        •   Regularidade da instrução processual da TCE.
+
+
+                                                    POLÍCIA MILITAR DE MINAS GERAIS
+       3. Manifestação sobre as apurações realizadas
+
+Procedemos às análises do Relatório do Tomador de Contas, bem como a
+verificação da documentação autuada, e, ainda, solicitação de informações
+complementares e realização de diligências (retirar do texto as ações não
+realizadas pelo autor).
+
+[Na sequência o auditor deve descrever os fatos e ações realizadas na
+complementação das análises].
+
+
+3.1.      Apuração dos fatos
+
+Da análise dos fatos, identificamos que a apuração dos fatos realizada pelo
+tomador de contas e a infração das seguintes normas ou regulamentos que
+culminaram com ocorrência do dano ao erário:
+
+(listar todas as normas e os regulamentos infringidos por responsabilizado)
+
+Após a correta identificação o tomador de contas encaminhou ao (à) Sr.(a)
+XXXX (nome do responsável) a Notificação nº XX/AAAA, no dia dd/mm/aaaa,
+conforme folhas XXX, a fim de assegurar–lhe o direito de vista aos autos e
+apresentação de defesa. Este apresentou sua defesa no prazo estipulado na
+notificação, ou seja, em dd/mm/aaa, conforme folhas XX.
+
+A defesa apresentada pelo responsável foi analisada pelo tomador de contas,
+conforme folhas XX do seu Relatório, a qual foi acatada/não foi acatada, pois
+(apresentar sucintamente os motivos que levaram à aceitação ou não das
+razões apresentadas para defesa).
+
+Desta forma, verifica-se que os fatos foram apurados pelo tomador de contas
+e foi concedido o direito de defesa ao responsável pelo dano ao erário.
+
+OU
+
+Da análise dos fatos, identificamos que a apuração dos fatos realizada pelo
+tomador de contas e a infração das seguintes normas ou regulamentos que
+culminaram com a ocorrência do dano ao erário:
+
+(listar todas as normas e os regulamentos infringidos por responsabilizado)
+
+Após a correta identificação, o tomador de contas encaminhou ao(à) Sr.(a)
+XXX a Notificação XX/AAAA, no dia dd/mm/aaaa, conforme folhas XX, a fim de
+assegurar-lhe o direito de vista dos autos e apresentação de defesa no prazo
+estipulado na notificação.
+
+Desta forma, verifica-se que os fatos foram apurados pelo tomador de contas
+e foi concedido o diretor de defesa ao responsável pelo dano ao erário, mas
+                                                                                59
+o responsável não se manifestou dentro do prazo estipulado na notificação.
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+     OU
+
+     Da análise dos fatos, identificamos que a apuração dos fatos realizada pelo
+     tomador de contas e a infração das seguintes normas ou regulamentos que
+     culminaram com a ocorrência do dano ao erário:
+
+     (listar todas as normas e os regulamentos infringidos por responsabilizado)
+
+     O tomador de contas não encaminhou ao(à) Sr. XXX, a Notificação a fim de
+     assegurar–lhe o direito de obter vista dos autos e apresentação de defesa,
+     devido (descrever a justificativa apresentada pelo tomador), segundo
+     Memorando xx, de dd/mm/aaaa.
+
+     Desta forma, verifica-se que os fatos foram apurados pelo tomador de contas
+     e foi concedido o diretor de defesa ao responsável pelo dano ao erário.
+
+
+     3.2.    Controle de convênios
+
+     Manifestamos/esclarecemos que a secretaria xxx observou as normas legais
+     e regulamentares pertinentes com relação a celebração do tempo, à avaliação
+     do plano de trabalho, fiscalização do cumprimento do objeto e à instauração
+     tempestiva da tomada de contas especial.
+
+     O bloqueio do convenente do SIAFI, impedindo-o de receber novas liberações
+     financeiras, pode ser comprovado pelo [mencionar o nome e o número do
+     documento] constantes nas folhas xxx.
+
+
+     3.3.   Identificação dos responsáveis
+
+     Ratificamos a identificação do responsável apontando no Relatório do
+     Tomador de Contas, qual seja:
+
+     [elencar todos os responsáveis identificados: nome, CPF, endereço e
+     matrícula, se for o caso]
+
+     OU
+
+     Entendemos que o responsável pelo dano ao erário não corresponde ao
+     apontado pelo tomador de contas, pois... [fundamentar as razões pelas quais
+     não acolhe a posição do tomador de contas, evidenciadas as divergências
+     e elencando todos os responsáveis identificados: nome, CPF, endereço e
+     matrícula, se tiver].
+
+     E/OU
+
+     Constatamos a existência de irregularidades formais que ensejaram a
+     identificação dos seguintes responsáveis: [elencar nome, CPF, endereço,
+
+60   matrícula se for o caso, dos responsáveis, as regularidades, as irregularidades
+     formais e as normais infringidas, ex: apresentação intempestiva de prestação
+     de contas em desacordo com o Decreto nº 43.635/2003].
+
+
+
+                                                 POLÍCIA MILITAR DE MINAS GERAIS
+OU
+
+Verificamos que, comprovada a existência de dano ao erário não foi possível a
+identificação do seu responsável, pois [detalhar os motivos da impossibilidade
+de identificação dos responsáveis].
+
+
+3.4.    Quantificação do dano
+
+Avaliamos a quantificação do dano ao erário quanto aos aspectos de
+composição do valor original e critérios de atualização, conforme a legislação
+específica [citar a legislação, por exemplo, Decreto nº 43.635/2003].
+
+Verificamos que a quantificação do dano [foi/não foi] realizada aplicando-se
+os devidos critérios, quais sejam... [indicar a forma de atualização: taxa SELIC
+ou outro índice que a legislação determinar], tendo sido apurado o dano de
+R$ XXX,XX, atualizado até o mês/ano, conforme demonstrado a seguir.
+
+[Inserir demonstrativo financeiro do débito, atualizado até o mês de emissão
+do relatório do Auditor Interno sobre TCE, conforme subseção 7.9.3]
+
+OU
+
+Verificamos que não houve dano ao erário em face de... [relatar o motivo
+da inexistência do dano: falta de pressupostos válidos; inexistência de fato
+ensejando, apresentação intempestiva da prestação de contas com aprovação
+do órgão/entidade instaurador; quitação do débito; recomposição do material]
+
+Em face da inexistência do dano ao erário, não há o que se falar em
+quantificação do dano.
+
+
+3.5.    Inscrição na conta contábil “Diversos Responsáveis”
+
+A comprovação da inscrição em “Diversos Responsáveis em Apuração” foi
+efetuada pela Nota de Lançamento Contábil nº xxx, emitida pela (nome da
+diretoria/gerência que emitiu a nota de lançamento contábil) em dd/mm/aaaa,
+sendo registrado como (informar a descrição do registro – Ex: “APROPRIAÇÃO
+BENS DE DIREITOS DO ESTADO SEM RESPONSABILIDADE”, evento (número
+e nome do evento ex: 8754.584 “FALTA OU NÃO APRESENTAÇÃO DE
+PRESTAÇÃO DE CONTAS CONVÊNIO), o Sr. (a) xxx, CPF nº xxxxx, no valor de
+R$XXX.
+
+OU
+
+Entendemos ser inoportuna a inscrição na conta contábil “Diversos
+Responsáveis” considerando, que não houve dano ao erário, em face de...            61
+[relatar motivo da inexistência do dano].
+
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+     3.6.    Providência do dano
+
+     A autoridade administrativa, a fim de prevenir a ocorrência de situações
+     semelhantes adotou as seguintes providências:
+
+     [elencar todas as providências adotadas pela autoridade administrativa por
+     recomendação com base no memorando/documento apresentado]
+
+     OU
+
+     A autoridade administrativa não adotou providências para prevenir a
+     ocorrência de situações que causem dano ao erário semelhante ao que
+     originou a presente tomada de contas especial.
+
+
+     3.7.   Conclusão
+
+     Em face do exposto, concluímos pela existência do dano ao erário no valor
+     de R$ xxx tendo como responsáveis o(a) Sr. (a) xxx, ratificando assim, (ou
+     não, explicitando sucintamente os motivos da discordância) as conclusões do
+     tomador de contas.
+
+     Verificamos também, que o processo se encontra devidamente autuado nos
+     termos da Instrução Normativa nº 03/2013 do Tribunal de Contas do Estado
+     de Minas Gerais, e que o mesmo está em condições de ser encaminhado ao
+     Gabinete do Sr. (inserir o cargo do dirigente máximo do órgão), para atestar
+     haver tomado conhecimento dos fatos de acordo com o art. 13 da Instrução
+     Normativa 03/2013, devendo em seguida ser remetida à Corte de Contas do
+     Estado de Minas Gerais.
+
+     OU
+
+     Em face do exposto, concluímos pela inexistência do dano ao erário, ratificando,
+     assim (ou não, explicitando sucintamente os motivos da discordância) as
+     conclusões do tomador de contas.
+
+     Verificamos, também, que o processo se encontra devidamente autuado nos
+     termos da Instrução Normativa nº 03/2013, devendo em seguida ser remetida
+     à egrégia Corte de Contas do Estado de Minas Gerais, apenas o demonstrativo
+     das informações pertinentes ao procedimento de TCE, conforme determinado
+     pelo art. 18 da Instrução Normativa nº 03/2013.
+
+
+                                                                       Local e data.
+
+
+62                          (Nome e nº do Auditor Setorial)
+
+
+
+
+                                                  POLÍCIA MILITAR DE MINAS GERAIS
+                                   ANEXO IX
+  (a que se refere o art. 52, inciso XV do Manual de Instruções sobre Tomadas de
+          Contas Especial no âmbito da Polícia Militar de Minas Gerais)
+
+
+
+                        Certificado do Auditor Interno.
+
+
+
+
+    CERTIFICADO DO AUDITOR INTERNO SOBRE TOMADA DE CONTAS
+                     ESPECIAL Nº [XXX/AAA]
+
+
+Considerando o disposto nos art. 47 e 48 da Lei Complementar nº 102/2008
+(Lei Orgânica do Tribunal de Contas do Estado de Minas Gerais) e no art. 12 da
+Instrução Normativa nº 03/2013 do TCEMG e a partir do exame da Tomada de
+Contas Especial nº xxxx, instaurada pela [Resolução/Portaria] xxx, publicada
+no Minas Gerais de dd/mm/aaaa, com finalidade de apurar os fatos, identificar
+os responsáveis e quantificar o dano ao erário em face do (inserir o fato
+ensejador e o motivo da instauração), conduzida pela comissão/tomador de
+contas designado pela [Resolução/Portaria] nº xx, publicada no Minas Gerais
+de dd/mm/aaaa, CERTIFICAMOS a [REGULARIDADE COM RESSALVAS OU
+IRREGULARIDADES] das contas tomadas.
+
+                                                                     Local e data
+
+                       (Nome e nº do Auditor Setorial)
+
+
+
+
+                                                                                    63
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+                                         ANEXO X
+       (a que se refere o art. 52, inciso XVI do Manual de Instruções sobre Tomadas de
+                Contas Especial no âmbito da Polícia Militar de Minas Gerais)
+
+
+
+                       Atestado / solução do Comandante-Geral
+
+
+
+
+                                    COMANDO–GERAL
+
+
+                                        SOLUÇÃO
+
+
+     O Comandante-Geral da Polícia Militar de Minas Gerais, no uso de suas
+     atribuições, considerando a Lei Complementar Estadual nº 102, de 17/01/2008,
+     art. 47; a Resolução nº 12, de 17/12/2008, seção III, e a Instrução Normativa
+     03/2013, de 08/03/2013,
+
+     RESOLVE:
+
+     Em face da Tomada de Contas Especial nº xx/xxxx – CG, publicada no Boletim
+     Geral da Polícia Militar nº xx, de xx de _________ de xxxx, em decorrência
+     de (citar o objeto e consequentemente o dano ao erário), atestar ter tomado
+     conhecimento dos fatos apurados e das conclusões apresentadas nos
+     Relatórios do Tomador de Contas e do Auditor Interno.
+
+     Diante disso, determinar a adoção das seguintes providências:
+
+     a) Inscrever na conta “Outras Responsabilidades” o valor de R$ x.xxx,xx (valor
+     por extenso) para o (nome e nº do militar);
+
+     b) informar à Corte de Contas do Estado de Minas Gerais sobre o término
+     deste processo, conforme estabelecido na decisão normativa nº 03/2013;
+
+     c) Encaminhar os autos da Tomada de Contas Especial nº xx/xxxx – CG à
+     Advocacia–Geral do Estado para continuidade das ações que visem o
+     ressarcimento do dano ao erário.
+
+                                                                          Local e data.
+
+
+
+64                                       , CEL PM
+                                   Comandante-Geral
+
+
+
+
+                                                    POLÍCIA MILITAR DE MINAS GERAIS
+                                       ANEXO XI
+
+    (a que se referem os arts. 45 e 99 do Manual de Instruções sobre Tomadas de
+               Contas Especial no âmbito da Polícia Militar de Minas Gerais)
+
+
+
+    Nota de conferência, conforme anexo da Instrução Normativa 03/2013
+                                       do TCEMG.
+
+
+
+                               NOTA DE CONFERÊNCIA
+
+
+              ÓRGÃO OU ENTIDADE: Polícia Militar de Minas Gerais
+ ITEM                   DOCUMENTOS – IN 03/2013 – TCEMG                        FOLHAS
+               Ofício de encaminhamento, assinado pelo titular do
+    I
+               órgão ou dirigente da entidade;
+               Ato de instauração da tomada de contas especial,
+               devidamente formalizado, emanado da autoridade
+    II         administrativa competente, contendo a descrição
+               sucinta dos fatos e a expressa menção à data e à forma
+               pela qual deles tomou conhecimento;
+               Ato de designação de servidor efetivo ou de comissão de
+               tomada de contas especial, acompanhado de declaração
+    III
+               de que esses não se encontram impedidos de atuar no
+               procedimento;
+               Cópia da comunicação ao Tribunal de Contas da
+    IV
+               instauração da tomada de contas especial;
+               Relatório circunstanciado do servidor efetivo designado
+          A    ou da comissão de tomada de contas especial com os
+               seguintes elementos:
+               Descrição cronológica dos fatos apurados, especificando
+          B    o motivo determinante da instauração, a origem e a data
+               da ocorrência do fato ou do seu conhecimento;
+V              Descrição das medidas administrativas internas
+          C    adotadas nos primeiros 180 (cento e oitenta) dias,
+               contados da ocorrência do fato ou da sua ciência;
+               Descrição dos trabalhos de investigação, com a indicação
+               das folhas nos autos dos documentos e instrumentos
+          E
+               que respaldaram a conclusão da comissão ou do
+               servidor efetivo;
+
+
+                                                                                        65
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+                   Demonstrativo financeiro do débito, contendo o valor
+                   original, o valor atualizado acompanhado da memória
+               F   de cálculo e, se for o caso, o(s) valores da(s) parcela(s)
+                   recolhida(s) e a(s) data(s) do(s) recolhimento(s), com os
+                   respectivos acréscimos legais;
+                   Recomendação de providências a serem adotadas pela
+                   autoridade administrativa competente, de modo a evitar
+               F
+                   a ocorrência de outros fatos ensejadores de tomada de
+                   contas especial;
+                   Manifestação, quando da omissão de prestação de
+                   contas de recursos repassados pelo Estado ou pelo
+               F   Município, ou de falta de comprovação da aplicação de
+                   recursos recebidos, acompanhada da documentação
+                   pertinente, sobre os seguintes elementos;
+                   Cadastramento do termo de contrato, convênio ou
+               F   instrumento congênere pela unidade executora
+                   responsável;
+                   Retenção, pelo concedente, das parcelas vincendas, se
+               F
+                   for o caso;
+     V
+               F   Bloqueio do beneficiário por parte do concedente;
+                   Inclusão do beneficiário em cadastro próprio de
+               F
+                   inadimplentes ou em situação irregular, se for o caso;
+                   Devolução do valor devidamente corrigido, destacando-
+               F   se as receitas obtidas nas aplicações financeiras
+                   realizadas;
+                   Compatibilidade física e financeira da obra com os
+               F
+                   recursos repassados, se for o caso;
+                   Aplicação dos recursos no objeto pactuado, incluídos os
+               F
+                   rendimentos auferidos em aplicações financeiras;
+                   Devolução integral de recursos não utilizados na
+               F   execução do objeto da avença, com indicação da origem
+                   dos recursos.
+                   Relação dos responsáveis, contendo nome, CPF,
+                   endereço e, se servidor público, cargo e matrícula,
+               G   período de exercício, se for o caso, e elementos que
+                   permitam caracterizar o nexo de causalidade entre a
+                   conduta e o dano, bem como a culpa ou o dolo.
+                   Cópias dos comprovantes de despesas; Comunicações;
+                   Pareceres; Depoimentos colhidos; Outros elementos
+         VI
+                   necessários à apreciação do fato; Cópias das notificações
+                   expedidas, relativas a cobranças;
+                   Aviso de recebimento ou qualquer outra forma que
+                   assegure a ciência do notificado; Manifestações do
+66       VII       notificado, quando houver; Relatórios conclusivos de
+                   comissão de inquérito, de sindicância ou de processo
+                   administrativo disciplinar;
+
+
+
+                                                     POLÍCIA MILITAR DE MINAS GERAIS
+                 Relatórios conclusivos de comissão de inquérito, de
+                 sindicância ou de processo administrativo disciplinar;
+                 Relatório final de inquérito policial, caso o fato tenha
+      VIII       sido comunicado à autoridade policial; Decisões
+                 tomadas em processos administrativos ou em ações
+                 judiciais, com indicação da fase processual em que se
+                 encontram.
+           Relatório do órgão de controle interno, contendo
+           manifestação conclusiva quanto a:
+                 Adequada apuração dos fatos, com indicação das
+             A
+                 normas ou dos regulamentos infringidos;
+             B   Correta identificação dos responsáveis;
+ IX          C   Correta quantificação do dano;
+             D   Parcelas eventualmente recolhidas aos cofres públicos;
+                 Inscrição, na conta contábil “Diversos Responsáveis” ou
+             E
+                 correspondente, das responsabilidades em apuração;
+                 Providências adotadas para se prevenir a ocorrência de
+             F
+                 situações semelhantes;
+                 Certificado do órgão de controle interno sobre a
+       X
+                 regularidade ou irregularidade das contas tomadas;
+                 Pronunciamento do titular do órgão, do dirigente
+                 máximo da entidade ou de autoridade de nível
+                 hierárquico equivalente, no qual atestará haver tomado
+      XI
+                 conhecimento dos fatos apurados e indicará as medidas
+                 adotadas para o saneamento das deficiências ou
+                 irregularidades;
+                 Outros documentos que possam subsidiar o julgamento
+      XII
+                 do Tribunal de Contas.
+Quando se tratar de tomada de contas especial instaurada por omissão no dever
+de prestar contas, falta de comprovação dos recursos repassados ou outras
+irregularidades de que resulte dano ao erário, relativas a convênio, acordo,
+ajuste ou instrumento congênere, será instruída, além dos documentos acima
+referenciados, com os seguintes:
+                 cópia das notificações feitas à entidade beneficiária;
+       A         respectivos comprovantes         de   recebimento    das
+                 notificações;
+                 termo que formaliza a avença;
+                 aditamentos, se houver;
+                 comprovantes de repasse de recursos;
+       B         comprovantes de recebimento dos recursos;
+                 notas de empenho;
+                 ordens de pagamento;
+                                                                                67
+                 ordens bancárias;
+
+
+ MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+                 processos licitatórios, de dispensa ou de inexigibilidade
+         C       de licitação, em conformidade com os dispositivos da
+                 legislação de regência, se for o caso.
+     O relatório do órgão de controle interno conterá, além das manifestações
+     previstas no Item VIII desta nota de conferência:
+                 Manifestação sobre observância das normas legais e
+                 regulamentares pertinentes, por parte do concedente,
+         A       com relação à celebração do termo, avaliação do plano
+                 de trabalho, fiscalização do cumprimento do objeto e
+                 instauração tempestiva da tomada de contas especial
+                 comprovação de bloqueio e de inclusão, em cadastro de
+                 devedores, do beneficiado inadimplente ou em situação
+         B
+                 irregular, com vistas a impedir o recebimento de novas
+                 liberações financeiras.
+     Quando se tratar de desfalque, desvio de bens, dinheiro ou valores públicos, bem
+     como de ato ilegal, ilegítimo ou antieconômico que resulte em prejuízo ao erário,
+     a tomada de contas especial será instruída com os seguintes documentos, além
+     dos estabelecidos nos itens I a XI desta nota de conferência:
+                 Comunicação formal do setor responsável pelo bem,
+         A
+                 dinheiro ou valores públicos
+                 Cópia da nota fiscal de aquisição do bem ou termo de
+         B
+                 doação
+                 Ficha individual de bem patrimonial ou ficha de
+                 movimento do material, contendo a descrição do bem,
+         C
+                 número patrimonial, data e valor da aquisição e sua
+                 localização
+                 Cópia do contrato, convênio ou termo de cessão, quando
+         D
+                 se tratar de bens de terceiros
+         E       Orçamentos com valores atuais do bem ou similar
+                 Cópia do boletim de ocorrência policial, caso o fato
+         F
+                 tenha sido comunicado à autoridade policial
+                 Comprovação dos registros contábeis de baixa do bem e
+         G
+                 inscrição na conta de responsabilidade
+                 Parecer conclusivo do órgão de correição administrativa
+         H
+                 competente, se for o caso
+
+     Para uso de outro órgão/entidade:
+
+
+
+       Para uso do TCEMG:
+
+
+
+68     Local e Data :                         Nome e assinatura do responsável :
+
+
+
+
+                                                  POLÍCIA MILITAR DE MINAS GERAIS
+                           INSTRUÇÕES:
+
+
+
+1. ESCREVA NO CAMPO ‘FOLHAS’ O NÚMERO DA(S) FOLHA(S) NA(S) QUAL(IS)
+SE ENCONTRA(M) O(S) DOCUMENTO(S) RELACIONADO(S).
+
+2. TODOS OS DOCUMENTOS EXIGIDOS CONTERÃO AS ASSINATURAS E
+QUALIFICAÇÕES DOS RESPONSÁVEIS.
+
+3. A PRESENTE NOTA DE CONFERÊNCIA SERÁ DEVIDAMENTE PREENCHIDA
+E ASSINADA.
+
+4. CONSTATADA A AUSÊNCIA DE QUALQUER DOS DOCUMENTOS
+RELACIONADOS NA NOTA DE CONFERÊNCIA, SEM A DEVIDA JUSTIFICATIVA,
+O TRIBUNAL ESTABELECERÁ PRAZO AO ÓRGÃO OU À ENTIDADE PARA A
+DEVIDA COMPLEMENTAÇÃO DOS AUTOS.
+
+
+
+                                                             DATA:
+
+
+
+                   ASSINATURA DO RESPONSÁVEL:
+
+
+
+
+                                                                      69
+
+
+MANUAL DE INSTRUÇÕES SOBRE TOMADA DE CONTAS ESPECIAL
+
