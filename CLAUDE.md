@@ -199,6 +199,7 @@ Memorando nº 600.522.2/2026-EMPM (23/11/2026, controle/referencias/normas/2026-
 - Pedidos de cota de convênio à Caixa Administrativa da PM6 – Adjuntoria de Convênios (cópia DF4-Convênios): capital e viaturas até 30/11/2026; custeio até 04/12/2026 (só se houver condição de empenho em 2026)
 - Depósito novo de convênio que não der para empenhar em 2026: informar à DF4 a dotação (custeio/capital) para arrecadação; uso em 2027 via superávit
 - Emendas parlamentares estaduais: empenhar até 31/12/2026, sob pena de perda
+- Emenda estadual 10.8 (ação 4366, IAG 1, GMIFP 4901108), Memorando 600129.3/2026-EMPM (09/05/2026, indicação 199182, Pel MAmb Almenara, 58.000,00; arquivo em controle/referencias/normas/): executar TUDO em 2026 (empenho, liquidação, pagamento); anotar no empenho e no pagamento parlamentar, nº do memorando, nº da emenda e objeto; informar nº do empenho à PM4 em 2 dias úteis; pedir financeiro à DF1 por emenda (memorando, parlamentar, valor liquidado) e nunca pagar uma indicação com o financeiro de outra; saldo sem condição de execução → comunicar a PM6 (recolhe). Liquidado a pagar 4366·10.8 em 14/12/2026: 72.362,01 (39.21 13.200 · 39.22 46.800 · 449052.07 3.133,01 · .08 3.241 · .25 5.988) → é da SOFi pagar
 - Pessoal: a partir de 15/12 SOFi dispensada de escalas operacionais; 28 a 31/12 plantão (Compras, SOFi)
 
 ## Pendências da SOFi
