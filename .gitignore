@@ -1,0 +1,4 @@
+
+# Boletins internos (dados de pessoal): só local, não enviar ao repositório
+controle/referencias/boletins/
+controle/referencias/texto/*BEPM*

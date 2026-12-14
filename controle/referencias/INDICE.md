@@ -1,0 +1,15 @@
+# Índice de referências (busca fiel)
+
+Pasta: `normas/` (PDF original) · `boletins/` (só local) · `siafi/` · `contratos/` · `texto/` (mesmo conteúdo em .txt, para `grep`).
+Regra: citar o trecho literal e a página, conferindo no PDF. Documento novo → salvar como `AAAA-MM-DD_tipo_numero.pdf`, gerar o .txt com `pdftotext -layout` e acrescentar uma linha abaixo.
+
+| Data | Documento | Assunto para a SOFi | Arquivo (PDF) | Texto |
+|---|---|---|---|---|
+| 19/11/2026 | Instrução Conjunta nº 01/2026-DF/DAL | Encerramento do exercício 2026: prazos (Anexo A), subcomissões, RPNP, contas a zerar, Anexos B e H | normas/2026-11-19_Instrucao-Conjunta-01_DF-DAL.pdf | texto/2026-11-19_Instrucao-Conjunta-01_DF-DAL.txt |
+| nov/2026 | Informativo nº 11/2026-DF | Resumo do encerramento: 29/12 12h (OP, DAE de IRRF, convênios), assinatura digital, RPNP, RCC de dezembro | normas/2026-11_Informativo-11_DF-Encerramento.pdf | texto/2026-11_Informativo-11_DF-Encerramento.txt |
+| 23/11/2026 | Memorando nº 600.522.2/2026-EMPM | Fontes do Tesouro × convênios/emendas: cotas ociosas (11/12, 15/12, 16/12); sobra de 52.2, 60.2 e 83.2 não passa | normas/2026-11-23_Memorando-600.522.2_EMPM.pdf | texto/2026-11-23_Memorando-600.522.2_EMPM.txt |
+| 2026 | PARO 2026 (Plano Anual de Rotina Orçamentária) | Anexos VII e VIII (dotação), Anexo X (elementos-item, texto na pág. 72), Anexo XIII (itens com cota .02) | normas/2026_PARO-Plano-Anual-Rotina-Orcamentaria.pdf | texto/2026_PARO-Plano-Anual-Rotina-Orcamentaria.txt |
+| 11/12/2026 | BEPM nº 44 (76 págs.), **só local** | Memorando 10.591.2/2026-EMPM (instrução virtual em 17/12, págs. 1-2) · Resolução 5.587 (Política de Gestão de Riscos nas Contratações Públicas; o mapa de riscos cita SOFi, empenho, liquidação, pagamento e restos a pagar no encerramento) · Resolução 5.588 (atos de pessoal no sistema do TCE, a partir da pág. 63) · Resolução 5.589 (medalha, pág. 70) | boletins/2026-12-11_BEPM_44.pdf (não vai ao git) | texto/2026-12-11_BEPM_44.txt (não vai ao git) |
+
+## Ainda não guardados (citados no CLAUDE.md)
+- Instrução de Finanças nº 19/2016-DF (despesa no SEI e especificação) · Decreto estadual nº 49.312/2026 · Decreto 37.924/96 (empenho 90 dias sem movimento) · Decreto 45.018/2009 (SIAD-MG) · Lei 4.320/64 · Lei 14.133/2021
