@@ -26,6 +26,7 @@ const CONFIG = {
   ABA_PRAZOS: 'Prazos padrão', // prazo de cada etapa (dias antes do início), editável na planilha
   ABA_LOGISTICA: 'Logística', // material de cada curso (por aluno e por turma), editável na planilha
   ABA_LOG_TURMAS: 'Logística turmas', // situação da logística de cada turma (gravada pelo painel)
+  ABA_FERIADOS: 'Feriados e eventos', // feriados, pontos facultativos, operações e eventos (editável na planilha)
   ABA_FORA: 'Cursos externos', ABA_FORA_MIL: 'Cursos externos - militares', ABA_FORA_ETAPAS: 'Cursos externos - etapas', // cursos em outros estados/instituições
 
   // Abas que nunca são tratadas como operacionais.
@@ -583,6 +584,7 @@ function montarDados_(ss) {
     resolucao: resolucao,
     logistica: lerLogistica_(ss),
     fora: lerForaEstado_(ss),
+    feriados: lerFeriados_(ss),
     avisos: avisos
   };
 }
@@ -635,7 +637,7 @@ function lerCadastro_(ss, avisos) {
  */
 function lerAbasOperacionais_(ss, avisos) {
   const af = abaFormandos_(ss);
-  const fixas = [CONFIG.ABA_CADASTRO, af ? af.getName() : CONFIG.ABA_FORMANDOS, CONFIG.ABA_REGRAS, CONFIG.ABA_LISTAS, CONFIG.ABA_HISTORICO, CONFIG.ABA_CALENDARIO, CONFIG.ABA_RESOLUCAO, CONFIG.ABA_PRAZOS, CONFIG.ABA_LOGISTICA, CONFIG.ABA_LOG_TURMAS, CONFIG.ABA_FORA, CONFIG.ABA_FORA_MIL, CONFIG.ABA_FORA_ETAPAS]
+  const fixas = [CONFIG.ABA_CADASTRO, af ? af.getName() : CONFIG.ABA_FORMANDOS, CONFIG.ABA_REGRAS, CONFIG.ABA_LISTAS, CONFIG.ABA_HISTORICO, CONFIG.ABA_CALENDARIO, CONFIG.ABA_RESOLUCAO, CONFIG.ABA_PRAZOS, CONFIG.ABA_LOGISTICA, CONFIG.ABA_LOG_TURMAS, CONFIG.ABA_FORA, CONFIG.ABA_FORA_MIL, CONFIG.ABA_FORA_ETAPAS, CONFIG.ABA_FERIADOS]
     .concat(CONFIG.ABAS_IGNORADAS);
   const saida = [];
 
@@ -1490,7 +1492,7 @@ function criarAnoSeguinte(req) {
     const ss = SpreadsheetApp.openById(copia.getId());
 
     const af = abaFormandos_(ss);
-    const fixas = [CONFIG.ABA_CADASTRO, af ? af.getName() : '', CONFIG.ABA_REGRAS, CONFIG.ABA_LISTAS, CONFIG.ABA_HISTORICO, CONFIG.ABA_CALENDARIO, CONFIG.ABA_RESOLUCAO, CONFIG.ABA_PRAZOS, CONFIG.ABA_LOGISTICA, CONFIG.ABA_LOG_TURMAS, CONFIG.ABA_FORA, CONFIG.ABA_FORA_MIL, CONFIG.ABA_FORA_ETAPAS].concat(CONFIG.ABAS_IGNORADAS);
+    const fixas = [CONFIG.ABA_CADASTRO, af ? af.getName() : '', CONFIG.ABA_REGRAS, CONFIG.ABA_LISTAS, CONFIG.ABA_HISTORICO, CONFIG.ABA_CALENDARIO, CONFIG.ABA_RESOLUCAO, CONFIG.ABA_PRAZOS, CONFIG.ABA_LOGISTICA, CONFIG.ABA_LOG_TURMAS, CONFIG.ABA_FORA, CONFIG.ABA_FORA_MIL, CONFIG.ABA_FORA_ETAPAS, CONFIG.ABA_FERIADOS].concat(CONFIG.ABAS_IGNORADAS);
 
     ss.getSheets().forEach(aba => {
       const nomeAba = aba.getName();
@@ -2421,6 +2423,81 @@ function salvarLogisticaTurma(req) {
 }
 
 /* ================================================================== */
+/* Feriados, pontos facultativos, operações e eventos                  */
+/* ================================================================== */
+
+// Dados iniciais da aba "Feriados e eventos". Depois de criada, a aba é a fonte (edite lá; ex.: quando sair a portaria).
+// início, término, tipo, descrição, cidade (municipal) ou abrangência, observação
+const FERIADOS_INICIAIS = [
+  ['2026-10-04', '2026-10-04', 'Eleição', 'Eleições gerais — 1º turno', 'Brasil', ''],
+  ['2026-10-25', '2026-10-25', 'Eleição', 'Eleições gerais — 2º turno', 'Brasil', ''],
+  ['2026-11-02', '2026-11-02', 'Feriado nacional', 'Finados', 'Brasil', ''],
+  ['2026-11-15', '2026-11-15', 'Feriado nacional', 'Proclamação da República', 'Brasil', ''],
+  ['2026-11-20', '2026-11-20', 'Feriado nacional', 'Consciência Negra', 'Brasil', ''],
+  ['2026-12-08', '2026-12-08', 'Feriado municipal', 'Imaculada Conceição', 'Belo Horizonte', ''],
+  ['2026-12-24', '2026-12-24', 'Ponto facultativo', 'Véspera de Natal (à tarde)', 'Brasil', ''],
+  ['2026-12-25', '2026-12-25', 'Feriado nacional', 'Natal', 'Brasil', ''],
+  ['2026-12-31', '2026-12-31', 'Ponto facultativo', 'Véspera de Ano-Novo (à tarde)', 'Brasil', ''],
+  ['2026-12-23', '2027-01-02', 'Operação/Evento', 'Operações Natal e Ano-Novo (PMMG/BPMRv)', 'Minas Gerais', 'Efetivo empenhado nas rodovias'],
+  ['2027-01-01', '2027-01-01', 'Feriado nacional', 'Confraternização Universal', 'Brasil', ''],
+  ['2027-02-05', '2027-02-10', 'Operação/Evento', 'Operação Carnaval (PMMG/BPMRv)', 'Minas Gerais', 'Efetivo empenhado nas rodovias'],
+  ['2027-02-08', '2027-02-09', 'Ponto facultativo', 'Carnaval', 'Brasil', 'Portaria 2027 a confirmar'],
+  ['2027-02-10', '2027-02-10', 'Ponto facultativo', 'Quarta-feira de Cinzas (até 14h)', 'Brasil', 'Portaria 2027 a confirmar'],
+  ['2027-03-25', '2027-03-28', 'Operação/Evento', 'Operação Semana Santa (PMMG/BPMRv)', 'Minas Gerais', 'Efetivo empenhado nas rodovias'],
+  ['2027-03-26', '2027-03-26', 'Feriado nacional', 'Paixão de Cristo', 'Brasil', 'Páscoa em 28/03'],
+  ['2027-04-21', '2027-04-21', 'Feriado nacional', 'Tiradentes', 'Brasil', ''],
+  ['2027-05-01', '2027-05-01', 'Feriado nacional', 'Dia do Trabalho', 'Brasil', ''],
+  ['2027-05-27', '2027-05-27', 'Ponto facultativo', 'Corpus Christi', 'Brasil', 'Feriado municipal em Belo Horizonte'],
+  ['2027-05-27', '2027-05-27', 'Feriado municipal', 'Corpus Christi', 'Belo Horizonte', ''],
+  ['2027-06-26', '2027-06-26', 'Operação/Evento', 'Copa Feminina no Mineirão — Espanha x Austrália (Grupo C), 15h', 'Belo Horizonte', 'Tabela FIFA (11/12/2026) · atenção ao efetivo'],
+  ['2027-06-28', '2027-06-28', 'Operação/Evento', 'Copa Feminina no Mineirão — Japão x México (Grupo G), 18h', 'Belo Horizonte', 'Tabela FIFA (11/12/2026) · atenção ao efetivo'],
+  ['2027-06-30', '2027-06-30', 'Operação/Evento', 'Copa Feminina no Mineirão — Inglaterra x Colômbia (Grupo B), 18h', 'Belo Horizonte', 'Tabela FIFA (11/12/2026) · atenção ao efetivo'],
+  ['2027-07-02', '2027-07-02', 'Operação/Evento', 'Copa Feminina no Mineirão — Jamaica x Islândia (Grupo F), 13h', 'Belo Horizonte', 'Tabela FIFA (11/12/2026) · atenção ao efetivo'],
+  ['2027-07-05', '2027-07-05', 'Operação/Evento', 'Copa Feminina no Mineirão — Argentina x Espanha (Grupo C), 19h', 'Belo Horizonte', 'Tabela FIFA (11/12/2026) · atenção ao efetivo'],
+  ['2027-07-07', '2027-07-07', 'Operação/Evento', 'Copa Feminina no Mineirão — Noruega x Alemanha (Grupo E), 14h', 'Belo Horizonte', 'Tabela FIFA (11/12/2026) · atenção ao efetivo'],
+  ['2027-07-11', '2027-07-11', 'Operação/Evento', 'Copa Feminina no Mineirão — Oitavas: 1º Grupo B x 2º Grupo A, 13h', 'Belo Horizonte', 'Tabela FIFA (11/12/2026) · atenção ao efetivo'],
+  ['2027-07-16', '2027-07-16', 'Operação/Evento', 'Copa Feminina no Mineirão — Quartas de final, 20h', 'Belo Horizonte', 'Tabela FIFA (11/12/2026) · atenção ao efetivo'],
+  ['2027-08-15', '2027-08-15', 'Feriado municipal', 'Assunção de Nossa Senhora', 'Belo Horizonte', ''],
+  ['2027-09-06', '2027-09-06', 'Ponto facultativo', 'Emenda da Independência (provável)', 'Brasil', 'Portaria 2027 a confirmar'],
+  ['2027-09-07', '2027-09-07', 'Feriado nacional', 'Independência do Brasil', 'Brasil', ''],
+  ['2027-10-11', '2027-10-11', 'Ponto facultativo', 'Emenda de N. Sra. Aparecida (provável)', 'Brasil', 'Portaria 2027 a confirmar'],
+  ['2027-10-12', '2027-10-12', 'Feriado nacional', 'Nossa Senhora Aparecida', 'Brasil', ''],
+  ['2027-10-28', '2027-10-28', 'Ponto facultativo', 'Dia do Servidor Público', 'Brasil', ''],
+  ['2027-11-02', '2027-11-02', 'Feriado nacional', 'Finados', 'Brasil', ''],
+  ['2027-11-15', '2027-11-15', 'Feriado nacional', 'Proclamação da República', 'Brasil', ''],
+  ['2027-11-20', '2027-11-20', 'Feriado nacional', 'Consciência Negra', 'Brasil', ''],
+  ['2027-12-08', '2027-12-08', 'Feriado municipal', 'Imaculada Conceição', 'Belo Horizonte', ''],
+  ['2027-12-24', '2027-12-24', 'Ponto facultativo', 'Véspera de Natal (à tarde)', 'Brasil', ''],
+  ['2027-12-25', '2027-12-25', 'Feriado nacional', 'Natal', 'Brasil', ''],
+  ['2027-12-31', '2027-12-31', 'Ponto facultativo', 'Véspera de Ano-Novo (à tarde)', 'Brasil', ''],
+  ['2027-12-23', '2028-01-02', 'Operação/Evento', 'Operações Natal e Ano-Novo (PMMG/BPMRv)', 'Minas Gerais', 'Efetivo empenhado nas rodovias']
+];
+const TIPOS_FERIADO = ['Feriado nacional', 'Ponto facultativo', 'Feriado municipal', 'Operação/Evento', 'Eleição'];
+
+/** Lê a aba "Feriados e eventos" (cria com os dados iniciais na primeira vez). */
+function lerFeriados_(ss) {
+  let aba = ss.getSheetByName(CONFIG.ABA_FERIADOS);
+  if (!aba) {
+    aba = ss.insertSheet(CONFIG.ABA_FERIADOS);
+    const cab = ['Início', 'Término', 'Tipo', 'Descrição', 'Cidade / abrangência', 'Observação'];
+    aba.getRange(1, 1, 1, cab.length).setValues([cab]).setFontWeight('bold').setBackground('#1f3864').setFontColor('#ffffff');
+    aba.getRange(2, 1, FERIADOS_INICIAIS.length, cab.length).setValues(FERIADOS_INICIAIS.map(r => [dataIso_(r[0]), dataIso_(r[1])].concat(r.slice(2))));
+    aba.getRange(2, 1, FERIADOS_INICIAIS.length, 2).setNumberFormat('dd/MM/yyyy');
+    aba.getRange(2, 3, 200, 1).setDataValidation(SpreadsheetApp.newDataValidation().requireValueInList(TIPOS_FERIADO, true).build());
+    aba.setFrozenRows(1);
+    aba.setColumnWidth(3, 150); aba.setColumnWidth(4, 360); aba.setColumnWidth(5, 170); aba.setColumnWidth(6, 260);
+  }
+  const v = aba.getDataRange().getValues();
+  const out = [];
+  for (let i = 1; i < v.length; i++) {
+    const ini = data_(v[i][0]), fim = data_(v[i][1]) || ini, desc = texto_(v[i][3]);
+    if (!ini || !desc) continue;
+    out.push({ inicio: iso_(ini), fim: iso_(fim), tipo: texto_(v[i][2]) || 'Feriado nacional', desc: desc, onde: texto_(v[i][4]), obs: texto_(v[i][5]) });
+  }
+  return out;
+}
+
+/* ================================================================== */
 /* Cursos externos: em outros estados (militares, checklist, prazos)  */
 /* ================================================================== */
 
@@ -2630,7 +2707,7 @@ function reorganizarPorUnidadeUi() {
 function reorganizar_(ss, ano) {
   const af = abaFormandos_(ss);
   const fixas = [CONFIG.ABA_CADASTRO, af ? af.getName() : CONFIG.ABA_FORMANDOS, CONFIG.ABA_REGRAS, CONFIG.ABA_LISTAS,
-    CONFIG.ABA_HISTORICO, CONFIG.ABA_CALENDARIO, CONFIG.ABA_RESOLUCAO, CONFIG.ABA_PRAZOS, CONFIG.ABA_LOGISTICA, CONFIG.ABA_LOG_TURMAS, CONFIG.ABA_FORA, CONFIG.ABA_FORA_MIL, CONFIG.ABA_FORA_ETAPAS].concat(CONFIG.ABAS_IGNORADAS);
+    CONFIG.ABA_HISTORICO, CONFIG.ABA_CALENDARIO, CONFIG.ABA_RESOLUCAO, CONFIG.ABA_PRAZOS, CONFIG.ABA_LOGISTICA, CONFIG.ABA_LOG_TURMAS, CONFIG.ABA_FORA, CONFIG.ABA_FORA_MIL, CONFIG.ABA_FORA_ETAPAS, CONFIG.ABA_FERIADOS].concat(CONFIG.ABAS_IGNORADAS);
   const etapasAntes = lerAbasOperacionais_(ss, []).reduce((n, op) => n + op.turmas.reduce((m, t) => m + t.etapas.length, 0), 0);
 
   // Unidade de cada turma (Cadastro; sem cadastro: regra padrão).
@@ -2836,7 +2913,7 @@ function responsavelPadrao_(txt, equipe) {
 function colunasResponsavel_(ss) {
   const af = abaFormandos_(ss);
   const fixas = [CONFIG.ABA_CADASTRO, af ? af.getName() : CONFIG.ABA_FORMANDOS, CONFIG.ABA_REGRAS, CONFIG.ABA_LISTAS,
-    CONFIG.ABA_HISTORICO, CONFIG.ABA_CALENDARIO, CONFIG.ABA_RESOLUCAO, CONFIG.ABA_PRAZOS, CONFIG.ABA_LOGISTICA, CONFIG.ABA_LOG_TURMAS, CONFIG.ABA_FORA, CONFIG.ABA_FORA_MIL, CONFIG.ABA_FORA_ETAPAS].concat(CONFIG.ABAS_IGNORADAS);
+    CONFIG.ABA_HISTORICO, CONFIG.ABA_CALENDARIO, CONFIG.ABA_RESOLUCAO, CONFIG.ABA_PRAZOS, CONFIG.ABA_LOGISTICA, CONFIG.ABA_LOG_TURMAS, CONFIG.ABA_FORA, CONFIG.ABA_FORA_MIL, CONFIG.ABA_FORA_ETAPAS, CONFIG.ABA_FERIADOS].concat(CONFIG.ABAS_IGNORADAS);
   const out = [];
   ss.getSheets().forEach(aba => {
     if (fixas.indexOf(aba.getName()) >= 0) return;
@@ -2941,7 +3018,7 @@ function padronizarResponsaveisUi() {
 function corrigirReferencias(aplicar, ano) {
   const ss = ano && typeof ano === 'object' ? ano : planilha_(ano); // menu: a planilha aberta
   const af = abaFormandos_(ss);
-  const fixas = [CONFIG.ABA_CADASTRO, af ? af.getName() : CONFIG.ABA_FORMANDOS, CONFIG.ABA_REGRAS, CONFIG.ABA_LISTAS, CONFIG.ABA_HISTORICO, CONFIG.ABA_CALENDARIO, CONFIG.ABA_RESOLUCAO, CONFIG.ABA_PRAZOS, CONFIG.ABA_LOGISTICA, CONFIG.ABA_LOG_TURMAS, CONFIG.ABA_FORA, CONFIG.ABA_FORA_MIL, CONFIG.ABA_FORA_ETAPAS]
+  const fixas = [CONFIG.ABA_CADASTRO, af ? af.getName() : CONFIG.ABA_FORMANDOS, CONFIG.ABA_REGRAS, CONFIG.ABA_LISTAS, CONFIG.ABA_HISTORICO, CONFIG.ABA_CALENDARIO, CONFIG.ABA_RESOLUCAO, CONFIG.ABA_PRAZOS, CONFIG.ABA_LOGISTICA, CONFIG.ABA_LOG_TURMAS, CONFIG.ABA_FORA, CONFIG.ABA_FORA_MIL, CONFIG.ABA_FORA_ETAPAS, CONFIG.ABA_FERIADOS]
     .concat(CONFIG.ABAS_IGNORADAS);
   const correcoes = [], manuais = [];
 

@@ -1234,6 +1234,33 @@ h1 { font: 600 24px/1.15 var(--serif); margin: 0; letter-spacing: -.01em; white-
 .fe-ck.click { cursor: pointer; } .fe-ck.click:hover { border-color: var(--s-enc); }
 .fe-chks { display: flex; flex-direction: column; gap: 8px; margin-top: 6px; }
 .fe-m b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* ---------- feriados, pontos facultativos e eventos ---------- */
+:root { --fer-nac: #d64545; --fer-fac: #c98a00; --fer-evt: #7a4fb5; --fer-ele: #2b6cb0; }
+.cal-d.fer-nac, .cal-d.fer-mun { background: color-mix(in srgb, var(--fer-nac) 9%, var(--surface)); }
+.cal-d.fer-fac { background: color-mix(in srgb, var(--fer-fac) 10%, var(--surface)); }
+.cal-d.fer-evt, .cal-d.fer-ele { box-shadow: inset 0 3px 0 var(--fer-evt); }
+.cal-d.fer-ele { box-shadow: inset 0 3px 0 var(--fer-ele); }
+.cal-fer { font: 700 9.5px var(--sans); border-radius: 4px; padding: 0 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; min-width: 0; cursor: help; color: #fff; background: var(--fer-nac); }
+.cal-fer.fer-fac { background: var(--fer-fac); } .cal-fer.fer-evt { background: var(--fer-evt); } .cal-fer.fer-ele { background: var(--fer-ele); }
+.cal-n { min-width: 0; }
+.fer-q { display: inline-block; width: 10px; height: 10px; border-radius: 3px; background: var(--fer-nac); vertical-align: -1px; }
+.fer-q.fer-fac { background: var(--fer-fac); } .fer-q.fer-evt { background: var(--fer-evt); }
+.tr-fer { display: flex; flex-wrap: wrap; gap: 4px; padding: 5px 10px; background: var(--surface-2); border-bottom: 1px solid var(--line); flex: none; }
+.tr-fer span { font-size: 10.5px; font-weight: 600; border-radius: 99px; padding: 1px 8px; color: #fff; background: var(--fer-nac); white-space: nowrap; cursor: help; }
+.tr-fer span b { font-family: var(--mono); }
+.tr-fer .fer-fac { background: var(--fer-fac); } .tr-fer .fer-evt { background: var(--fer-evt); } .tr-fer .fer-ele { background: var(--fer-ele); }
+.fer-selo { display: inline-block; font: 800 10.5px var(--sans); border-radius: 99px; padding: 0 7px; margin-right: 5px; color: #fff; background: var(--fer-nac); white-space: nowrap; cursor: help; vertical-align: 1px; }
+.fer-selo.fer-fac { background: var(--fer-fac); } .fer-selo.fer-evt { background: var(--fer-evt); } .fer-selo.fer-ele { background: var(--fer-ele); }
+.prox-a .fer-selo { margin-left: 4px; }
+.ed.fer-nac .ed-h, .ed.fer-mun .ed-h { box-shadow: inset 0 -3px 0 var(--fer-nac); }
+.ed.fer-fac .ed-h { box-shadow: inset 0 -3px 0 var(--fer-fac); }
+.ed.fer-evt .ed-h { box-shadow: inset 0 -3px 0 var(--fer-evt); }
+.ed.fer-nac .ed-nota, .ed.fer-mun .ed-nota { color: #ffb4b4; font-weight: 700; } .ed.fer-fac .ed-nota { color: #ffd88a; font-weight: 700; } .ed.fer-evt .ed-nota { color: #d6c2f5; }
+.fer-lista { display: flex; flex-direction: column; gap: 6px; }
+.fer-lista > div { display: grid; grid-template-columns: 78px 1fr; gap: 8px; align-items: center; border-left: 4px solid var(--fer-nac); background: var(--surface); border-radius: 8px; padding: 6px 9px; font-size: 12.5px; }
+.fer-lista > .fer-fac { border-left-color: var(--fer-fac); } .fer-lista > .fer-evt { border-left-color: var(--fer-evt); } .fer-lista > .fer-ele { border-left-color: var(--fer-ele); }
+.fer-lista b { font: 700 11.5px var(--mono); } .fer-lista span { display: flex; flex-direction: column; } .fer-lista small { color: var(--ink-3); font-size: 11px; }
 </style>
 </head>
 <body>
@@ -1512,6 +1539,7 @@ h1 { font: 600 24px/1.15 var(--serif); margin: 0; letter-spacing: -.01em; white-
     normalizarResponsaveis();
     prepararNomes();
     S._cursosCor = null;
+    S._confl = {};
     recalcular();
     montarFiltros();
     $('#brandSub').textContent = 'Controle de Cursos · ' + anoRef();
@@ -1784,6 +1812,57 @@ h1 { font: 600 24px/1.15 var(--serif); margin: 0; letter-spacing: -.01em; white-
       (o.antes || '') + caixa(o.key, o.html, o.fitCls, o.auto) + (o.depois || '') + '</div>';
   }
 
+  /* ---------- Feriados, pontos facultativos e eventos ---------- */
+
+  const FER_ROT = { 'fer-nac': 'Feriado nacional', 'fer-mun': 'Feriado municipal', 'fer-fac': 'Ponto facultativo', 'fer-evt': 'Operação/evento', 'fer-ele': 'Eleição' };
+  const ferCls = t => /municipal/i.test(t) ? 'fer-mun' : /nacional/i.test(t) ? 'fer-nac' : /facultativo/i.test(t) ? 'fer-fac' : /elei/i.test(t) ? 'fer-ele' : 'fer-evt';
+  const ehBH = s => /belo horizonte|\bbh\b/.test(norm(s));
+  /** Nome curto para etiquetas: sem parênteses e horário; jogos da Copa viram "Copa · A x B". */
+  const ferCurto = s => String(s || '').replace(/^Copa Feminina no Mineirão — /, 'Copa · ').replace(/\s*\([^)]*\)/g, '').replace(/,\s*\d{1,2}h\s*$/, '').trim();
+  /** Feriados/eventos de um dia. Municipal só vale para a cidade (sem cidade: Belo Horizonte, sede do CPE). */
+  function feriadosDoDia(iso, cidade) {
+    return (S.dados.feriados || []).filter(f => f.inicio <= iso && f.fim >= iso &&
+      (ferCls(f.tipo) !== 'fer-mun' || (cidade ? norm(f.onde) === norm(cidade) : ehBH(f.onde))));
+  }
+  /** O mais importante do dia (feriado > eleição > facultativo > evento) para colorir o calendário. */
+  const ORDEM_FER = ['fer-nac', 'fer-mun', 'fer-ele', 'fer-fac', 'fer-evt'];
+  const principalFer = fs => fs.slice().sort((p, q) => ORDEM_FER.indexOf(ferCls(p.tipo)) - ORDEM_FER.indexOf(ferCls(q.tipo)))[0];
+  const dicaFer = fs => fs.map(f => '<b>' + esc(f.desc) + '</b>' + esc(f.tipo) + (f.onde && ferCls(f.tipo) === 'fer-mun' ? ' · ' + esc(f.onde) : '') +
+    (f.inicio !== f.fim ? ' · ' + fmt(f.inicio) + ' a ' + fmt(f.fim) : '') + (f.obs ? '<br>' + esc(f.obs) : '')).join('<br><br>');
+  /**
+   * Feriados, pontos facultativos (em dias úteis) e operações/eventos/eleições (qualquer dia) dentro do período da turma.
+   * Feriado municipal: só o da cidade da turma (turma no BPMRv/CPE ou sem cidade: Belo Horizonte).
+   */
+  function conflitosTurma(t) {
+    if (!t || !t.inicio || !t.fim || t.sit === 'canc') return [];
+    S._confl = S._confl || {};
+    const k = t.id + '|' + t.inicio + '|' + t.fim + '|' + (t.cidade || '');
+    if (S._confl[k]) return S._confl[k];
+    const naSede = !t.cidade || /bpmrv|\bcpe\b|belo horizonte/i.test([t.local, t.cidade].join(' '));
+    const out = [];
+    (S.dados.feriados || []).forEach(f => {
+      if (f.fim < t.inicio || f.inicio > t.fim) return;
+      const c = ferCls(f.tipo);
+      if (c === 'fer-mun' && !(norm(f.onde) === norm(t.cidade) || (naSede && ehBH(f.onde)))) return;
+      const dias = [];
+      for (let x = dt(f.inicio > t.inicio ? f.inicio : t.inicio); x <= dt(f.fim < t.fim ? f.fim : t.fim); x = new Date(x.getTime() + DIA)) {
+        if ((c === 'fer-evt' || c === 'fer-ele') || (x.getDay() > 0 && x.getDay() < 6)) dias.push(pad(x.getDate()) + '/' + pad(x.getMonth() + 1));
+      }
+      if (dias.length) out.push({ f: f, cls: c, dias: dias });
+    });
+    out.sort((p, q) => ORDEM_FER.indexOf(p.cls) - ORDEM_FER.indexOf(q.cls));
+    S._confl[k] = out;
+    return out;
+  }
+  /** Selo ⚠ da turma com a lista no balão (vazio se não houver nada no período). */
+  function seloFer(t, curto) {
+    const cs = conflitosTurma(t);
+    if (!cs.length) return '';
+    const pior = cs[0].cls;
+    return '<span class="fer-selo ' + pior + '" data-tip="<b>No período da turma</b>' + cs.map(c => esc(c.dias.length > 3 ? c.dias[0] + ' a ' + c.dias[c.dias.length - 1] : c.dias.join(', ')) + ' — ' + esc(c.f.desc) + ' <i>(' + esc(c.f.tipo) + ')</i>').join('<br>') + '">⚠' +
+      (curto ? '' : ' ' + (pior === 'fer-nac' || pior === 'fer-mun' ? 'feriado' : pior === 'fer-fac' ? 'ponto facultativo' : pior === 'fer-ele' ? 'eleição' : 'evento')) + '</span>';
+  }
+
   /* ---------- Visão geral ---------- */
 
   const ehAntes = e => e.fase === 'ANTES';
@@ -2004,7 +2083,7 @@ h1 { font: 600 24px/1.15 var(--serif); margin: 0; letter-spacing: -.01em; white-
         '<div class="prox-a"><span class="sublabel">Etapas</span>' +
         '<div class="bar" style="flex:1"><i class="f" style="width:' + pctA + '%"></i></div>' +
         '<span class="pct">' + a.antesFeito + '/' + a.antesTot + '</span>' +
-        (a.vencAntes ? '<span class="alerta">⚠ ' + a.vencAntes + ' vencida' + (a.vencAntes > 1 ? 's' : '') + '</span>' : '<span class="ok">em dia</span>') +
+        (a.vencAntes ? '<span class="alerta">⚠ ' + a.vencAntes + ' vencida' + (a.vencAntes > 1 ? 's' : '') + '</span>' : '<span class="ok">em dia</span>') + seloFer(t) +
         (avisoLog(t) ? '<span class="lg-tag n' + avisoLog(t) + '" data-goto="logistica" data-tip="<b>Logística ' + esc(situacaoLog(t).toLowerCase()) + '</b>a turma começa em ' + dias(t.inicio) + ' dia(s)">📦 logística</span>' : '') +
         '</div></div></div>';
     };
@@ -2077,8 +2156,10 @@ h1 { font: 600 24px/1.15 var(--serif); margin: 0; letter-spacing: -.01em; white-
           prazosNoMes += pz.length;
           trechos.forEach(x => { if (x.a <= k && k <= x.b) turmasNoMes.add(x.t.id); });
         }
-        cel += '<div class="cal-d' + (fora ? ' fora' : '') + (iso === hojeIso ? ' hoje' : '') + (d.getDay() === 0 || d.getDay() === 6 ? ' fds' : '') +
+        const fd = feriadosDoDia(iso), fp = principalFer(fd);
+        cel += '<div class="cal-d' + (fora ? ' fora' : '') + (iso === hojeIso ? ' hoje' : '') + (d.getDay() === 0 || d.getDay() === 6 ? ' fds' : '') + (fp ? ' ' + ferCls(fp.tipo) : '') +
           '" style="grid-column:' + (k + 1) + ';grid-row:1 / -1"><div class="cal-n"><span>' + d.getDate() + '</span>' +
+          (fp ? '<span class="cal-fer ' + ferCls(fp.tipo) + '" data-tip="' + dicaFer(fd) + '">' + esc(ferCurto(fp.desc)) + '</span>' : '') +
           (ocultas[k] ? '<span class="cal-mais">+' + ocultas[k] + '</span>' : '') + marcaPrazo(pz, iso) + '</div></div>';
       });
       const barras = trechos.filter(x => x.f < nF).map(x => {
@@ -2098,7 +2179,8 @@ h1 { font: 600 24px/1.15 var(--serif); margin: 0; letter-spacing: -.01em; white-
       '<button data-cal="1" title="Próximo mês">›</button></div></div>' +
       '<div class="cal"><div class="cal-hs">' + ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'].map(x => '<div class="cal-h">' + x + '</div>').join('') + '</div>' + linhas + '</div>' +
       '<div class="legend" style="margin-top:8px">' + cursosNoMes(ts, ano, mes).map(c => '<span><i style="background:' + CORES_CURSO[c.i % CORES_CURSO.length] + '"></i>' + esc(cursoCurto(c.nome)) + '</span>').join('') +
-      '<span class="dim">▶ em execução · esmaecida = encerrada</span><span><b style="color:var(--danger)">⚑</b> prazo de etapa</span></div></div>';
+      '<span class="dim">▶ em execução · esmaecida = encerrada</span><span><b style="color:var(--danger)">⚑</b> prazo de etapa</span>' +
+      '<span><i class="fer-q fer-nac"></i>feriado</span><span><i class="fer-q fer-fac"></i>ponto facultativo</span><span><i class="fer-q fer-evt"></i>operação/evento</span></div></div>';
   }
 
   function cardPrazos(ts, abertas) {
@@ -2155,13 +2237,25 @@ h1 { font: 600 24px/1.15 var(--serif); margin: 0; letter-spacing: -.01em; white-
       }));
   }
 
+  /** Faixa com os feriados, pontos facultativos e eventos do mês (cronograma). */
+  function ferMes(ano, m) {
+    const ini = ano + '-' + pad(m + 1) + '-01', fim = ano + '-' + pad(m + 1) + '-31';
+    const vistos = {};
+    const fs = (S.dados.feriados || []).filter(f => f.fim >= ini && f.inicio <= fim && (ferCls(f.tipo) !== 'fer-mun' || ehBH(f.onde)))
+      .sort((p, q) => String(p.inicio).localeCompare(String(q.inicio)) || ORDEM_FER.indexOf(ferCls(p.tipo)) - ORDEM_FER.indexOf(ferCls(q.tipo)))
+      .filter(f => { const k = f.inicio + f.fim + norm(ferCurto(f.desc)); return vistos[k] ? false : (vistos[k] = 1); });
+    if (!fs.length) return '';
+    return '<div class="tr-fer">' + fs.map(f => '<span class="' + ferCls(f.tipo) + '" data-tip="' + dicaFer([f]) + '"><b>' + (f.inicio === f.fim ? f.inicio.slice(8, 10) : (f.inicio < ini ? '…' : f.inicio.slice(8, 10)) + '–' + (f.fim > fim ? '…' : f.fim.slice(8, 10))) + '</b> ' +
+      esc(ferCurto(f.desc)) + '</span>').join('') + '</div>';
+  }
+
   function linhaTreinamento(x, larga) {
     const t = x.turma;
     return '<div class="tr-row' + (larga ? ' larga' : '') + (x.cont ? ' cont' : '') + (t ? ' ' + t.sit : '') + '"' + (t ? ' data-turma="' + t.id + '"' : '') +
       ' data-tip="<b>' + esc(x.treinamento) + '</b>' + esc(x.periodo) + (x.cont ? ' · continuação (mesma turma)' : '') + (x.vagas ? ' · ' + esc(x.vagas) : '') + (x.local ? '<br>' + esc(x.local) : '') +
       (t ? '<br>' + SIT[t.sit].label + ' · ' + Math.round(t.st.pct) + '% das etapas' : '') + '">' +
       '<span class="tr-p">' + esc(x.periodo) + '</span>' +
-      '<span class="tr-t">' + (x.cont ? '<i class="tr-cont">desde ' + x.cont + '</i>' : '') + esc(x.treinamento) + (larga ? '' : '<small>' + esc(x.local) + '</small>') + '</span>' +
+      '<span class="tr-t">' + (x.cont ? '<i class="tr-cont">desde ' + x.cont + '</i>' : '') + (t ? seloFer(t, true) : '') + esc(x.treinamento) + (larga ? '' : '<small>' + esc(x.local) + '</small>') + '</span>' +
       '<span class="tr-v">' + esc(x.vagas || '—') + '</span>' +
       (larga ? '<span class="tr-l">' + esc(x.local) + '</span>' : '') + '</div>';
   }
@@ -2232,6 +2326,7 @@ h1 { font: 600 24px/1.15 var(--serif); margin: 0; letter-spacing: -.01em; white-
       const atual = ano === HOJE.getFullYear() && m === HOJE.getMonth();
       return '<div class="card panel flush tr-card' + (atual ? ' atual' : '') + (lista.length ? '' : ' vazio') + '">' +
         '<div class="tr-mes">' + MES_LONGO[m].toUpperCase() + ' <span>· ' + (lista.length ? lista.length + ' treinamento' + (lista.length > 1 ? 's' : '') : 'sem treinamentos') + (atual ? ' · mês atual' : '') + '</span>' + pager('ano-' + m) + '</div>' +
+        ferMes(ano, m) +
         '<div class="tr-head larga"><span>Período</span><span>Treinamento</span><span>Vagas</span><span>Local/Obs</span></div>' +
         caixa('ano-' + m, lista.map(x => {
           // Turma que começou no mês anterior: marca "desde ago" para não parecer outra turma.
@@ -2583,10 +2678,11 @@ h1 { font: 600 24px/1.15 var(--serif); margin: 0; letter-spacing: -.01em; white-
       if (!iso) return '<div class="ed vazio"></div>';
       const d = dt(iso), hoje = iso === hojeIso;
       const em = estandeDia(iso, 'manha');
-      const nota = em && em.nota;
+      const fd = feriadosDoDia(iso), fp = principalFer(fd);
+      const nota = fp ? ferCurto(fp.desc) : em && em.nota;
       const tc = esp === 'aud' && iso >= hojeIso && A[iso] && !A[iso].fds && !A[iso].res.length ? turmasNoCpe(iso) : [];
-      return '<div class="ed' + (hoje ? ' hoje' : '') + (iso < hojeIso ? ' pass' : '') + '">' +
-        '<div class="ed-h"><small>' + DSL[d.getDay()] + '</small><b>' + d.getDate() + '</b>' + (nota ? '<span class="ed-nota" title="' + esc(nota) + '">' + esc(nota) + '</span>' : '') +
+      return '<div class="ed' + (hoje ? ' hoje' : '') + (iso < hojeIso ? ' pass' : '') + (fp ? ' ' + ferCls(fp.tipo) : '') + '">' +
+        '<div class="ed-h"><small>' + DSL[d.getDay()] + '</small><b>' + d.getDate() + '</b>' + (nota ? '<span class="ed-nota"' + (fp ? ' data-tip="' + dicaFer(fd) + '"' : ' title="' + esc(nota) + '"') + '>' + esc(nota) + '</span>' : '') +
           (tc.length ? '<span class="ed-al" data-tip="<b>Turma no CPE sem reserva do auditório</b>' + tc.map(t => esc(nomeLongo(t))).join('<br>') + '">⚠</span>' : '') + (hoje ? '<em>HOJE</em>' : '') + '</div>' +
         '<div class="ed-b ' + esp + '">' + (esp === 'est' ? chipEst(iso) : chipEsp(esp, esp === 'aud' ? A : R, iso)) + '</div></div>';
     };
@@ -2986,6 +3082,8 @@ h1 { font: 600 24px/1.15 var(--serif); margin: 0; letter-spacing: -.01em; white-
       (bandeiras(t) ? '<div class="d-section"><h3>Matriz de decisão</h3><dl class="kv">' +
         [['licitacao', 'Licitação'], ['docenteExterno', 'Docente externo'], ['avaliacao', 'Avaliação'], ['diaria', 'Diária'], ['mais8dias', 'Curso > 8 dias'], ['autorizacaoDiaria', 'Autorização prévia de diária']]
           .map(([k, l]) => '<dt>' + l + '</dt>' + kvSim(t[k])).join('') + '</dl></div>' : '') +
+      (conflitosTurma(t).length ? '<div class="d-section"><h3>Feriados e eventos no período</h3><div class="fer-lista">' + conflitosTurma(t).map(c =>
+        '<div class="' + c.cls + '"><b>' + esc(c.dias.length > 3 ? c.dias[0] + ' a ' + c.dias[c.dias.length - 1] : c.dias.join(', ')) + '</b><span>' + esc(c.f.desc) + '<small>' + esc(c.f.tipo) + (c.f.obs ? ' · ' + esc(c.f.obs) : '') + '</small></span></div>').join('') + '</div></div>' : '') +
       (t.observacoes ? '<div class="d-section"><h3>Observações</h3><div class="obs-box" title="' + esc(t.observacoes) + '">' + esc(t.observacoes) + '</div></div>' : '');
 
     $('#drawer').innerHTML = '<button class="close" data-fechar title="Fechar (Esc)">✕</button><div class="d-grid">' +

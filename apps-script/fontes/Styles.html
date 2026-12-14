@@ -1224,4 +1224,31 @@ h1 { font: 600 24px/1.15 var(--serif); margin: 0; letter-spacing: -.01em; white-
 .fe-ck.click { cursor: pointer; } .fe-ck.click:hover { border-color: var(--s-enc); }
 .fe-chks { display: flex; flex-direction: column; gap: 8px; margin-top: 6px; }
 .fe-m b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* ---------- feriados, pontos facultativos e eventos ---------- */
+:root { --fer-nac: #d64545; --fer-fac: #c98a00; --fer-evt: #7a4fb5; --fer-ele: #2b6cb0; }
+.cal-d.fer-nac, .cal-d.fer-mun { background: color-mix(in srgb, var(--fer-nac) 9%, var(--surface)); }
+.cal-d.fer-fac { background: color-mix(in srgb, var(--fer-fac) 10%, var(--surface)); }
+.cal-d.fer-evt, .cal-d.fer-ele { box-shadow: inset 0 3px 0 var(--fer-evt); }
+.cal-d.fer-ele { box-shadow: inset 0 3px 0 var(--fer-ele); }
+.cal-fer { font: 700 9.5px var(--sans); border-radius: 4px; padding: 0 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; min-width: 0; cursor: help; color: #fff; background: var(--fer-nac); }
+.cal-fer.fer-fac { background: var(--fer-fac); } .cal-fer.fer-evt { background: var(--fer-evt); } .cal-fer.fer-ele { background: var(--fer-ele); }
+.cal-n { min-width: 0; }
+.fer-q { display: inline-block; width: 10px; height: 10px; border-radius: 3px; background: var(--fer-nac); vertical-align: -1px; }
+.fer-q.fer-fac { background: var(--fer-fac); } .fer-q.fer-evt { background: var(--fer-evt); }
+.tr-fer { display: flex; flex-wrap: wrap; gap: 4px; padding: 5px 10px; background: var(--surface-2); border-bottom: 1px solid var(--line); flex: none; }
+.tr-fer span { font-size: 10.5px; font-weight: 600; border-radius: 99px; padding: 1px 8px; color: #fff; background: var(--fer-nac); white-space: nowrap; cursor: help; }
+.tr-fer span b { font-family: var(--mono); }
+.tr-fer .fer-fac { background: var(--fer-fac); } .tr-fer .fer-evt { background: var(--fer-evt); } .tr-fer .fer-ele { background: var(--fer-ele); }
+.fer-selo { display: inline-block; font: 800 10.5px var(--sans); border-radius: 99px; padding: 0 7px; margin-right: 5px; color: #fff; background: var(--fer-nac); white-space: nowrap; cursor: help; vertical-align: 1px; }
+.fer-selo.fer-fac { background: var(--fer-fac); } .fer-selo.fer-evt { background: var(--fer-evt); } .fer-selo.fer-ele { background: var(--fer-ele); }
+.prox-a .fer-selo { margin-left: 4px; }
+.ed.fer-nac .ed-h, .ed.fer-mun .ed-h { box-shadow: inset 0 -3px 0 var(--fer-nac); }
+.ed.fer-fac .ed-h { box-shadow: inset 0 -3px 0 var(--fer-fac); }
+.ed.fer-evt .ed-h { box-shadow: inset 0 -3px 0 var(--fer-evt); }
+.ed.fer-nac .ed-nota, .ed.fer-mun .ed-nota { color: #ffb4b4; font-weight: 700; } .ed.fer-fac .ed-nota { color: #ffd88a; font-weight: 700; } .ed.fer-evt .ed-nota { color: #d6c2f5; }
+.fer-lista { display: flex; flex-direction: column; gap: 6px; }
+.fer-lista > div { display: grid; grid-template-columns: 78px 1fr; gap: 8px; align-items: center; border-left: 4px solid var(--fer-nac); background: var(--surface); border-radius: 8px; padding: 6px 9px; font-size: 12.5px; }
+.fer-lista > .fer-fac { border-left-color: var(--fer-fac); } .fer-lista > .fer-evt { border-left-color: var(--fer-evt); } .fer-lista > .fer-ele { border-left-color: var(--fer-ele); }
+.fer-lista b { font: 700 11.5px var(--mono); } .fer-lista span { display: flex; flex-direction: column; } .fer-lista small { color: var(--ink-3); font-size: 11px; }
 </style>
