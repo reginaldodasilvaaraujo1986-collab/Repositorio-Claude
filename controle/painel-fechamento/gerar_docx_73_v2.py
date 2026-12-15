@@ -103,7 +103,7 @@ for t_ in ['886 (limpeza): saldo caiu de 66.209,77 para 23.926,51 (−42.283,26)
            '1339 (estagiários): 32.577,26 para 31.514,10 (−1.063,16). 1879 (39.21): 27.130,50 para 25.197,30 (−1.933,20).',
            '4442 (Galfi, 39.22): 51.000,00 para 34.000,00 (−17.000,00). Conferir se foi liquidação ou anulação.',
            '1804 (eventos, MEI): liquidado por inteiro em 14/12 (liquidação 3, 69.989,63); saldo zerado. Passa para liquidado a pagar: OP até 29/12 às 12h.',
-           '2936 (39.21): 2,93 para 202,90 (+199,97). Conferir o saldo.',
+           '2936 (Elevtech, elevadores 39.21): reforço de 199,97 em 14/12 para a parcela de dezembro (202,90). Liquidar com a NF de dezembro e pagar até 29/12 às 12h.',
            'Novos: 4567 (30.18, 7.987,68, de 10/12) e 4691 (30.99, 6.200,00, de 15/12) e 18 empenhos de diárias.']:
     doc.add_paragraph(t_, style='List Bullet')
 
