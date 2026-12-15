@@ -18,6 +18,9 @@ DESC.update({'15.01': 'Diárias – militar', '30.18': 'Item 30.18 (conferir no 
              '30.13': 'Item 30.13 (fora do PARO)', '52.14': 'Mobiliário', '52.25': 'Item 52.25 (fora do PARO)', '52.10': 'Item 52.10 (fora do PARO)'})
 NOMEELEM = {'15': '15 – Diárias', '30': '30 – Material de consumo', '37': '37 – Locação de mão de obra', '39': '39 – Outros serviços de terceiros PJ',
             '40': '40 – Serviços de TIC', '47': '47 – Obrigações tributárias e contributivas', '52': '52 – Equipamentos e material permanente (capital)'}
+NOTAS = {'4442': 'Liquidado 17.000,00 em 14/12 (ret. 850,00); faltam 34.000,00', '2936': 'Reforço 199,97 em 14/12 = parcela de dezembro (202,90)',
+         '886': 'Liquidação nova de 42.283,26; saldo 23.926,51 (mês a confirmar)', '1879': 'Caiu de 27.130,50 em 10/12 (conferir extrato)',
+         '1339': 'Caiu de 32.577,26 em 10/12 (conferir extrato)'}
 L = []
 for r in csv.DictReader(open('controle/encerramento-2026/empenhos-fonte73-15-12-2026.csv', encoding='utf-8'), delimiter=';'):
     L.append(dict(num=r['empenho'], data=r['data'][:5], item=r['elemento_item'],
@@ -83,6 +86,20 @@ for el in OrderedDict.fromkeys(i[:2] for i in ord_):
 tabela(['Item', 'Descrição', 'Qtde', 'Empenhado (R$)', 'Saldo a liquidar (R$)'], linhas, [2.2, 12.2, 1.8, 5, 5.0],
        total=['Total', '', len(L), br(tot_e), br(tot_s)], dir_=(2, 3, 4), negrito=tuple(neg))
 
+h('2.1 Restos a pagar da 73, por elemento-item', 1)
+RI = {'RP-2025-5560': ('40.04', 'Serviços de telecomunicação (TIM)')}
+agr = OrderedDict()
+for x in sorted(rps, key=lambda x: x['item'] if x['item'] != '?' else '40.04'):
+    it, ds = RI.get(x['id'], (x['item'], x['desc'][:45]))
+    a = agr.setdefault(it, dict(ds=ds, rp=[], liq=0.0, pag=0.0))
+    a['rp'].append(x['id'].replace('RP-', '').replace('-pagar', '').replace('-', '/'))
+    if x['id'].endswith('-pagar'): a['pag'] += x['saldo']
+    else: a['liq'] += x['saldo']
+lin = [[it, a['ds'], ', '.join(dict.fromkeys(a['rp'])), br(a['liq']), br(a['pag'])] for it, a in agr.items()]
+tl = sum(a['liq'] for a in agr.values()); tp = sum(a['pag'] for a in agr.values())
+tabela(['Item', 'Descrição', 'RP', 'A liquidar (R$)', 'Liquidado a pagar (R$)'], lin, [2, 9, 5, 4.6, 5.6],
+       total=['Total', '', '', br(tl), br(tp)], dir_=(3, 4))
+par(f'Empenhos do exercício (saldo) + RPs a liquidar = R$ {br(tot_s + tl)}; liquidado a pagar dos RPs = R$ {br(tp)}.', sz=9)
 doc.add_page_break(); h('3. Empenhos por elemento-item', 1)
 for it in ord_:
     s = sorted([x for x in L if x['item'] == it], key=lambda x: -x['saldo'])
@@ -93,25 +110,32 @@ for it in ord_:
         if a and abs(a['saldo'] - x['saldo']) > .005: var = f"era {br(a['saldo'])} em 10/12"
         elif not a and it != '15.01': var = 'novo desde 10/12'
         else: var = ''
-        lin.append([x['num'], x['data'], br(x['emp']), br(x['saldo']), cred[:48], var])
+        lin.append([x['num'], x['data'], br(x['emp']), br(x['saldo']), cred[:48], NOTAS.get(x['num'], var)])
     tabela(['Empenho', 'Data', 'Empenhado (R$)', 'Saldo (R$)', 'Credor (quando conhecido)', 'Mudança'], lin, [2, 1.8, 4, 4, 9.2, 5.4],
            total=['', '', 'Subtotal', br(sum(x['saldo'] for x in s)), '', ''] if len(s) > 1 else None, dir_=(2, 3))
     par('', sz=4)
 
 h('4. O que mudou desde 10/12', 1)
-for t_ in ['886 (limpeza): saldo caiu de 66.209,77 para 23.926,51 (−42.283,26).',
-           '1339 (estagiários): 32.577,26 para 31.514,10 (−1.063,16). 1879 (39.21): 27.130,50 para 25.197,30 (−1.933,20).',
-           '4442 (Galfi, 39.22): 51.000,00 para 34.000,00 (−17.000,00). Conferir se foi liquidação ou anulação.',
-           '1804 (eventos, MEI): liquidado por inteiro em 14/12 (liquidação 3, 69.989,63); saldo zerado. Passa para liquidado a pagar: OP até 29/12 às 12h.',
-           '2936 (Elevtech, elevadores 39.21): reforço de 199,97 em 14/12 para a parcela de dezembro (202,90). Liquidar com a NF de dezembro e pagar até 29/12 às 12h.',
+for t_ in ['CONFERIDO no extrato/resumo de 15/12: 1804 (eventos, MEI) foi liquidado por inteiro em 14/12 (liq. 3, 69.989,63); saldo zero; falta a OP até 29/12 às 12h.',
+           'CONFERIDO: 4442 (Galfi, 39.22) liquidado 17.000,00 em 14/12 com retenção de 850,00; restam 34.000,00 (conferir se há mais medições até 31/12).',
+           'CONFERIDO: 2936 (Elevtech, 39.21) reforço de 199,97 em 14/12 para a parcela de dezembro; liquidar com a NF de dezembro e pagar até 29/12.',
+           'CONFERIDO: 886 (Master Clean, 37.01) liquidação nova de 42.283,26 (líquido 36.939,74, retenções 5.343,52); saldo 23.926,51; confirmar se a liquidação foi de nov. ou dez.',
+           'A CONFERIR: 1879 (39.21) caiu 1.933,20 e 1339 (estagiários) caiu 1.063,16 desde 10/12.',
            'Novos: 4567 (30.18, 7.987,68, de 10/12) e 4691 (30.99, 6.200,00, de 15/12) e 18 empenhos de diárias.']:
     doc.add_paragraph(t_, style='List Bullet')
 
-h('5. Restos a pagar na fonte 73', 1)
+h('5. Liquidações novas a pagar (conferir se já entraram nos 483.204,82 de 14/12)', 1)
+tabela(['Empenho', 'Item', 'Data', 'Bruto (R$)', 'Retenção (R$)', 'Observação'], [
+    ['1804', '39.55', '14/12', br(69989.63), '—', 'Eventos (MEI); OP até 29/12 às 12h'],
+    ['4442', '39.22', '14/12', br(17000.00), br(850.00), 'Galfi; IRRF 4,8% na OP; ISS retido a recolher até 29/12'],
+    ['886', '37.01', 'após 10/12', br(42283.26), br(5343.52), 'Master Clean; INSS 11% vence dia 20; ISS a recolher'],
+], [2, 1.6, 2.4, 3.6, 3.6, 12.8], dir_=(3, 4))
+par('')
+h('6. Restos a pagar na fonte 73', 1)
 DEC = {'RP-2024-7133-pagar': 'Pagar OP até 29/12 às 12h', 'RP-2024-7133': 'Liquidar e pagar até 29/12 ou cancelar', 'RP-2025-4029': 'Liquidar e pagar até 29/12 ou cancelar',
        'RP-2025-5560': 'Cancelar se não houver fatura pendente', 'RP-2023-2568': 'Cancelar (cobrar da seção)', 'RP-2025-4028': 'Cancelar (cobrar da seção)'}
 tabela(['RP', 'Item', 'Descrição', 'Credor', 'Valor (R$)', 'Decisão'],
-       [[x['id'].replace('RP-', 'RP ').replace('-pagar', ' (liq. a pagar)').replace('-', '/'), x['item'], x['desc'][:50], (x['credor'] or '—')[:55], br(x['saldo']), DEC.get(x['id'], x['decisao'])] for x in rps],
+       [[x['id'].replace('RP-', 'RP ').replace('-pagar', ' (liq. a pagar)').replace('-', '/'), ('40.04' if x['item'] == '?' else x['item']), x['desc'][:50], (x['credor'] or '—')[:55], br(x['saldo']), DEC.get(x['id'], x['decisao'])] for x in rps],
        [3.8, 1.5, 6.4, 6.6, 3, 5.4], dir_=(4,))
 par('')
 par('Posição conferida com a tela 95›04 de 15/12/2026. Credor e descrição aparecem só onde já foram consultados no SIAFI.', sz=8.5)
