@@ -60,7 +60,7 @@ def h(t, n=1):
 def par(t, b=False, sz=9.5):
     p = doc.add_paragraph(); r = p.add_run(t); r.bold = b; r.font.size = Pt(sz)
 
-doc.add_heading('Empenhos em aberto – fonte 73.1 (PRF), por elemento-item', 0)
+doc.add_heading('Empenhos em aberto – fonte 73.1 (PRF), por elemento', 0)
 par('CPE – UE 1250057 · SOFi · Fechamento do exercício 2026 · Ação 4374 · Posição SIAFI 95›04 (GC44) de 15/12/2026, conferida: 72 empenhos, empenhado R$ 5.062.098,56, saldo R$ 2.130.169,06.', sz=9)
 par('O convênio PMMG x PRF (nº SIAFI 9210809) termina em 05/01/2027 e será feito um novo: tudo da fonte 73 deve ser empenhado, liquidado e pago em 2026 (última OP: 29/12 às 12h).', sz=9)
 
@@ -74,45 +74,45 @@ tabela(['Bloco', 'Qtde', 'Valor (R$)', 'Observação'], [
     ['RP 2024/7133: liquidado a pagar', 1, br(246350.00), 'OP até 29/12 às 12h (IRRF 4,8%)'],
 ], [9, 2, 4, 11.2], dir_=(1, 2), negrito=(2,))
 
-h('2. Saldo por elemento-item', 1)
-ord_ = sorted({x['item'] for x in L})
-linhas = []; neg = []
-for el in OrderedDict.fromkeys(i[:2] for i in ord_):
+h('2. Saldo por elemento', 1)
+ELEMS = list(OrderedDict.fromkeys(x['item'][:2] for x in sorted(L, key=lambda x: x['item'])))
+CAP = {'52': 'Capital'}
+linhas = []
+for el in ELEMS:
     sub = [x for x in L if x['item'][:2] == el]
-    for it in [i for i in ord_ if i[:2] == el]:
-        s = [x for x in L if x['item'] == it]
-        linhas.append([it, DESC.get(it, '—')[:58], len(s), br(sum(x['emp'] for x in s)), br(sum(x['saldo'] for x in s))])
-    neg.append(len(linhas)); linhas.append(['', f'Elemento {NOMEELEM[el]}', len(sub), br(sum(x['emp'] for x in sub)), br(sum(x['saldo'] for x in sub))])
-tabela(['Item', 'Descrição', 'Qtde', 'Empenhado (R$)', 'Saldo a liquidar (R$)'], linhas, [2.2, 12.2, 1.8, 5, 5.0],
-       total=['Total', '', len(L), br(tot_e), br(tot_s)], dir_=(2, 3, 4), negrito=tuple(neg))
+    linhas.append([NOMEELEM[el], CAP.get(el, 'Custeio'), len(sub), br(sum(x['emp'] for x in sub)), br(sum(x['saldo'] for x in sub))])
+tabela(['Elemento', 'Natureza', 'Qtde', 'Empenhado (R$)', 'Saldo a liquidar (R$)'], linhas, [11, 3, 2, 5.5, 5.7],
+       total=['Total', '', len(L), br(tot_e), br(tot_s)], dir_=(2, 3, 4))
+cap = sum(x['saldo'] for x in L if x['item'][:2] == '52'); cus = tot_s - cap
+par(f'Capital (elemento 52): R$ {br(cap)} · Custeio (demais elementos, inclusive diárias): R$ {br(cus)}.', sz=9)
 
-h('2.1 Restos a pagar da 73, por elemento-item', 1)
+h('2.1 Restos a pagar da 73, por elemento', 1)
 RI = {'RP-2025-5560': ('40.04', 'Serviços de telecomunicação (TIM)')}
 agr = OrderedDict()
-for x in sorted(rps, key=lambda x: x['item'] if x['item'] != '?' else '40.04'):
+for x in sorted(rps, key=lambda x: (x['item'] if x['item'] != '?' else '40.04')):
     it, ds = RI.get(x['id'], (x['item'], x['desc'][:45]))
-    a = agr.setdefault(it, dict(ds=ds, rp=[], liq=0.0, pag=0.0))
-    a['rp'].append(x['id'].replace('RP-', '').replace('-pagar', '').replace('-', '/'))
-    if x['id'].endswith('-pagar'): a['pag'] += x['saldo']
-    else: a['liq'] += x['saldo']
-lin = [[it, a['ds'], ', '.join(dict.fromkeys(a['rp'])), br(a['liq']), br(a['pag'])] for it, a in agr.items()]
-tl = sum(a['liq'] for a in agr.values()); tp = sum(a['pag'] for a in agr.values())
-tabela(['Item', 'Descrição', 'RP', 'A liquidar (R$)', 'Liquidado a pagar (R$)'], lin, [2, 9, 5, 4.6, 5.6],
+    a_ = agr.setdefault(it[:2], dict(rp=[], liq=0.0, pag=0.0))
+    a_['rp'].append(x['id'].replace('RP-', '').replace('-pagar', '').replace('-', '/') + f' ({it})')
+    if x['id'].endswith('-pagar'): a_['pag'] += x['saldo']
+    else: a_['liq'] += x['saldo']
+lin = [[NOMEELEM[el], CAP.get(el, 'Custeio'), ', '.join(dict.fromkeys(a_['rp'])), br(a_['liq']), br(a_['pag'])] for el, a_ in agr.items()]
+tl = sum(a_['liq'] for a_ in agr.values()); tp = sum(a_['pag'] for a_ in agr.values())
+tabela(['Elemento', 'Natureza', 'RP (item)', 'A liquidar (R$)', 'Liquidado a pagar (R$)'], lin, [8, 2.4, 8.3, 4.2, 4.3],
        total=['Total', '', '', br(tl), br(tp)], dir_=(3, 4))
 par(f'Empenhos do exercício (saldo) + RPs a liquidar = R$ {br(tot_s + tl)}; liquidado a pagar dos RPs = R$ {br(tp)}.', sz=9)
-doc.add_page_break(); h('3. Empenhos por elemento-item', 1)
-for it in ord_:
-    s = sorted([x for x in L if x['item'] == it], key=lambda x: -x['saldo'])
-    h(f"{it} – {DESC.get(it, '—')} ({len(s)})", 2)
+doc.add_page_break(); h('3. Empenhos por elemento', 1)
+for el in ELEMS:
+    sub = sorted([x for x in L if x['item'][:2] == el], key=lambda x: (x['item'], -x['saldo']))
+    h(f"{NOMEELEM[el]} – {CAP.get(el, 'Custeio')} ({len(sub)} empenhos, saldo {br(sum(x['saldo'] for x in sub))})", 2)
     lin = []
-    for x in s:
-        a = ant.get(x['num']); cred = (a['credor'] if a else '') or '—'
-        if a and abs(a['saldo'] - x['saldo']) > .005: var = f"era {br(a['saldo'])} em 10/12"
-        elif not a and it != '15.01': var = 'novo desde 10/12'
+    for x in sub:
+        a_ = ant.get(x['num']); cred = (a_['credor'] if a_ else '') or '—'
+        if a_ and abs(a_['saldo'] - x['saldo']) > .005: var = f"era {br(a_['saldo'])} em 10/12"
+        elif not a_ and el != '15': var = 'novo desde 10/12'
         else: var = ''
-        lin.append([x['num'], x['data'], br(x['emp']), br(x['saldo']), cred[:48], NOTAS.get(x['num'], var)])
-    tabela(['Empenho', 'Data', 'Empenhado (R$)', 'Saldo (R$)', 'Credor (quando conhecido)', 'Mudança'], lin, [2, 1.8, 4, 4, 9.2, 5.4],
-           total=['', '', 'Subtotal', br(sum(x['saldo'] for x in s)), '', ''] if len(s) > 1 else None, dir_=(2, 3))
+        lin.append([x['num'], x['item'], DESC.get(x['item'], '—')[:40], x['data'], br(x['emp']), br(x['saldo']), cred[:34], NOTAS.get(x['num'], var)[:60]])
+    tabela(['Empenho', 'Item', 'Descrição do item', 'Data', 'Empenhado (R$)', 'Saldo (R$)', 'Credor (se conhecido)', 'Mudança'], lin,
+           [1.7, 1.4, 5.1, 1.5, 2.9, 2.9, 4.6, 6.5], total=['', '', '', 'Subtotal', '', br(sum(x['saldo'] for x in sub)), '', ''], dir_=(4, 5))
     par('', sz=4)
 
 h('4. O que mudou desde 10/12', 1)
