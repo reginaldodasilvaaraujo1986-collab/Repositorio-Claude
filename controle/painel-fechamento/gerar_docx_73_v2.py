@@ -138,5 +138,5 @@ tabela(['RP', 'Item', 'Descrição', 'Credor', 'Valor (R$)', 'Decisão'],
        [[x['id'].replace('RP-', 'RP ').replace('-pagar', ' (liq. a pagar)').replace('-', '/'), ('40.04' if x['item'] == '?' else x['item']), x['desc'][:50], (x['credor'] or '—')[:55], br(x['saldo']), DEC.get(x['id'], x['decisao'])] for x in rps],
        [3.8, 1.5, 6.4, 6.6, 3, 5.4], dir_=(4,))
 par('')
-par('Posição conferida com a tela 95›04 de 15/12/2026. Credor e descrição aparecem só onde já foram consultados no SIAFI.', sz=8.5)
+par('RPs da 73 conferidos no 95›07 (saldo de RP por ano origem) de 15/12/2026: GMIFP 3900731 e 4900731; soma a liquidar 200.709,49 e liquidado a pagar 246.350,00 (RP 2024/7133). Posição dos empenhos conferida com a tela 95›04 de 15/12/2026. Credor e descrição aparecem só onde já foram consultados no SIAFI.', sz=8.5)
 doc.save(SAIDA); print('ok', len(sd), br(sum(x['saldo'] for x in sd)))
