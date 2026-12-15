@@ -74,7 +74,15 @@ tabela(['Bloco', 'Qtde', 'Valor (R$)', 'Observação'], [
     ['RP 2024/7133: liquidado a pagar', 1, br(246350.00), 'OP até 29/12 às 12h (IRRF 4,8%)'],
 ], [9, 2, 4, 11.2], dir_=(1, 2), negrito=(2,))
 
-h('2. Saldo por elemento', 1)
+h('2. Restos a pagar da fonte 73', 1)
+DEC = {'RP-2024-7133-pagar': 'Pagar OP até 29/12 às 12h', 'RP-2024-7133': 'Liquidar e pagar até 29/12 ou cancelar', 'RP-2025-4029': 'Liquidar e pagar até 29/12 ou cancelar',
+       'RP-2025-5560': 'Cancelar se não houver fatura pendente', 'RP-2023-2568': 'Cancelar (cobrar da seção)', 'RP-2025-4028': 'Cancelar (cobrar da seção)'}
+tabela(['RP', 'Item', 'Descrição', 'Credor', 'Valor (R$)', 'Decisão'],
+       [[x['id'].replace('RP-', 'RP ').replace('-pagar', ' (liq. a pagar)').replace('-', '/'), ('40.04' if x['item'] == '?' else x['item']), x['desc'][:50], (x['credor'] or '—')[:55], br(x['saldo']), DEC.get(x['id'], x['decisao'])] for x in rps],
+       [3.8, 1.5, 6.4, 6.6, 3, 5.4], dir_=(4,))
+par('')
+
+h('3. Empenhos do exercício – saldo por elemento', 1)
 ELEMS = list(OrderedDict.fromkeys(x['item'][:2] for x in sorted(L, key=lambda x: x['item'])))
 CAP = {'52': 'Capital'}
 linhas = []
@@ -86,21 +94,10 @@ tabela(['Elemento', 'Natureza', 'Qtde', 'Empenhado (R$)', 'Saldo a liquidar (R$)
 cap = sum(x['saldo'] for x in L if x['item'][:2] == '52'); cus = tot_s - cap
 par(f'Capital (elemento 52): R$ {br(cap)} · Custeio (demais elementos, inclusive diárias): R$ {br(cus)}.', sz=9)
 
-h('2.1 Restos a pagar da 73, por elemento', 1)
 RI = {'RP-2025-5560': ('40.04', 'Serviços de telecomunicação (TIM)')}
-agr = OrderedDict()
-for x in sorted(rps, key=lambda x: (x['item'] if x['item'] != '?' else '40.04')):
-    it, ds = RI.get(x['id'], (x['item'], x['desc'][:45]))
-    a_ = agr.setdefault(it[:2], dict(rp=[], liq=0.0, pag=0.0))
-    a_['rp'].append(x['id'].replace('RP-', '').replace('-pagar', '').replace('-', '/') + f' ({it})')
-    if x['id'].endswith('-pagar'): a_['pag'] += x['saldo']
-    else: a_['liq'] += x['saldo']
-lin = [[NOMEELEM[el], CAP.get(el, 'Custeio'), ', '.join(dict.fromkeys(a_['rp'])), br(a_['liq']), br(a_['pag'])] for el, a_ in agr.items()]
-tl = sum(a_['liq'] for a_ in agr.values()); tp = sum(a_['pag'] for a_ in agr.values())
-tabela(['Elemento', 'Natureza', 'RP (item)', 'A liquidar (R$)', 'Liquidado a pagar (R$)'], lin, [8, 2.4, 8.3, 4.2, 4.3],
-       total=['Total', '', '', br(tl), br(tp)], dir_=(3, 4))
+tl = sum(x['saldo'] for x in rps if not x['id'].endswith('-pagar')); tp = sum(x['saldo'] for x in rps if x['id'].endswith('-pagar'))
 par(f'Empenhos do exercício (saldo) + RPs a liquidar = R$ {br(tot_s + tl)}; liquidado a pagar dos RPs = R$ {br(tp)}.', sz=9)
-doc.add_page_break(); h('3. Empenhos por elemento', 1)
+doc.add_page_break(); h('4. Empenhos por elemento', 1)
 for el in ELEMS:
     sub = sorted([x for x in L if x['item'][:2] == el], key=lambda x: (x['item'], -x['saldo']))
     h(f"{NOMEELEM[el]} – {CAP.get(el, 'Custeio')} ({len(sub)} empenhos, saldo {br(sum(x['saldo'] for x in sub))})", 2)
@@ -115,7 +112,7 @@ for el in ELEMS:
            [1.7, 1.4, 5.1, 1.5, 2.9, 2.9, 4.6, 6.5], total=['', '', '', 'Subtotal', '', br(sum(x['saldo'] for x in sub)), '', ''], dir_=(4, 5))
     par('', sz=4)
 
-h('4. O que mudou desde 10/12', 1)
+h('5. O que mudou desde 10/12', 1)
 for t_ in ['CONFERIDO no extrato/resumo de 15/12: 1804 (eventos, MEI) foi liquidado por inteiro em 14/12 (liq. 3, 69.989,63); saldo zero; falta a OP até 29/12 às 12h.',
            'CONFERIDO: 4442 (Galfi, 39.22) liquidado 17.000,00 em 14/12 com retenção de 850,00; restam 34.000,00 (conferir se há mais medições até 31/12).',
            'CONFERIDO: 2936 (Elevtech, 39.21) reforço de 199,97 em 14/12 para a parcela de dezembro; liquidar com a NF de dezembro e pagar até 29/12.',
@@ -124,19 +121,12 @@ for t_ in ['CONFERIDO no extrato/resumo de 15/12: 1804 (eventos, MEI) foi liquid
            'Novos: 4567 (30.18, 7.987,68, de 10/12) e 4691 (30.99, 6.200,00, de 15/12) e 18 empenhos de diárias.']:
     doc.add_paragraph(t_, style='List Bullet')
 
-h('5. Liquidações novas a pagar (conferir se já entraram nos 483.204,82 de 14/12)', 1)
+h('6. Liquidações novas a pagar (conferir se já entraram nos 483.204,82 de 14/12)', 1)
 tabela(['Empenho', 'Item', 'Data', 'Bruto (R$)', 'Retenção (R$)', 'Observação'], [
     ['1804', '39.55', '14/12', br(69989.63), '—', 'Eventos (MEI); OP até 29/12 às 12h'],
     ['4442', '39.22', '14/12', br(17000.00), br(850.00), 'Galfi; IRRF 4,8% na OP; ISS retido a recolher até 29/12'],
     ['886', '37.01', 'após 10/12', br(42283.26), br(5343.52), 'Master Clean; INSS 11% vence dia 20; ISS a recolher'],
 ], [2, 1.6, 2.4, 3.6, 3.6, 12.8], dir_=(3, 4))
-par('')
-h('6. Restos a pagar na fonte 73', 1)
-DEC = {'RP-2024-7133-pagar': 'Pagar OP até 29/12 às 12h', 'RP-2024-7133': 'Liquidar e pagar até 29/12 ou cancelar', 'RP-2025-4029': 'Liquidar e pagar até 29/12 ou cancelar',
-       'RP-2025-5560': 'Cancelar se não houver fatura pendente', 'RP-2023-2568': 'Cancelar (cobrar da seção)', 'RP-2025-4028': 'Cancelar (cobrar da seção)'}
-tabela(['RP', 'Item', 'Descrição', 'Credor', 'Valor (R$)', 'Decisão'],
-       [[x['id'].replace('RP-', 'RP ').replace('-pagar', ' (liq. a pagar)').replace('-', '/'), ('40.04' if x['item'] == '?' else x['item']), x['desc'][:50], (x['credor'] or '—')[:55], br(x['saldo']), DEC.get(x['id'], x['decisao'])] for x in rps],
-       [3.8, 1.5, 6.4, 6.6, 3, 5.4], dir_=(4,))
 par('')
 par('RPs da 73 conferidos no 95›07 (saldo de RP por ano origem) de 15/12/2026: GMIFP 3900731 e 4900731; soma a liquidar 200.709,49 e liquidado a pagar 246.350,00 (RP 2024/7133). Posição dos empenhos conferida com a tela 95›04 de 15/12/2026. Credor e descrição aparecem só onde já foram consultados no SIAFI.', sz=8.5)
 doc.save(SAIDA); print('ok', len(sd), br(sum(x['saldo'] for x in sd)))
