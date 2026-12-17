@@ -231,5 +231,5 @@ Memorando nº 600.522.2/2026-EMPM (23/11/2026, controle/referencias/normas/2026-
 - Empenho 90 dias sem movimento é anulado (Dec. 37.924/96)
 - Sempre que citar conta contábil (respostas e quizzes), trazer número + nome (ex.: 2.1.8.8.1.03 – INSS retido)
 - Quizzes: só conteúdo FIXO e do uso da SOFi (o que o usuário pergunta ou envia): (1) códigos da dotação (elemento, item, fonte, IPU, IPE, ações); (2) códigos fixos de empenho/liquidação/pagamento (navegações, unid. financiadora, convênio, títulos, GMIFP, contas bancárias); (3) contas contábeis número + nome, o que se acha nelas e o fluxo entre elas. Nunca perguntar saldos ou valores que mudam
-- Não reproduzir nomes de pessoas reais dos documentos
+- Nomes de militares: o usuário autorizou (17/12/2026) citar nomes nas respostas quando pedir ou quando ajudar a conferir; NÃO gravar nomes, CPF ou contas bancárias em arquivos versionados no git nem em commits
 - Simulador de treino: senha sempre "TREINO"; nunca pedir senha real
