@@ -233,3 +233,4 @@ Memorando nº 600.522.2/2026-EMPM (23/11/2026, controle/referencias/normas/2026-
 - Quizzes: só conteúdo FIXO e do uso da SOFi (o que o usuário pergunta ou envia): (1) códigos da dotação (elemento, item, fonte, IPU, IPE, ações); (2) códigos fixos de empenho/liquidação/pagamento (navegações, unid. financiadora, convênio, títulos, GMIFP, contas bancárias); (3) contas contábeis número + nome, o que se acha nelas e o fluxo entre elas. Nunca perguntar saldos ou valores que mudam
 - Nomes de militares: o usuário autorizou (17/12/2026) citar nomes nas respostas quando pedir ou quando ajudar a conferir; NÃO gravar nomes, CPF ou contas bancárias em arquivos versionados no git nem em commits
 - Simulador de treino: senha sempre "TREINO"; nunca pedir senha real
+- CNPJ, CPF e números de conta: citar SEMPRE só com dígitos, sem pontos, barras e traços (pedido do usuário, 17/12/2026), ex.: 18715383000140
