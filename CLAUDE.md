@@ -234,3 +234,4 @@ Memorando nº 600.522.2/2026-EMPM (23/11/2026, controle/referencias/normas/2026-
 - Nomes de militares: o usuário autorizou (17/12/2026) citar nomes nas respostas quando pedir ou quando ajudar a conferir; NÃO gravar nomes, CPF ou contas bancárias em arquivos versionados no git nem em commits
 - Simulador de treino: senha sempre "TREINO"; nunca pedir senha real
 - CNPJ, CPF e números de conta: citar SEMPRE só com dígitos, sem pontos, barras e traços (pedido do usuário, 17/12/2026), ex.: 18715383000140
+- Conferências e reconciliações: responder SÓ com o que NÃO bate (divergência, pendência, o que falta). Não listar o que já confere (é óbvio) — ex.: na conferência de repasses de cota, citar só os repasses com problema, com data/hora e nº dos relatórios (RV) envolvidos (pedido do usuário, 18/12/2026)
