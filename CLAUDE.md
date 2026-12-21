@@ -235,4 +235,5 @@ Memorando nº 600.522.2/2026-EMPM (23/11/2026, controle/referencias/normas/2026-
 - Simulador de treino: senha sempre "TREINO"; nunca pedir senha real
 - Senhas de contas (e-mail, portais, prefeituras): o usuário AUTORIZOU guardar (18/12/2026), para ter acesso fácil. Guardar FORA do git (repositório vai para o GitHub), no local escolhido pelo usuário; aqui só registrar ONDE está cada senha. Claude não usa senha para entrar em conta
 - CNPJ, CPF e números de conta: citar SEMPRE só com dígitos, sem pontos, barras e traços (pedido do usuário, 17/12/2026), ex.: 18715383000140
+- Faltou informação necessária (nº do empenho, fonte/dotação fora da foto, e-mail do fornecedor etc.): PERGUNTAR antes, em uma linha, e só depois montar o e-mail/roteiro/histórico. Não entregar com "[nº]" nem com fonte presumida (pedido do usuário, 21/12/2026)
 - Conferências e reconciliações: responder SÓ com o que NÃO bate (divergência, pendência, o que falta). Não listar o que já confere (é óbvio) — ex.: na conferência de repasses de cota, citar só os repasses com problema, com data/hora e nº dos relatórios (RV) envolvidos (pedido do usuário, 18/12/2026)
