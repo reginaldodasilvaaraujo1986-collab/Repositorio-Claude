@@ -1,0 +1,1958 @@
+                                                                                             MANUAL OPERACIONAL
+                                                               Movimentação da Despesa – Execução da Despesa
+                                                                                    Apropriação do Empenho
+
+
+                                                                                                                                                 1
+Sumário
+
+APROPRIAÇÃO DO EMPENHO..................................................................................................... 2
+   1. Objetivo ............................................................................................................................. 2
+   2. Navegação........................................................................................................................ 2
+   3. Acesso ao Sistema.......................................................................................................... 2
+   4. Teclas de Função Programada (PF) ............................................................................ 4
+   5. Ações Disponíveis........................................................................................................... 4
+   6. Registrar............................................................................................................................ 5
+      6.1 - Regras para solicitar Especificação de Compras no SIAFI-MG – Órgãos
+           Integrantes do SIAD ................................................................................................. 5
+      6.2 - Regras para solicitar Especificação de Compras no SIAFI-MG – Órgãos
+           não pertencentes ao Poder Executivo .................................................................. 8
+      6.3 – Registro da Apropriação do Empenho................................................................ 9
+      6.4 – Registro Apropriação de Empenho Programado ............................................ 22
+   7. Consultar ....................................................................................................................... 29
+   8. Imprimir .......................................................................................................................... 31
+                                                               MANUAL OPERACIONAL
+                                            Movimentação da Despesa – Execução da Despesa
+                                                                 Apropriação do Empenho
+
+
+APROPRIAÇÃO DO EMPENHO                                                                      2
+1. Objetivo
+
+O empenho de despesa é o ato emanado de autoridade competente que cria para o Estado
+obrigação de pagamento pendente ou não de implemento de condição. O registro no sistema
+está liberado para os usuários das unidades Setorial Operacional, Unidade Central de
+Pessoal, Unidade Setorial de Pessoal Centralizado e Pessoal Descentralizado.
+
+2. Navegação
+
+A navegação é feita através do subsistema 05 – Movimentação da Despesa, módulo 01 –
+Execução da Despesa, opção 01 – Apropriação do Empenho.
+
+3. Acesso ao Sistema
+
+Contém a relação dos subsistemas existentes. Para acessar digite no campo “Opção” o
+número correspondente - (05) e tecle <enter>. O acesso poderá ser efetuado também através
+do campo “Navegação”. Digite o primeiro número do subsistema e o primeiro número do
+módulo, conforme exemplo abaixo:
+
+Exemplo: 5 1
+                             Módulo
+                             Subsistema
+
+
+    NFCAE000                      Estado de Minas Gerais                   PRODEMGE
+    VFCAE000                          S I A F I - MG                     13/05/2010
+    M000000                            Subsistemas                            10:32
+    ANO: 2010                                                                  2G37
+    UE: 1250002
+
+    01-Rotina Administrativa
+    02-Rotina Anual
+    03-Movimentacao Orcamentaria
+    04-Movimentacao da Receita
+    05-Movimentacao da Despesa
+    06-Movimentacao Financeira Escritural
+    07-Movimentacao Financeira Bancaria
+    08-Movimentacao Contabil
+    09-Consulta / Relatorio
+    10-Tabela
+
+
+
+              Opcao < 05 >                                 Navegacao <   51 >
+
+   Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10--PF11--PF12
+         Ajuda       Volta                                                 Fim
+                                                             MANUAL OPERACIONAL
+                                           Movimentação da Despesa – Execução da Despesa
+                                                                Apropriação do Empenho
+
+
+                                                                                           3
+Em seguida digite no campo “Opção” o número correspondente – 01 e tecle <enter>.
+  NFCAE005                    Estado de Minas Gerais                    PRODEMGE
+  VFCAE005                        S I A F I - MG                      19/05/2010
+  M000000                     Movimentacao da Despesa                      10:46
+  ANO: 2010                                                                 2G37
+  UE: 1250002
+
+
+
+
+   01-Execucao da Despesa
+   02-Execucao de Restos a Pagar/Servico da Divida
+   03-Anulacao da Despesa
+   04-Apropriacao Contabil da Despesa
+   05-Folha de Pessoal
+
+
+
+
+           Opcao < 01 >                                 Navegacao <     >
+
+  Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10--PF11--PF12--
+        Ajuda       Volta                                                 Fim
+
+
+
+
+Digite no campo “Opção” o número correspondente – 01 e tecle <enter>.
+
+
+  NFCAE051                    Estado de Minas Gerais                    PRODEMGE
+  VFCAE051                        S I A F I - MG                      20/05/2010
+  M000000                     Movimentacao da Despesa                      11:45
+  ANO: 2010                     Execucao da Despesa                         2G37
+  UE: 1250002
+
+
+
+
+   01-Apropriacao do Empenho                                      1-Registrar
+   02-Anulacao do Empenho                                         2-Consultar
+   03-Reforco do Empenho                                          3-Imprimir
+   04-Liquidacao da Despesa Empenhada
+   05-Anulacao Saldo Liquidado/Retencao/Multa Contratual
+
+
+
+
+           Opcao < 01 >           Acao <     >          Navegacao <     >
+
+ Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10--PF11--PF12---
+                   Volta                               MenuP             Fim
+
+
+
+
+   NOTA:
+     Atenção às mensagens que aparecem na parte superior de cada tela. Elas orientam
+     nos procedimentos relativos ao registro de documentos.
+                                                                MANUAL OPERACIONAL
+                                          Movimentação da Despesa – Execução da Despesa
+                                                               Apropriação do Empenho
+
+
+4. Teclas de Função Programada (PF)
+                                                                                                    4
+São teclas que possuem funções específicas no sistema. São padronizadas para que tenham
+o mesmo significado. A régua de Teclas de Função Programada é apresentada nas duas
+últimas linhas da tela. A exibição ou não da PF será conforme a necessidade de cada tela.
+
+                          As teclas possuirão as seguintes funções:
+
+
+FUNÇÃO               DESCRIÇÃO                                  FUNÇÃO
+
+PF2          Anula                        Desiste da opção que está sendo operada após
+                                          preenchimento da tela
+
+PF3          Volta                        Retorna diretamente ao MENU anterior.
+
+PF4          Manutenção (Manut)           Possibilita o cadastramento ou atualização de
+                                          informações complementares de um determinado
+                                          campo da tela e exibe documentos.
+
+PF5          Confirma (Conf)              Comanda uma gravação no sistema.
+
+PF6          Seleciona (Sel)              Seleciona informações em uma tabela e preenche
+                                          automaticamente um determinado campo na tela.
+
+PF7          Volta Página (-Pag)          Retorna a página anterior, quando a tela mostrar várias
+                                          ocorrências. Ao teclar na primeira tela, será exibida a
+                                          mensagem “PRIMEIRA PÁGINA”.
+
+PF8          Páginas posteriores (+Pag)   Passa para a próxima página, quando a tela mostrar
+                                          várias ocorrências. Ao teclar na última página, será
+                                          exibida a mensagem “ÚLTIMA PÁGINA”.
+
+PF9          MENU principal (MENUP)       Volta diretamente à tela do MENU Principal.
+
+PF10         Informações (Info)           Exibe informações complementares de uma
+                                          determinada tela.
+
+PF11         Livre                        Utilizada para casos específicos
+
+PF12         Fim                          Finaliza totalmente a sessão de trabalho.
+
+
+
+
+5. Ações Disponíveis
+
+    Registrar
+    Consultar
+    Imprimir
+                                                                               MANUAL OPERACIONAL
+                                                              Movimentação da Despesa – Execução da Despesa
+                                                                                   Apropriação do Empenho
+
+
+6. Registrar
+                                                                                                                         5
+O registro da Apropriação de Empenho deverá ser efetuado pelos usuários das Unidades
+Setoriais Operacionais e será registrado de acordo com as exigências do Elemento de
+             1
+Despesa/Item definidas na Tabela Elemento/item de Despesa.
+
+A Apropriação do Empenho poderá ser registrada através das opções - Empenho
+Programado que permite o registro simultâneo de vários documentos de empenhos, através
+da fixação ou combinação de campos ou através da opção Empenho que permite o registro
+de apenas um único documento.
+
+Para o Credor que estiver em situação irregular no SIAD de acordo com a Resolução
+Conjunta nº 6.214 de 14/05/2007 e caso o Ordenador de Despesa autorize o registro de
+empenho a favor do mesmo, a autorização deverá se registrada no subsistema 10 – TABELA
+– módulo 04 – OPERACIONAL – opção 10 – “Autorização p/ Empenhar Fornecedor c/ Cred.
+Em Situação Irregular”. Essa opção é válida somente por dia e por empenho. Se não houver
+a autorização, é necessário solicitar ao credor que atualize seus dados no Portal de
+Fornecedores.
+
+Para o credor que estiver na condição de inadimplente no CADIN-MG – Cadastro de
+Inadimplência em Relação à Administração Pública do Estado de Minas Gerais, conforme
+Decreto Estadual nº 44.694 de 28/12/2007, não serão permitidos os registros do empenho e
+do reforço do empenho no SIAFI/MG.
+
+
+
+6.1 - Regras para solicitar Especificação de Compras no SIAFI-MG – Órgãos Integrantes
+do SIAD
+
+
+Na primeira tela do empenho são solicitadas as seguintes informações que definem as
+exigências das especificações de compras de material ou serviço. Essas informações são:
+
+          _ Cont/Conv Saída SIAFI                      (S/N)
+          _ Contrato Saída SIAD                        (S/N)
+          _ Cadastro de Obras no SIAFI                 (S/N)
+
+
+A tela de registro da apropriação de empenho para os órgãos do Poder Executivo será
+apresentada conforme exemplo a seguir.
+
+
+
+
+1
+    Consultar elemento/item da despesa através do Subsistema 09 – CONSULTA/RELATÓRIO – Módulo 01 – TABELA – opção 01 –
+    Administração Interna – 07 – Elemento /Item de Despesa.
+                                                             MANUAL OPERACIONAL
+                                         Movimentação da Despesa – Execução da Despesa
+                                                              Apropriação do Empenho
+
+
+ NFCAE051                     Estado de Minas Gerais                    PRODEMGE
+ VFCAE051                         S I A F I - MG                      19/08/2009          6
+ MXXXXXX                      Movimentacao da Despesa                      15:05
+ ANO: 2009                  +-------------------------------------------------+
+ UE: 0000000                |       Apropriacao de Empenho                     |
+                            |      Unid. Orcamentaria:                         |
+                            |                                                  |
+                            | Marque 'X'                                       |
+                            |      _       Empenho Programado                  |
+ 01-Apropriacao do Empenho |       _       Empenho                             |
+ 02-Anulacao do Empenho     |                                                  |
+ 03-Reforco do Empenho      |      _       CPF/CAPF                            |
+ 04-Liquidacao da Despesa E |      _       CNPJ/CAPJ                           |
+ 05-Anulacao Saldo Liquidad |                                                  |
+                            |      _       Adiantamento (S/N)                  |
+                            |      _       Ressarcimento(S/N)                  |
+                            |                                                  |
+                            |      _       Contrato/Convenio Saida SIAFI (S/N) |
+                            |      _       Contrato Saida SIAD (S/N)           |
+         Opcao < 01 >       |      _       Cadastro de Obras do SIAFI (S/N)    |
+                            | -----------------PF3------PF6------------------ |
+ nter-PF1---PF2---PF3---PF4 |                  Volta     Sel                   |
+                  Volta     +-------------------------------------------------+
+
+
+
+
+1. Contrato a ser executado for do SIAFI-MG – identificador de contrato/convênio
+   tipos 11 – Convênios/Contratos/Acordos de Mutua Cooperação, 12 - Termo de
+   Outorga de Saída de Recurso e o elemento/item não for de obras e exigir
+   especificação:
+   Não será solicitado número da especificação de compra na tela. Os campos
+   correspondentes deverão ser preenchidos conforme abaixo:
+
+   S Cont/Conv Saída SIAFI
+   N Contrato Saída SIAD
+   N Cadastro de Obras do SIAFI
+
+2. Contrato a ser executado for do SIAFI-MG – identificador 06 –
+   CONTRATO/CONVÊNIO DE OBRAS com cadastramento anterior a 2009, e
+   elemento/item exigir especificação:
+   Será solicitado o número da especificação do SIAFI-MG e solicitado o número da obra.
+   Os campos correspondentes deverão ser preenchidos conforme abaixo:
+
+   S Cont/Conv Saída SIAFI
+   N Contrato Saída SIAD
+   S Cadastro de Obras do SIAFI
+
+3. O elemento/item exigir especificação de compra, utilizar contrato do SIAD e for
+   utilizar o cadastro de obras do SIAFI-MG:
+   Será solicitado número da especificação do SIAD e número da obra do SIAFI-MG. Os
+   campos correspondentes deverão ser preenchidos conforme abaixo:
+
+   N Cont/Conv Saída SIAFI
+   S Contrato Saída SIAD
+   S Cadastro de Obras do SIAFI
+                                                           MANUAL OPERACIONAL
+                                       Movimentação da Despesa – Execução da Despesa
+                                                            Apropriação do Empenho
+
+
+4. Se não utilizar nenhum contrato nem cadastro de obras e elemento/item exigir
+   especificação:                                                                            7
+   Será solicitado número da especificação do SIAD. Os campos correspondentes deverão
+   ser preenchidos conforme abaixo:
+
+    N Cont/Conv Saída SIAFI
+    N Contrato Saída SIAD
+    N Cadastro de Obras do SIAFI
+
+    OBS.: Se após o preenchimento da especificação SIAD retornar número do contrato,
+         será solicitado que informe “S” no campo “Contrato Saída SIAD” Se o
+         elemento/item for de obra e o ano da compra for anterior a 2009 e o elemento/item
+         for de obras, será solicitado também que informe “S” no cadastro de obras do
+         SIAFI-MG.
+
+5. Se o elemento/item exigir especificação de compras, utilizar contrato do SIAD e
+   não utilizar o cadastro de obras do SIAFI-MG:
+   Será solicitado número da especificação do SIAD. Os campos correspondentes deverão
+   ser preenchidos conforme abaixo:
+
+    N Cont/Conv Saída SIAFI
+    S Contrato Saída SIAD
+    N Cadastro de Obras do SIAFI
+
+6. Se o elemento/item exigir especificação de compras e utilizar o cadastro de obras
+   do SIAFI-MG:
+   Será solicitado número da especificação do SIAD. Os campos correspondentes deverão
+   ser preenchidos conforme abaixo:
+
+    N Cont/Conv Saída SIAFI
+    N Contrato Saída SIAD
+    S Cadastro de Obras do SIAFI
+
+    OBS.: Se após o preenchimento da especificação SIAD retornar número do contrato,
+         será solicitado que informe “S” no campo“.
+
+7. Se o elemento/item for 92 – DESPESAS DE EXERCÍCIOS ANTERIORES, as regras
+   vão prevalecer para o elemento/item de origem da despesa.
+
+
+NOTA:
+
+Para os órgãos do Poder Executivo os registros de empenho referentes aos contratos
+convênios tipo 03 – Contrato de Saída de Recursos e 10 – Resolução de Saída de Recursos,
+deverão ser efetuados através do SIGCON/SAÍDA-SRP.
+                                                             MANUAL OPERACIONAL
+                                         Movimentação da Despesa – Execução da Despesa
+                                                              Apropriação do Empenho
+
+
+6.2 - Regras para solicitar Especificação de Compras no SIAFI-MG – Órgãos não
+pertencentes ao Poder Executivo                                                               8
+
+Na primeira tela do empenho é solicitada a seguinte informação que define a exigência da
+especificação de compras de material ou serviço. Essa informação é:
+
+      _ Cont/Conv Saída SIAFI (S/N)
+
+
+A tela de registro da apropriação de empenho para os órgãos não pertencentes ao Poder
+Executivo será apresentada conforme exemplo a seguir.
+
+
+  NFCAE051                     Estado de Minas Gerais                    PRODEMGE
+  VFCAE051                         S I A F I - MG                      19/08/2009
+  MXXXXXX                      Movimentacao da Despesa                      15:05
+  ANO: 2009                  +-------------------------------------------------+
+  UE: 0000000                |       Apropriacao de Empenho                     |
+                             |      Unid. Orcamentaria:                         |
+                             |                                                  |
+                             | Marque 'X'                                       |
+                             |      _       Empenho Programado                  |
+  01-Apropriacao do Empenho |       _       Empenho                             |
+  02-Anulacao do Empenho     |                                                  |
+  03-Reforco do Empenho      |      _       CPF/CAPF                            |
+  04-Liquidacao da Despesa E |      _       CNPJ/CAPJ                           |
+  05-Anulacao Saldo Liquidad |                                                  |
+                             |      _       Adiantamento (S/N)                  |
+                             |      _       Ressarcimento(S/N)                  |
+                             |                                                  |
+                             |      _       Contrato/Convenio Saida SIAFI (S/N) |
+                             |                                                  |
+          Opcao < 01 >       |                                                  |
+                             | -----------------PF3------PF6------------------ |
+  nter-PF1---PF2---PF3---PF4 |                  Volta     Sel                   |
+                   Volta     +-------------------------------------------------+
+
+
+
+
+1. Se o elemento/item exigir especificação de compras:
+    Será solicitada especificação no SIAFI-MG. Os campos correspondentes deverão ser
+    preenchidos conforme abaixo:
+
+    N Cont/Conv Saída SIAFI
+            OU
+    S Cont/Conv Saída SIAFI
+
+    OBS.: Se o elemento/item for de obras será exigido o preenchimento do sequencial da
+          obra na tela do empenho.
+
+2. Se o elemento/item for 92 (DESPESAS DE EXERCÍCIO ANTERIOR):
+    Não será pedida especificação na tela e será solicitado o contrato/convênio de saída se
+    for informado “S” no campo Cont/Conv Saída SIAFI ou se o elemento/item exigir
+    Contrato/Convênio de Saída.
+                                                                              MANUAL OPERACIONAL
+                                                             Movimentação da Despesa – Execução da Despesa
+                                                                                  Apropriação do Empenho
+
+
+3. Será solicitado o contrato/Convênio de Saída se for informado “S” no campo
+   “Cont/Conv Saída SIAFI” ou se o elemento/item exigir contrato/convênio de saída:                                      9
+    A apropriação do empenho com contrato:
+
+         Aluguel
+         CPF - O sistema não verifica o credor do contratado
+         CNPJ - Se for diferente do contratado, o sistema aceita mas não efetuará a
+                 contabilidade do compensado.
+
+         Serviço
+         CPF - Se o núcleo do credor for diferente do núcleo do contratado não será efetuada a
+                 baixa do compensado na contabilidade quando da liquidação da despesa
+         CNPJ - Se o núcleo do credor for diferente do contratado e sem especificação, não será
+                 contabilizado.
+
+Para todos os casos será exibida a mensagem de advertência
+
+         “CREDOR DO CONTRATO DIFERENTE DO CREDOR DO EMPENHO. NÃO SERÁ
+                  BAIXADO NA CONTABILIDADE QUANDO LIQUIDADO”.
+
+
+
+
+As instruções a seguir se aplicam para todos os órgãos e entidades independente do
+poder, sendo excetuadas as funcionalidades referentes ao SIAD para os não
+usuários deste sistema.
+
+
+6.3 – Registro da Apropriação do Empenho
+
+
+Para efetuar o registro do Empenho marque “X” nos campos: Empenho Programado ou
+Empenho, CPF/CAPF (Pessoa Física) ou CNPJ/CAPJ (Pessoa Jurídica).
+
+                                                                                                                  2
+O campo “Adiantamento” será preenchido em consonância com a Tabela de Elemento/Item .
+O campo “Ressarcimento” só poderá ser marcado SIM se na Tabela de Elemento/Item o
+campo “Adiantamento” for igual a SIM.
+
+Para empenhos de adiantamento ou ressarcimento não serão solicitadas especificações
+SIAD.
+
+                                                                                     3
+O preenchimento dos demais campos obedecerá às regras citadas.
+
+
+
+
+2
+    Consultar elemento/item da despesa através do Subsistema 09 – CONSULTA/RELATÓRIO – Módulo 01 – TABELA – opção 01 –
+    Administração Interna – 07 – Elemento /Item de Despesa
+3
+    Regras nas páginas 4 à 08.
+                                                                                MANUAL OPERACIONAL
+                                                              Movimentação da Despesa – Execução da Despesa
+                                                                                   Apropriação do Empenho
+
+
+Preencha os campos conforme indicado e tecle <enter> para continuar.
+                                                                                                                         10
+    NFCAE051                     Estado de Minas Gerais                     PRODEMGE
+    VFCAE051                         S I A F I - MG                      19/08/2009
+    MXXXXXX                      Movimentacao da Despesa                       15:05
+    ANO: 2009                  +-------------------------------------------------+
+    UE: 0000000                |       Apropriacao de Empenho                       |
+                               |      Unid. Orcamentaria: 0000                       |
+                               |                                                    |
+                               | Marque 'X'                                          |
+                               |      _       Empenho Programado                    |
+    01-Apropriacao do Empenho |       X       Empenho                               |
+    02-Anulacao do Empenho     |                                                    |
+    03-Reforco do Empenho      |      _       CPF/CAPF                  Preencha os |campos de
+    04-Liquidacao da Despesa E |      _       CNPJ/CAPJ                  acordo com|as regras
+    05-Anulacao Saldo Liquidad |                                               descritas
+                                                                                    |
+                               |      _       Adiantamento (S/N)                    |
+                               |      _       Ressarcimento(S/N)                    |
+                               |                                                    |
+                               |      _       Contrato/Convenio Saida SIAFI (S/N) |
+                               |      _       Contrato Saida SIAD (S/N)             |
+            Opcao < 01 >       |      _       Cadastro de Obras do SIAFI (S/N)      |
+                               | -----------------PF3------PF6------------------ |
+    nter-PF1---PF2---PF3---PF4 |                  Volta     Sel                     |
+                     Volta     +-------------------------------------------------+
+                                              Volta Menu
+                                                                                    Seleciona Unidade
+Dados ilustrativos                             anterior
+                                                                                      Orçamentária
+
+
+
+
+Será exibida uma nova tela para preenchimento dos seguintes campos:
+
+Programa de Trabalho – Natureza da Despesa – Item – Fonte – Procedência – IPE – Unidade
+Programação do Gasto (se houver) – número do Credor – tipo de Empenho – Valor e o
+código do Ordenador de Despesa.
+
+UPG - Unidade Programação do Gasto
+     Este campo será preenchido para a unidade executora e a unidade Orçamentária que
+     utilizar esta opção de controle.
+
+Se o registro da Apropriação do Empenho for para o elemento/item de despesa “92” –
+Despesas de Exercícios Anteriores e o Poder for Executivo, as exigências das informações
+                                                                     4
+solicitadas na tela, obedecerão ao elemento/item de origem da despesa .
+
+Após o preenchimento dos campos tecle <enter> para continuar.
+
+
+
+
+4
+    Consultar elemento/item da despesa através do Subsistema 09 – CONSULTA/RELATÓRIO – Módulo 01 – TABELA – opção 01 –
+    Administração Interna – 07 – Elemento /Item de Despesa.
+                                                               MANUAL OPERACIONAL
+                                         Movimentação da Despesa – Execução da Despesa
+                                                              Apropriação do Empenho
+
+
+ NFCAEG03                    Estado de Minas Gerais                       PRODEMGE       11
+ VFCAEG03                        S I A F I - MG                         18/08/2009
+ MXXXXXX                 Registrar Apropriacao de Empenho                    15:33
+                                                                              2G37
+ Ano Exercicio: 2009            Nr. Documento:                Evento:
+ Unid. Executora: 0000000 – UNIDADE OPERACIONAL
+ Unid. Orcamentaria: 0000 – UNIDADE ORÇAMENTÁRIA
+        UO      Progr. Trabalho      Nat. Despesa   Item   Fonte Proc. IPE
+      0000             1595 0001       449051        02      25    1    1
+ Unid. Programacao Gasto:   001    -
+ CNPJ/CAPJ-Credor: 22222222 2222 22
+ Nome:
+ Tipo Empenho: E
+
+                                                             Adiantamento: N
+                                                             Ressarcimento: N
+ Cont/Conv Saida SIAFI/SIGCON:    N
+
+                                                         Valor: 1000
+ Ord. Despesa:   01         -
+ Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10---PF11---PF12
+             Anula Volta Manut        Sel              MenuP                Fim
+
+Dados ilustrativos
+
+
+
+Para a apropriação do empenho cujo elemento item da despesa for de Obras, informe no
+campo indicado o número sequencial da Obra e tecle <enter> para continuar.
+
+
+ 0139- INFORME SEQUENCIAL OBRA
+ NFCAEG03                    Estado de Minas Gerais                       PRODEMGE
+ VFCAEG03                        S I A F I - MG                         19/08/2009
+ MXXXXXX                 Registrar Apropriacao de Empenho                    08:52
+                                                                               2G37
+ Ano Exercicio: 2009           Nr. Documento:                 Evento: 0000 000
+ Unid. Executora: 0000000 – UNIDADE OPERACIONAL
+ Unid. Orcamentaria: 0000 – UNIDADE ORÇAMENTÁRIA
+
+            UO     Progr. Trabalho     Nat. Despesa Item Fonte Proc. IPE
+           0000 26 451 047 1595 0001      449051      02    25   1    1
+ Unid. Programacao Gasto: 1     - UNIDADE PROGRAMACAO GASTO
+ CNPJ/CAPJ-Credor: 22222222 2222 22
+ Nome: ROBERTO & ROBERTO LTDA
+ Tipo ilustrativos
+Dados  Empenho: E
+
+                                                          Adiantamento: N
+                                                          Ressarcimento: N
+ Contrato/Convenio Saida SIAFI:   S       Informe Nr. Seq. Obra: 1868
+
+                                                         Valor:            1000
+ Ord. Despesa: 01 – ORDENADOR DESPESA
+ Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10---PF11---PF12
+           Anula Volta Manut         Sel              MenuP                Fim
+
+
+Dados ilustrativos
+                                                                               MANUAL OPERACIONAL
+                                                              Movimentação da Despesa – Execução da Despesa
+                                                                                   Apropriação do Empenho
+
+
+Para apropriação do empenho cujo elemento/item da despesa exigir processo no SIAD,
+informe nos campos indicados o número do processo e o número da Especificação no SIAD.                                   12
+Em seguida tecle <enter> para continuar.
+
+    0004-CAMPO DE PREENCHIMENTO OBRIGATORIO.
+    NFCAEG03                    Estado de Minas Gerais                                   PRODEMGE
+    VFCAEG03                        S I A F I - MG                                     19/08/2009
+    MXXXXXX                 Registrar Apropriacao de Empenho                                12:24
+                                                                                              2G37
+    Ano Exercicio: 2009           Nr. Documento:                             Evento: 0000.000
+    Unid. Executora: 0000000 – UNIDADE OPERACIONAL
+    Unid. Orcamentaria: 0000 – UNIDADE ORÇAMENTÁRIA
+
+             UO      Progr. Trabalho      Nat. Despesa Item Fonte Proc. IPE
+            0000 26 122 701 2002 0001        449051      02      60    1    _
+    Unid. Programacao Gasto: 1     - UNIDADE PROGRAMACAO GASTO
+    CNPJ/CAPJ-Credor: 22222222 2222 22
+    Nome: ROBERTO & ROBERTO LTDA
+    Tipo Empenho: E
+    Nr. Processo SIAD (Un/Seq/Ano): 2001001 300___ 2009 Nr. Espec. SIAD: 4566_____
+                                                               Adiantamento: N
+                                                               Ressarcimento: N
+    Contrato/Convenio Saida SIAFI:    N       Informe Nr. Seq. Obra:     1868
+
+                                                            Valor:            1000
+    Ord. Despesa: 01 – ORDENADOR DESPESA
+    Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10---PF11---PF12
+                Anula Volta Manut        Sel              MenuP                Fim
+
+
+Dados ilustrativos
+
+
+
+Se for indicado “S” no campo da tela inicial da apropriação de Empenho “Contrato/Convênio
+                                                                                   5
+SIAFI’ ou o órgão não pertencenter ao Poder Executivo e na tabela de elemento/item exigir
+contrato/convenio, deverá ser informado nos campos indicados o tipo e o número do
+Contrato/Convênio de Saída.
+
+Se a fonte exigir contrato/convênio de entrada ou se a procedência for 3, informar o tipo e
+número do Contrato de Entrada.
+
+No caso de especificação SIAD/PORTAL o contrato de saída será enviado pela rotina de
+integração.
+
+O contrato de entrada será enviado pela rotina de integração somente para os processos de
+compra de 2009. Nos processos anteriores a 2009, os contratos de entradas serão validados
+se estiverem contemplados no processo de compra.
+
+
+
+
+5
+    Consultar elemento/item da despesa através do Subsistema 09 – CONSULTA/RELATÓRIO – Módulo 01 – TABELA – opção 01 –
+    Administração Interna – 07 – Elemento /Item de Despesa.
+                                                                                MANUAL OPERACIONAL
+                                                              Movimentação da Despesa – Execução da Despesa
+                                                                                   Apropriação do Empenho
+
+     NFCAEG03                    Estado de Minas Gerais                        PRODEMGE
+     VFCAEG03                        S I A F I - MG                          19/08/2009                                  13
+     MXXXXXX                 Registrar Apropriacao de Empenho                     10:33
+             +-----------------------------------------------------------------+ 37
+     Ano Exe |   UO: 0000 - Unid. Executora: 0000000                               |
+     Unid. E |                      Contrato/Convenio Saida                        |
+     Unid. O |                                                                     |
+             |   Tipo: 2_ / 2_ -                                                   |
+             |   Nr. Contrato/Convenio: 31_____                                    |
+           2 |                                                                     |
+     Unid. P |                                                                     |
+     CNPJ/CA |                                                                     |
+     Nome: T |                     Contrato/Convenio Entrada                       |
+     Tipo Em |                                                                     |
+             |   Tipo: 5_ / __ -                                                   |
+             |   Nr. Contrato: 1856___                                             |
+             |                                                                     |
+     Contrat | --------------------------PF3------PF6------------------------- |
+             |                           Volta       Sel                           |
+             +-----------------------------------------------------------------+
+     Ord. Despesa: 01 – ORDENADOR DE DESPESA                 Seleciona tipo de
+                                          Volta Menu
+     Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10---PF11---PF12
+                                                             Contrato/Convênio
+                 Anula Volta Manut          anterior
+                                          Sel              MenuP                    Fim
+
+
+Dados ilustrativos
+
+
+O número da Especificação SIAFI-MG será exigido de acordo com a exigência do
+             6
+elemento/item para os órgãos não pertencentes ao Poder Executivo e para
+Contrato/Convênio de Obras cadastradas no SIAFI-MG anterior a 2009. Após o
+preenchimento tecle <enter> para continuar.
+
+
+     0004-CAMPO DE PREENCHIMENTO OBRIGATORIO.
+     NFCAEG03                    Estado de Minas Gerais                                    PRODEMGE
+     VFCAEG03                        S I A F I - MG                                      19/08/2009
+     MXXXXXX                 Registrar Apropriacao de Empenho                                 08:54
+                                                                                                2G37
+     Ano Exercicio: 2009           Nr. Documento:                              Evento: 0000.000
+     Unid. Executora: 0000000 – UNIDADE OPERACIONAL
+     Unid. Orcamentaria: 0000 – UNIDADE ORÇAMENTÁRIA
+
+              UO      Progr. Trabalho      Nat. Despesa Item Fonte Proc. IPE
+             0000 26 122 701 2002 0001        449051      02     60    1    _
+     Unid. Programacao Gasto: 1    - UNIDADE PROGRAMACAO GASTO
+     CNPJ/CAPJ-Credor: 22222222 2222 22
+     Nome: ROBERTO & ROBERTO LTDA
+     Tipo Empenho: E
+     Numero Especificacao Siafi:      01_____
+                                                               Adiantamento: N
+       Licitacao :                                             Ressarcimento: N
+       Contrato/Convenio Saida SIAFI:    S (S/N) Informe Nr. Seq. Obra:    1868
+
+                                                             Valor:            1000
+     Ord. Despesa: 01 – ORDENADOR DESPESA
+     Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10---PF11---PF12
+                 Anula Volta Manut        Sel              MenuP                Fim
+
+Dados ilustrativos
+
+
+
+
+6
+    Consultar elemento/item da despesa através do Subsistema 09 – CONSULTA/RELATÓRIO – Módulo 01 – TABELA – opção 01 –
+    Administração Interna – 07 – Elemento /Item de Despesa.
+                                                                             MANUAL OPERACIONAL
+                                                     Movimentação da Despesa – Execução da Despesa
+                                                                          Apropriação do Empenho
+
+                                                                                                             7
+Para o elemento/item da despesa que exigir Licitação, informe a modalidade de licitação e
+tecle <enter> para continuar. Se o órgão utilizar especificação SIAD essa modalidade será                             14
+enviada pelo processo da integração.
+
+Para a opção modalidade de licitação
+
+Concorrência - Tomada de Preços - Carta Convite - Concurso, Leilão - Pregão - Compra
+Direta - Registro de Preços - Carta Convite (BIRD)
+
+Informe no campo indicado o número da Licitação e o número do Processo.
+
+    NFCAEG03                     Estado de Minas Gerais                   PRODEMGE
+    VFCAEG03                         S I A F I - MG                     19/08/2009
+    MXXXXXX                 Registra +------------------------------------------+
+                                      | Elemento/Item exige Licitacao           |
+    Ano Exercicio: 2009            Nr |                                         |
+    Unid. Executora: 0000000 - UNIDAD| Marque      Modalidade Licitacao         |
+    Unid. Orcamentaria: 0000 - UNIDAD|     'X'                                  |
+                                      |     _     CONCORRENCIA                  |
+           UO      Progr. Trabalho    |     _     TOMADA DE PRECOS              |
+          0000 26 122 701 2002 0001 |       _     CONVITE                       |
+    Unid. Programacao Gasto: 1     - |      _     CONCURSO                      |
+    CNPJ/CAPJ-Credor: 22222222 2222 |       _     LEILAO                        |
+    Nome: ROBERTO E ROBERTO LTDA      |     _     PREGAO                        |
+    Tipo Empenho: E                   |     _     COMPRA DIRETA                 |
+    Numero Especificacao Siafi:       |     X     DISPENSA                      |
+                                      |     _     INEXIGIBILIDADE               |
+    Licitacao :                       |     _     REGISTRO DE PRECOS            |
+    Contrato/Convenio Saida SIAFI:    |     _     CARTA CONVITE BIRD            |
+                                      |                                         |
+                                      |   Nr. Licitacao:                        |
+    Ord. Despesa: 01 – ORDENADOR DESP|    Nr. Processo:                         |
+    Enter-PF1---PF2---PF3---PF4---PF5+------------------------------------------+
+                Anula Volta Manut         Sel              MenuP               Fim
+
+
+Dados ilustrativos
+
+
+
+Para a opção “Dispensa”
+
+                                                                                                   8
+Serão demonstrados na tela os códigos com descrição da Dispensa da Licitação .
+
+Essa tabela é definida conforme critérios adotados através da Lei nº 8.666 de 21/06/93 e
+definições da Coordenação do SIAD através da Superintendência Central de Recursos
+Logísticos e Patrimônio/SEPLAG.
+
+
+
+
+7
+    Consultar através do subsistema 09 – CONSULTA/RELATÓRIO, módulo 01 – TABELA, opção 01 – ADMINISTRAÇÃO INTERNA –
+    11 - Modalidade de Licitação.
+8
+    Consultar através do subsistema 09 – CONSULTA/RELATÓRIO, módulo 01 – TABELA, opção 01 – ADMINISTRAÇÃO INTERNA –
+    12 - Dispensa de Licitação.
+                                                                                   MANUAL OPERACIONAL
+                                                               Movimentação da Despesa – Execução da Despesa
+                                                                                    Apropriação do Empenho
+
+
+Marque “X” no campo indicado, conforme exemplo a seguir, o código desejado e tecle
+<enter> para continuar.                                                                                                   15
+
+     NFCAEG03                     Estado de Minas Gerais                        PRODEMGE
+     VFCAEG03                           S I A F I - MG                        19/08/2009
+     MXXXXX +---------------------------------------------------------------------+
+            |                                                                          |
+     Ano Ex | 139 - Informe o Código da Dispensa da Licitacao                          |
+     Unid. |               Dispensa Licitacao          Pag.: 1                         |
+     Unid. |                                                                           |
+            | Marque Cod.      Descricao                                               |
+            |   'X'                                                                    |
+            |                                                                          |
+     Unid. |     X    1    -   OBRAS E SERVICOS ENGENHARIA ATE R$ 15.000,00            |
+     CNPJ/C |    _    2    -   COMPRAS E SERVICOS(EXCETO ENGENHARIA) ATE R$ 8.000 |
+     Nome: |     _    3    -   CASOS DE GUERRA/GRAVE PERTUBACAO DA ORDEM               |
+     Tipo E |    _    4    -   CASOS DE EMERGENCIA/CALAMIDADE PUBLICA                  |
+     Numero |    _    5    -   AUSENCIA DE INTERESSADOS A LICITACAO ANTERIOR           |
+            |    _    6    -   CASOS DE INTERVENCAO DA UNIAO NA ECONOMIA               |
+     Licita |    _    7    -   SUPERVALORIZACAO P/PARTE DOS PARTICIPANTES LICITAC |
+     Contra |    _    8    -   NEGOCIOS ENTRE ORGAOS OU ENTIDADES PUBLICAS             |
+            |    _    9    -   RISCO DE COMPROMETIMENTO DA SEGURANCA NACIONAL          |
+            | -----------------------PF3------PF7-------PF8---------------------- |
+     Ord. D |                          Volta     -Pag   +Pag                           |
+     Enter-P+---------------------------------------------------------------------+
+                                                                      Exibe
+                 Anula Volta Manut           Sel              MenuP  páginas         Fim
+                             Volta Menu                 Exibe       posteriores
+                               anterior                páginas
+Dados ilustrativos                                                    anteriores
+
+
+
+
+Para o registro da Apropriação do Empenho de credor Pessoa Física será solicitado o número
+                                                                            9
+NIT/PIS/PASEP – de acordo com as exigências do Elemento de Despesa/Item .
+
+Caso o credor – Pessoa Física não possua o número do NIT/PIS/PASEP associado ao seu
+                                10
+CPF na Tabela de Credor/Devedor , quando do registro do empenho, informar o mesmo no
+campo correspondente. Após a confirmação do registro do empenho o número do
+NIT/PIS/PASEP será associado automaticamente ao CPF informado na Tabela de
+Credor/Devedor.
+
+Para o credor - Pessoa Física que possua NIT/PIS/PASEP já associado o mesmo é
+recuperado automaticamente.
+
+Se no elemento/item o campo referente à NIT/PIS/PASEP for igual a “N” não será exigido o
+preenchimento no Empenho.
+
+
+Se o credor não possuir o número do NIT/PIS/PASEP informe no campo indicado e tecle
+<enter> para continuar.
+
+9
+    Consultar elemento/item da despesa através do Subsistema 09 – CONSULTA/RELATÓRIO – Módulo 01 – TABELA – opção 01 –
+     Administração Interna – 07 – Elemento /Item de Despesa.
+
+10
+     Consultar Tabela de Credor/Devedor através do Subsistema 09 – CONSULTA/RELATÓRIO – Módulo 01 – TABELA – opção 04 –
+     Operacional – 01 – Credor/Devedor.
+                                                                               MANUAL OPERACIONAL
+                                                          Movimentação da Despesa – Execução da Despesa
+                                                                               Apropriação do Empenho
+
+
+ 0139- OPCIONAL PARA UO/ELEMENTO,TECLAR ENTER SE NAO HOUVER INFORMACAO.
+ NFCAEG03                    Estado de Minas Gerais                    PRODEMGE
+                                                                                                                          16
+ VFCAEG03                        S I A F I - MG                      21/09/2009
+ MXXXXXX                 Registrar Apropriacao de Empenho                 11:13
+                                                                            2G37
+ Ano Exercicio: 2009           Nr. Documento:              Evento: 0000.000
+ Unid. Executora: 0000000 – UNIDADE OPERACIONAL
+ Unid. Orcamentaria: 0000 – UNIDADE ORCAMENTARIA
+
+               UO         Progr. Trabalho             Nat. Despesa   Item   Fonte Proc. IPE
+              0000                7803 0001              339091       02      10    9    _
+
+ CPF/CAPF-Credor: 888888888 88
+ Nome: MARIA DA SILVA
+ Tipo Empenho:     NIT/PIS/PASEP:
+
+                                                                            Adiantamento: N
+                                                                            Ressarcimento: N
+ Contrato/Convenio Saida SIAFI:                  N
+                                                          Valor:
+ Ord. Despesa: 01   -
+ Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10---PF11---PF12
+             Anula Volta Manut        Sel              MenuP                Fim
+
+Dados ilustrativos
+
+
+
+Se o elemento/item for “SENTENÇA JUDICIAL” preencha nos campos indicados o tipo do
+tribunal, ano e número do precatório. Em seguida tecle <enter> para continuar.
+
+As regras para contabilização de empenhos de Sentença Judicial estão estabelecidas na
+                                  11
+Tabela de Elemento/item de Despesa , conforme abaixo:
+
+
+
+          SENTENÇA JUDICIAL:
+
+           “S” – Exige o número do precatório registrado no SIAFI-MG
+
+
+
+          CONTAB.SENTENÇA JUDICIAL:
+
+          “S” – Define se o documento a ser registrado irá promover registros contábeis
+          vinculados a Sentença Judicial.
+
+
+
+
+11
+     Consultar elemento/item da despesa através do Subsistema 09 – CONSULTA/RELATÓRIO – Módulo 01 – TABELA – opção 01 –
+      Administração Interna – 07 – Elemento /Item de Despesa.
+                                                                     MANUAL OPERACIONAL
+                                              Movimentação da Despesa – Execução da Despesa
+                                                                   Apropriação do Empenho
+
+
+ NFCAEG03                         Estado de Minas Gerais                       PRODEMGE
+ VFCAEG03                             S I A F I - MG                         21/09/2009
+                                                                                              17
+ MXXXXXX                      Registrar Apropriacao de Empenho                    11:31
+                                                                                    2G37
+ Ano Exercicio: 2009           Nr. Documento:                      Evento: 0000.000
+ Unid. Executora: 0000000 – UNIDADE OPERACIONAL
+ Unid. Orcamentaria: 0000 – UNIDADE ORCAMENTARIA
+
+             UO         Progr. Trabalho     Nat. Despesa   Item   Fonte Proc. IPE
+            0000     28 846 702 7803 0001      339091       02      10    9    _
+
+ CPF/CAPF-Credor: 888888888 88
+ Nome: MARIA DA SILVA
+ Tipo Empenho: E   NIT/PIS/PASEP:
+                                                                   Adiantamento: N
+                                                                  Ressarcimento: N
+ Contrato/Convenio Saida SIAFI:   N
+ Sentenca Judicial: Tipo Tribunal: 01 Ano Precat.: 2009           Nr. Precat.:002
+                                                                  Valor:      1
+ Ord. Despesa: 01    - RITA
+ Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10---PF11---PF12
+            Anula Volta Manut        Sel              MenuP                Fim
+
+
+
+Dados ilustrativos
+
+
+Caso haja autorização para empenhar credor em situação irregular será necessário o
+preenchimento da justificativa no processo de registro de empenho conforme tecle abaixo.
+
+Preencha a justificativa da autorização e tecle <PF5> para confirmar ou tecle <PF2> para
+anular.
+ APOS PREENCHIMENTO DA TELA TECLAR PF5 (CONF.) OU PF2 (ANULA)
+ NFCAEG03                    Estado de Minas Gerais                    PRODEMGE
+ VFCAEG3F                         S I A F I - MG                     18/08/2009
+ MXXXXXX      Registrar Justificativa da Autorizacao para Fornecedor       16:56
+                     com Credenciamento em Situacao Irregular               2G37
+ Ano Exercicio: 2009       Nr. Autorizacao:       6
+ CNPJ: 22222222 2222 22 – ROBERTO & ROBERTO LTDA
+ ----------------------------------------------------------------------------
+                            Resolucao Conjunta 6214
+ Autorizacao para empenhar para fornecedor com Credenciamento em situacao irre-
+ gular conforme Resolucao Conjunta numero 6214 de 14/05/2007 - SEPLAG/SEF/
+ AUGE.
+ ------------------------- Justificativa da Autorizacao-----------------------
+    AUTORIZAÇÃO PARA EMPENHAR FORNECEDOR COM CREDENCIAMENTO EM SITUACAO
+    IRREGULAR CONFORME RESOLUCAO CONJUNTA 6.214/07 _______________________
+    ______________________________________________________________________
+    ______________________________________________________________________
+    ______________________________________________________________________
+    ______________________________________________________________________
+    ______________________________________________________________________
+    ______________________________________________________________________
+    ______________________________________________________________________
+ Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10--PF11--PF12--
+             Anula             Conf                    MenuP              Fim
+
+
+Dados ilustrativos
+                                                             MANUAL OPERACIONAL
+                                         Movimentação da Despesa – Execução da Despesa
+                                                              Apropriação do Empenho
+
+
+A partir da tela “Histórico Padrão” o registro da apropriação do empenho será comum para
+qualquer opção selecionada.                                                                 18
+
+Será exibida relação com os Históricos Padrões cadastrados no sistema. Selecione com “X”
+no campo indicado o histórico padrão relacionado ao registro do documento e tecle <enter>
+para continuar.
+
+  +--------------------------------------------------------------------------+
+  | Historico - APROPRIACAO DE EMPENHO DA DESPESA                    Pag.: 1 |
+  |                                                                          |
+  | Ano Exercicio: 2009                                                      |
+  | UE: 0000000 – UNIDADE OPERACIONAL                                        |
+  |                                                                          |
+  |                                                                          |
+  | Marque                    Historico Padrao                               |
+  |   'X'                                                                    |
+  |    _   APROPRIACAO EMPENHO - PESSOAL E ENCARGOS SOCIAIS                  |
+  |    _   APROPRIACAO EMPENHO - JUROS E ENCARGOS DA DIVIDA                  |
+  |    X   APROPRIACAO EMPENHO - OUTRAS DESPESAS CORRENTES                   |
+  |    _   APROPRIACAO EMPENHO - INVESTIMENTOS                               |
+  |    _   APROPRIACAO EMPENHO - INVERSOES FINANCEIRAS                       |
+  |    _   APROPRIACAO EMPENHO - AMORTIZACAO DA DIVIDA                       |
+  |                                                                          |
+  |                                                                          |
+  |                                                                          |
+  |                                                                          |
+  | ------------------------ PF5---FP7---PF8-------------------------------- |
+  |                          Conf -Pag +Pag                                  |
+  +--------------------------------------------------------------------------+
+            Anula Volta Manut        Sel              MenuP                Fim
+
+
+Dados ilustrativos
+
+
+A seguir exibirá a mensagem para confirmação ou não da seleção do histórico. Tecle <PF5>
+para confirmar ou tecle <enter> para refazer a seleção.
+
+  +--------------------------------------------------------------------------+
+  | 0130-TECLE PF5 PARA CONFIRMAR OU 'ENTER' PARA REFAZER A SELECAO.         |
+  | Historico - APROPRIACAO DE EMPENHO DA DESPESA                    Pag.: 1 |
+  |                                                                          |
+  | Ano Exercicio: 2009                                                      |
+  | UE: 0000000 – UNIDADE OPERACIONAL                                        |
+  |                                                                          |
+  |                                                                          |
+  | Marque                    Historico Padrao                               |
+  |   'X'                                                                    |
+  |    _   APROPRIACAO EMPENHO - PESSOAL E ENCARGOS SOCIAIS                  |
+  |    _   APROPRIACAO EMPENHO - JUROS E ENCARGOS DA DIVIDA                  |
+  |    X   APROPRIACAO EMPENHO - OUTRAS DESPESAS CORRENTES                   |
+  |    _   APROPRIACAO EMPENHO - INVESTIMENTOS                               |
+  |    _   APROPRIACAO EMPENHO - INVERSOES FINANCEIRAS                       |
+  |    _   APROPRIACAO EMPENHO - AMORTIZACAO DA DIVIDA                       |
+  |                                                                          |
+  |                                                                          |
+  |                                                                          |
+  | ------------------------ PF5---FP7---PF8-------------------------------- |
+  |                          Conf -Pag +Pag                                  |
+  +--------------------------------------------------------------------------+
+            Anula Volta Manut        Sel              MenuP                Fim
+
+
+Dados ilustrativos
+                                                              MANUAL OPERACIONAL
+                                          Movimentação da Despesa – Execução da Despesa
+                                                               Apropriação do Empenho
+
+
+Preencha a descrição do histórico de referência e tecle <enter> para continuar.
+                                                                                          19
+   +-------------------------------------------------------------------------+
+   |      Historico - APROPRIACAO DE EMPENHO DA DESPESA                      |
+   |                                                                         |
+   | Ano Exercicio: 2009                                                     |
+   | UE: 0000000 – UNIDADE OPERACIONAL SSSSS                                 |
+   |                                                                         |
+   | Historico Padrao: 3                                                     |
+   | APROPRIACAO EMPENHO - OUTRAS DESPESAS CORRENTES                         |
+   |                         Historico de Referencia                         |
+   |    REGISTRA APROPRIAÇÃO DE EMPENHO ____________________________________ |
+   |    ____________________________________________________________________ |
+   |    ____________________________________________________________________ |
+   |    ____________________________________________________________________ |
+   |    ____________________________________________________________________ |
+   |    ____________________________________________________________________ |
+   |    ____________________________________________________________________ |
+   |    ____________________________________________________________________ |
+   |    ____________________________________________________________________ |
+   |    ____________________________________________________________________ |
+   |                                                                         |
+   | ------------------------------ PF5 ------------------------------------ |
+   |                                Conf                                     |
+   +-------------------------------------------------------------------------+
+
+
+Dados ilustrativos
+
+
+Exibirá a mensagem para confirmação ou não do registro do histórico. Tecle <PF5> para
+confirmar ou tecle <enter> para refazer o histórico.
+
+  +-------------------------------------------------------------------------+
+  |0130-TECLE PF5 PARA CONFIRMAR OU 'ENTER' REFAZER O HISTORICO.            |
+  |      Historico - APROPRIACAO DE EMPENHO DA DESPESA                      |
+  |                                                                         |
+  | Ano Exercicio: 2009                                                     |
+  | UE: 0000000 – UNIDADE OPERACIONAL                                       |
+  |                                                                         |
+  | Historico Padrao: 3                                                     |
+  | APROPRIACAO EMPENHO - OUTRAS DESPESAS CORRENTES                         |
+  |                         Historico de Referencia                         |
+  |    REGISTRA APROPRIAÇÃO EMPENHO________________________________________ |
+  |    ____________________________________________________________________ |
+  |    ____________________________________________________________________ |
+  |    ____________________________________________________________________ |
+  |    ____________________________________________________________________ |
+  |    ____________________________________________________________________ |
+  |    ____________________________________________________________________ |
+  |    ____________________________________________________________________ |
+  |    ____________________________________________________________________ |
+  |    ____________________________________________________________________ |
+  |                                                                         |
+  | ------------------------------ PF5 ------------------------------------ |
+  |                                Conf                                     |
+  +-------------------------------------------------------------------------+
+
+
+Dados ilustrativos
+                                                              MANUAL OPERACIONAL
+                                          Movimentação da Despesa – Execução da Despesa
+                                                               Apropriação do Empenho
+
+
+Será exibida a mensagem para confirmação ou não do registro da apropriação do empenho.
+Tecle <PF5> para confirmar ou tecle <PF2> para anular o registro. Para conferência dos           20
+dados informados tecle <enter>.
+
+   0130-TECLE PF5 P/ CONFIRMAR OU PF2 P/ ANULAR OU ENTER P/ VER PROXIMA TELA.
+
+  NFCAEG03                    Estado de Minas Gerais                     PRODEMGE
+  VFCAEG0C                        S I A F I - MG                       19/08/2009
+  MXXXXXX                 Registrar Apropriacao de Empenho                  10:14
+                                                                              2G37
+  Ano Exercicio: 2009           Nr. Documento:               Evento: 0000.000
+  Unid. Executora: 0000000 – UNIDADE OPERACIONAL
+  Unid. Orcamentaria: 0000 – UNIDADE ORCAMENTARIA
+
+           UO      Progr. Trabalho      Nat. Despesa Item Fonte Proc.    I
+          0000   26 122 701 2001 0001       339030     05    60   1      0
+  Unid. Programacao Gasto:     1 – UNIDADE PROGRAMACAO GASTO
+  CNPJ/CAPJ-Credor: 22222222 2222 22
+  Nome: ROBERTO & ROBERTO LTDA
+
+  Tipo Empenho: E
+
+                                                              Adiantamento: N
+                                                              Ressarcimento: N
+
+                                                    Valor:                10,00
+  Ord. Despesa: 01 – ORDENADOR DESPESA
+  Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10---PF11---PF12
+              Anula            Conf                    MenuP Info           Fim
+
+Dados ilustrativos
+
+
+Teclando <enter> serão exibidos os dados do contrato/convênio de saída e de entrada (se
+houver), para conferência. Tecle <enter> para voltar à tela anterior ou confirme o registro da
+apropriação do empenho a partir desta tela, teclando <PF5> para confirmar ou teclando
+<PF2> para anular o registro.
+
+  0130-TECLE PF5 PARA CONFIRMAR OU PF2 P/ ANULAR OU ENTER PARA VER PROXIMA TELA
+  NFCAEG03                     Estado de Minas Gerais                    PRODEMGE
+  VFCAEG0D                         S I A F I - MG                      19/08/2009
+  MXXXXXX                  Registrar Apropriacao de Empenho                 10:16
+                                                                              2G37
+  Ano Exercicio: 2009            Nr. Documento:              Evento: 0000.000
+  Unid. Executora: 0000000 – UNIDADE OPERACIONAL
+  Unid. Orcamentaria: 0000 – UNIDADE ORCAMENTARIA
+  Unid. Programacao Gasto:     1 – UNIDADE PROGRAMACAO GASTO
+
+                     -
+
+
+    Contrato/Convenio Saida:
+    Tipo:   XX - XX
+    Numero: XXXXXXX
+
+    Contrato/Convenio Entrada:
+    Tipo:   XX -XX
+    Numero:XXXXXXX
+  Ord. Despesa: 01 – ORDENADOR DESPESA
+  Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10---PF11---PF12
+              Anula             Conf                   MenuP Info           Fim
+
+
+Dados ilustrativos
+                                                                    MANUAL OPERACIONAL
+                                                 Movimentação da Despesa – Execução da Despesa
+                                                                      Apropriação do Empenho
+
+
+O registro da apropriação do empenho será finalizado, gerando número de documento e
+exibirá a seguinte mensagem:                                                                     21
+
+      INCLUSÃO EFETUADA. TECLE ENTER PARA ENVIAR PARA A ASSINATURA
+      DIGITAL - Para o Ordenador de Despesa que possui Certificação Digital.
+
+      INCLUSÃO EFETUADA. Para o Ordenador de Despesa que não possui Certificação
+      Digital.
+
+    REGISTRO EFETUADO, TECLE ENTER PARA ENVIAR PARA A ASSINATURA DIGITAL
+    NFCAEG03                    Estado de Minas Gerais                     PRODEMGE
+    VFCAEG0C                        S I A F I - MG                       20/05/2010
+    M000000                 Registrar Apropriacao de Empenho                  16:51
+                                                                               2G37
+    Ano Exercicio: 2010           Nr. Documento: 0000006      Evento: 0502.001
+    Unid. Executora: 1250002 - DIR. DE FINANCAS PMMG - OPERACIONAL
+    Unid. Orcamentaria: 1251 - PMMG
+
+            UO         Progr. Trabalho      Nat. Despesa   Item   Fonte Proc.   I
+           1251      06 122 701 2001 0001       339036      20      60    1     0
+
+    CNPJ/CAPJ-Credor: 02345561     0001     58
+    Nome: ADILSON DE ARAUJO
+
+    Tipo Empenho: E
+                                                                     Adiantamento: N
+                                                                     Ressarcimento: N
+
+                                                     Valor:                 1,00
+   Ord. Despesa: 01     - ANDREA DA SILVA
+  Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10---PF11---PF12-
+             Anula                                     MenuP Info           Fim
+
+
+Dados ilustrativos
+
+
+Ao teclar <enter> para envio do documento para a assinatura digital, exibirá a mensagem que
+a transmissão foi efetuada com sucesso.
+  NFCAEG03                        Estado de Minas Gerais                  PRODEMGE
+  VFCAEG0C                            S I A F I - MG                    20/05/2010
+  M000000                     Registrar Apropriacao de Empenho               16:51
+                                                                              2G37
+   Ano Exercicio: 2010           Nr. Documento: 0000006      Evento: 0502.001
+   Unid. Executora: 1250002 - DIR. DE FINANCAS PMMG - OPERACIONAL
+   Unid. Orcamentaria: 1251 - PMMG
+   +---------------------------------------------------------------------------+
+ |                             MENSAGEM                                        |
+ |                                                                             |
+ |                                                                             |
+ |          TRANSMISSAO EFETUADA COM SUCESSO PARA ASSINATURA DIGITAL           |
+ |                        TECLE <ENTER> PARA CONTINUAR                         |
+ |                                                                             |
+ |                                                                             |
+ |                                                                             |
+ +---------------------------------------------------------------------------+
+                                            Valor:                 1,00
+   Ord. Despesa: 01     - ANDREA DA SILVA
+ Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10---PF11---PF12-
+             Anula                                      MenuP Info           Fim
+
+
+Dados ilustrativos
+                                                            MANUAL OPERACIONAL
+                                        Movimentação da Despesa – Execução da Despesa
+                                                             Apropriação do Empenho
+
+
+Para efetuar novo registro de empenho tecle <enter>, ou tecle <enter> seguido do <PF3>
+para voltar ao MENU Movimentação da Despesa – Execução da Despesa.                           22
+
+
+6.4 – Registro Apropriação de Empenho Programado
+
+
+
+O registro através desta opção – Empenho Programado possibilitará ao usuário registrar
+vários empenhos com fixação ou combinação de determinados campos Esta opção poderá
+ser utilizada tanto para órgãos do Poder Executivo quanto para os órgãos não pertencentes
+ao Poder Executivo.
+
+Os critérios para o registro através desta opção serão os mesmos para a opção “Empenho”.
+
+O preenchimento para a programação do registro do empenho deverá obedecer às seguintes
+regras:
+
+Campos fixos:
+
+      Por programa de trabalho – informe somente o programa de trabalho;
+
+      Por Natureza Despesa/Item – informe a Natureza Despesa e o Item;
+
+      Por Fonte Procedência/IPE – informe a Fonte – Procedência e o IPE (Indicador do
+       Projeto Estruturador);
+
+      Por Credor – Informe o código identificador do credor - CPF/CNPF (Pessoa Física ou
+       Jurídica);
+
+      Por Tipo de Empenho – Informe o tipo de Empenho (Estimativo – Ordinário ou
+       Global).
+
+
+Combinações:
+
+      Número da Especificação mais número do credor (somente para os órgãos que
+       utilizam o SIAD);
+
+      Valor mais a natureza despesa/item e o tipo de empenho;
+
+      Histórico (histórico padrão) mais a Natureza Despesa/Item – tipo empenho e o valor.
+                                                               MANUAL OPERACIONAL
+                                          Movimentação da Despesa – Execução da Despesa
+                                                               Apropriação do Empenho
+
+
+No exemplo a seguir foi fixado o programa de trabalho e o código identificador do credor –
+Pessoa Jurídica. Após o preenchimento dos campos, teclar <PF5> para continuar.                  23
+
+ NFCAE051                   Estado de Minas Gerais                    PRODEMGE
+ VFCAE051                       S I A F I - MG                      02/07/2009
+ MXXXXXX                    Movimentacao da Despesa                      14:28
+ ANO: 2009                 +-------------------------------------------------+
+                                                                           Preencha os campos
+ UE: 1250002              +--------------------------------------------------+
+                                                                            conforme indicado
+                          |           Programacao de Empenho                  |
+                          |                                                   |
+                          | Unid. Orcamentaria: 1251                          |
+                          |                                                   |
+   01-Apropriacao do Empen| 01 - Progr. Trabalho:               2001 0001     |
+   02-Anulacao do Empenho | 02 - Nat. Despesa:       ______                   |
+   03-Reforco do Empenho | 03 - Item:                __                       |
+   04-Liquidacao da Despes| 04 - Fonte Proc./IPE:    __ _ 0                   |
+   05-Anulacao Saldo Liqui| 05 - CNPJ/CAPJ-CREDOR:   02345561 0001 58         |
+                          | 06 - Tipo Empenho:       _                        |
+                          | 07 - Nr. Especificacao: _______                   |
+                          | 08 - Valor:              _______________          |
+                          | 09 - Historico:          _                        |
+                          |                                                   |
+           Opcao < 01 >   | --------PF2------PF3------PF4------PF5--------    |
+                          |         Anula    Volta    Manut    Conf           |
+                    Volta +-------------------------------------------------+
+
+
+
+Dados ilustrativos
+
+
+
+O campo referente ao “Programa de Trabalho” será preenchido automaticamente com os
+dados complementares do mesmo, exibindo também a mensagem para confirmação ou não
+do registro. Tecle <PF5> para confirmar ou tecle <PF2> para anular o registro.
+
+    0017-TECLE PF5 PARA CONFIRMAR OU PF2 PARA ANULAR.
+    NFCAEG03                    Estado de Minas Gerais                     PRODEMGE
+    VFCAEG03                        S I A F I - MG                      21/05/2010
+    M000000                 Registrar Apropriacao de Empenho                  17:12
+                                                                               2G38
+    Ano Exercicio: 2010      +- +------------------------------------------------+
+    Unid. Executora: 1250002 | |            Programacao de Empenho                |
+    Unid. Orcamentaria: 1251 | |                                                  |
+                             | | Unid. Orcamentaria: 1251                         |
+           UO      Progr. Tr | |                                                  |
+          1251 06 122 701 2 | | 01 - Progr. Trabalho:      06 122 701 2001 0001 |
+                             | | 02 - Nat. Despesa:        ______                 |
+    CNPJ/CAPJ-Credor: 222222 | | 03 - Item:                __                     |
+    Nome:                    | | 04 - Fonte Proc./IPE:     __ _ 0                 |
+    Tipo Empenho: E          | | 05 - CNPJ/CAPJ-CREDOR:    02345561 0001 58       |
+                             | | 06 - Tipo Empenho:        _                      |
+                             | | 07 - Numero Compra SIAD: _______ ______ ____     |
+                             | |       Nr. Especificacao : _________              |
+    Contrato/Convenio Saida | | 08 - Valor:                _______________        |
+                             | | 09 - Historico:           _                      |
+                             | |                                                  |
+    Ord. Despesa: 01         | | --------PF2------PF3------PF4------PF5-------- |
+   Enter-PF1---PF2---PF3---P +- |         Anula    Volta    Manut    Conf         |
+              Anula Volta Manu +------------------------------------------------+
+
+
+
+Dados ilustrativos
+                                                                     MANUAL OPERACIONAL
+                                               Movimentação da Despesa – Execução da Despesa
+                                                                    Apropriação do Empenho
+
+
+A seguir informe nos campos indicados o código da natureza da despesa, item, fonte,
+procedência e o IPE, tipo de empenho, valor e o número do Ordenador de Despesa. Para           24
+continuar tecle <enter>.
+
+   NFCAEG03                      Estado de Minas Gerais                          PRODEMGE
+   VFCAEG03                          S I A F I - MG                            21/05/2010
+   M000000                   Registrar Apropriacao de Empenho                       17:12
+                                                                                     2G38
+   Ano Exercicio: 2010           Nr. Documento:              Evento:
+   Unid. Executora: 1250002 - DIR. DE FINANCAS PMMG - OPERACIONAL
+   Unid. Orcamentaria: 1251 - PMMG
+
+           UO       Progr. Trabalho         Nat. Despesa   Item   Fonte Proc. IPE
+          1251   06 122 701 2001 0001          339036       20      60    1    0
+
+   CNPJ/CAPJ-Credor: 22222222   2222    59
+   Nome:
+   Tipo Empenho: e
+
+                                                                  Adiantamento: N
+                                                                  Ressarcimento: N
+   Contrato/Convenio Saida SIAFI:       N
+
+                                                         Valor: 100
+   Ord. Despesa: 01         -
+  Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10---PF11---PF12-
+             Anula Volta Manut        Sel              MenuP                Fim
+
+
+Dados ilustrativos
+
+
+
+Será exibida relação com os Históricos Padrões cadastrados no sistema. Selecione com “X”
+no campo indicado o histórico padrão relacionado ao registro do documento e tecle <enter>
+para continuar.
+
+     +--------------------------------------------------------------------------+
+   N |                                                                          |
+   V | Historico - APROPRIACAO DE EMPENHO DA DESPESA                    Pag.: 1 |
+   M |                                                                          |
+     | Ano Exercicio: 2010                                                      |
+   A | UE: 1250002 - DIR. DE FINANCAS PMMG - OPERACIONAL                        |
+   U |                                                                          |
+   U |                                                                          |
+     | Marque                    Historico Padrao                               |
+     |   'X'                                                                    |
+     |    _   APROPRIACAO EMPENHO - PESSOAL E ENCARGOS SOCIAIS                  |
+     |    _   APROPRIACAO EMPENHO - JUROS E ENCARGOS DA DIVIDA                  |
+   C |    X   APROPRIACAO EMPENHO - OUTRAS DESPESAS CORRENTES                   |
+   N |    _   APROPRIACAO EMPENHO - INVESTIMENTOS                               |
+   T |    _   APROPRIACAO EMPENHO - AMORTIZACAO DA DIVIDA                       |
+     |    _   APROPRIACAO EMPENHO - INVERSOES FINANCEIRAS                       |
+     |                                                                          |
+     |                                                                          |
+   C |                                                                          |
+     |                                                                          |
+     | ------------------------ PF5---FP7---PF8-------------------------------- |
+   O |                          Conf -Pag +Pag                                  |
+  En +--------------------------------------------------------------------------+
+             Anula Volta Manut        Sel              MenuP                Fim
+
+Dados ilustrativos
+                                                              MANUAL OPERACIONAL
+                                          Movimentação da Despesa – Execução da Despesa
+                                                               Apropriação do Empenho
+
+
+Para confirmar a seleção do Histórico Padrão tecle <PF5> ou tecle <enter> para refazer a
+seleção.                                                                                   25
+
+      +--------------------------------------------------------------------------+
+    N | 0130-TECLE PF5 PARA CONFIRMAR OU 'ENTER' PARA REFAZER A SELECAO.         |
+    V | Historico - APROPRIACAO DE EMPENHO DA DESPESA                    Pag.: 1 |
+    M |                                                                          |
+      | Ano Exercicio: 2010                                                      |
+    A | UE: 1250002 - DIR. DE FINANCAS PMMG - OPERACIONAL                        |
+    U |                                                                          |
+    U |                                                                          |
+      | Marque                    Historico Padrao                               |
+      |   'X'                                                                    |
+      |    _   APROPRIACAO EMPENHO - PESSOAL E ENCARGOS SOCIAIS                  |
+      |    _   APROPRIACAO EMPENHO - JUROS E ENCARGOS DA DIVIDA                  |
+    C |    X   APROPRIACAO EMPENHO - OUTRAS DESPESAS CORRENTES                   |
+    N |    _   APROPRIACAO EMPENHO - INVESTIMENTOS                               |
+    T |    _   APROPRIACAO EMPENHO - AMORTIZACAO DA DIVIDA                       |
+      |    _   APROPRIACAO EMPENHO - INVERSOES FINANCEIRAS                       |
+      |                                                                          |
+      |                                                                          |
+    C |                                                                          |
+      |                                                                          |
+      | ------------------------ PF5---FP7---PF8-------------------------------- |
+    O |                          Conf -Pag +Pag                                  |
+   En +--------------------------------------------------------------------------+
+              Anula Volta Manut        Sel              MenuP                Fim
+Dados ilustrativos
+
+
+A seguir preencha o histórico de referência relacionado ao registro do documento e tecle
+<enter> para continuar.
+
+        +-------------------------------------------------------------------------+
+    N   |                                                                         |
+    V   |      Historico - APROPRIACAO DE EMPENHO DA DESPESA                      |
+    M   |                                                                         |
+        | Ano Exercicio: 2010                                                     |
+    A   | UE: 1250002 - DIR. DE FINANCAS PMMG - OPERACIONAL                       |
+    U   |                                                                         |
+    U   | Historico Padrao: 3                                                     |
+        | APROPRIACAO EMPENHO - OUTRAS DESPESAS CORRENTES                         |
+        |                         Historico de Referencia                         |
+        |    REGISTRO EMPENHO OUTRAS DESPESAS CORRENTES__________________________ |
+        |    ____________________________________________________________________ |
+    C   |    ____________________________________________________________________ |
+    N   |    ____________________________________________________________________ |
+    T   |    ____________________________________________________________________ |
+        |    ____________________________________________________________________ |
+        |    ____________________________________________________________________ |
+        |    ____________________________________________________________________ |
+    C   |    ____________________________________________________________________ |
+        |    ____________________________________________________________________ |
+        |                                                                         |
+    O   | ------------------------------ PF5 ------------------------------------ |
+   En   |                                Conf                                     |
+        +-------------------------------------------------------------------------+
+               Anula Volta Manut        Sel              MenuP                Fim
+Dados ilustrativos
+                                                                MANUAL OPERACIONAL
+                                             Movimentação da Despesa – Execução da Despesa
+                                                                  Apropriação do Empenho
+
+
+Para confirmar o registro do histórico de referência tecle <PF5> ou tecle <enter> para refazer
+a descrição do histórico.                                                                        26
+
+       +-------------------------------------------------------------------------+
+   N   |   0130-TECLE PF5 PARA CONFIRMAR OU 'ENTER' REFAZER O HISTORICO.         |
+   V   |      Historico - APROPRIACAO DE EMPENHO DA DESPESA                      |
+   M   |                                                                         |
+       | Ano Exercicio: 2010                                                     |
+   A   | UE: 1250002 - DIR. DE FINANCAS PMMG - OPERACIONAL                       |
+   U   |                                                                         |
+   U   | Historico Padrao: 3                                                     |
+       | APROPRIACAO EMPENHO - OUTRAS DESPESAS CORRENTES                         |
+       |                         Historico de Referencia                         |
+       |    REGISTRO EMPENHO OUTRAS DESPESAS CORRENTES__________________________ |
+       |    ____________________________________________________________________ |
+   C   |    ____________________________________________________________________ |
+   N   |    ____________________________________________________________________ |
+   T   |    ____________________________________________________________________ |
+       |    ____________________________________________________________________ |
+       |    ____________________________________________________________________ |
+       |    ____________________________________________________________________ |
+   C   |    ____________________________________________________________________ |
+       |    ____________________________________________________________________ |
+       |                                                                         |
+   O   | ------------------------------ PF5 ------------------------------------ |
+  En   |                                Conf                                     |
+       +-------------------------------------------------------------------------+
+              Anula Volta Manut        Sel              MenuP                Fim
+
+
+
+Exibirá a mensagem para confirmação ou não do registro da apropriação do empenho. Tecle
+<PF5> para confirmar, <PF2> para anular ou tecle <enter> para ver a próxima tela com dados
+do Contrato/Convênio de Saída e Entrada, se houver.
+
+
+    0130-TECLE PF5 P/ CONFIRMAR OU PF2 P/ ANULAR OU ENTER P/ VER PROXIMA TELA.
+    NFCAEG03                    Estado de Minas Gerais                    PRODEMGE
+    VFCAEG0C                        S I A F I - MG                      21/05/2010
+    M000000                 Registrar Apropriacao de Empenho                 17:23
+                                                                               2G38
+    Ano Exercicio: 2010           Nr. Documento:              Evento: 0502.001
+    Unid. Executora: 1250002 - DIR. DE FINANCAS PMMG - OPERACIONAL
+    Unid. Orcamentaria: 1251 - PMMG
+
+           UO      Progr. Trabalho      Nat. Despesa   Item   Fonte Proc.   I
+          1251   06 122 701 2001 0001       339036      20      60    1     0
+
+    CNPJ/CAPJ-Credor: 02345561   0001   58
+    Nome: ADILSON DE ARAUJO
+
+    Tipo Empenho: E
+
+                                                                Adiantamento: N
+                                                                Ressarcimento: N
+
+                                                       Valor:                 1,00
+    Ord. Despesa: 01         - ANDREA DA SILVA
+   Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10---PF11---PF12-
+                 Anula                                   MenuP Info           Fim|
+        +-------------------------------------------------------------------------+
+Dados ilustrativosAnula Volta Manut        Sel           MenuP                Fim
+                                                               MANUAL OPERACIONAL
+                                          Movimentação da Despesa – Execução da Despesa
+                                                               Apropriação do Empenho
+
+
+Teclando <enter> será demonstrado os dados do Contrato/Convênio de Saída e Entrada, se
+houver.                                                                                   27
+
+Tecle <enter> para voltar a tela anterior ou tecle <PF5> para confirmar o registro da
+apropriação do empenho.
+
+   0130-TECLE PF5 PARA CONFIRMAR OU PF2 PARA ANULAR OU ENTER PARA VER PROXIMA TELA
+   NFCAEG03                    Estado de Minas Gerais                    PRODEMGE
+   VFCAEG0D                        S I A F I - MG                      26/05/2010
+   M000000                 Registrar Apropriacao de Empenho                 11:17
+                                                                             2G37
+    Ano Exercicio: 2010           Nr. Documento:              Evento: 0502.001
+    Unid. Executora: 1250002 - DIR. DE FINANCAS PMMG - OPERACIONAL
+    Unid. Orcamentaria: 1251 - PMMG
+
+
+
+
+    Contrato/Convenio Saida:
+    Tipo:    -
+    Numero:
+
+    Contrato/Convenio Entrada:
+    Tipo:    -
+    Numero:
+    Ord. Despesa: 01     - ANDREA DA SILVA
+   Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10---PF11---PF12-
+               Anula                                    MenuP Info           Fim
+  Anula Volta Manut        Sel              MenuP                Fim
+Dados ilustrativos
+
+
+
+A apropriação do empenho será finalizada, gerando número por registro de cada documento
+e exibindo a seguinte mensagem:
+
+
+      INCLUSÃO EFETUADA. TECLE ENTER PARA ENVIAR PARA A ASSINATURA
+      DIGITAL - Para o Ordenador de Despesa que possui Certificação Digital.
+
+
+
+      INCLUSÃO EFETUADA. Para o Ordenador de Despesa que não possui Certificação
+      Digital.
+                                                                    MANUAL OPERACIONAL
+                                                 Movimentação da Despesa – Execução da Despesa
+                                                                      Apropriação do Empenho
+
+
+    REGISTRO EFETUADO, TECLE ENTER PARA ENVIAR PARA A ASSINATURA DIGITAL                         28
+    NFCAEG03                    Estado de Minas Gerais                     PRODEMGE
+    VFCAEG0C                        S I A F I - MG                       26/05/2010
+    M000000                 Registrar Apropriacao de Empenho                  11:32
+                                                                               2G37
+    Ano Exercicio: 2010           Nr. Documento: 0000009      Evento: 0502.001
+    Unid. Executora: 1250002 - DIR. DE FINANCAS PMMG - OPERACIONAL
+    Unid. Orcamentaria: 1251 - PMMG
+
+            UO         Progr. Trabalho      Nat. Despesa   Item   Fonte Proc.   I
+           1251      06 122 701 2001 0001       339036      20      60    1     0
+
+    CNPJ/CAPJ-Credor: 02345561      0001    58
+    Nome: ADILSON DE ARAUJO
+
+    Tipo Empenho: E
+
+                                                                    Adiantamento: N
+                                                                    Ressarcimento: N
+
+                                                      Valor:                 0,01
+    Ord. Despesa: 01     - ANDREA DA SILVA
+   Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10---PF11---PF12-
+              Anula                                     MenuP Info
+  FimAnula Volta Manut        Sel              MenuP                Fim
+Dados ilustrativos
+
+
+Teclando <enter> será exibida a mensagem que a transmissão para a assinatura digital foi
+efetuada com sucesso.
+
+Tecle <enter> para registrar o próximo empenho, de acordo com o preenchimento na tela
+inicial do registro, ou seja, por programa de trabalho e para um credor específico.
+
+
+   NFCAEG03                        Estado de Minas Gerais                PRODEMGE
+   VFCAEG0C                            S I A F I - MG                  26/05/2010
+   M000000                     Registrar Apropriacao de Empenho             11:32
+                                                                              2G37
+   Ano Exercicio: 2010           Nr. Documento: 0000009      Evento: 0502.001
+   Unid. Executora: 1250002 - DIR. DE FINANCAS PMMG - OPERACIONAL
+   Unid. Orcamentaria: 1251 - PMMG
+
+  +---------------------------------------------------------------------------+
+  |                            MENSAGEM                                       |
+  |                                                                           |
+  |                                                                           |
+  |         TRANSMISSAO EFETUADA COM SUCESSO PARA ASSINATURA DIGITAL          |
+  |                       TECLE <ENTER> PARA CONTINUAR                        |
+  |                                                                           |
+  |                                                                           |
+  |                                                                           |
+  +---------------------------------------------------------------------------+
+
+                                                     Valor:                 0,01
+   Ord. Despesa: 01     - ANDREA DA SILVA
+  Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10---PF11---PF12-
+             Anula                                     MenuP Info
+ FimFimAnula Volta Manut        Sel              MenuP                Fim
+
+Dados ilustrativos
+                                                                      MANUAL OPERACIONAL
+                                           Movimentação da Despesa – Execução da Despesa
+                                                                Apropriação do Empenho
+
+
+7. Consultar
+                                                                                                29
+A consulta é efetuada através do número do empenho.
+
+Preencha nos campos conforme indicado o código da Unidade Orçamentária ou selecione
+através do <PF6> e o número do empenho. Em seguida tecle <enter> para continuar.
+
+  NFCAEG04                    Estado de Minas Gerais                    PRODEMGE
+  VFCAE051                        S I A F I - MG                      19/08/2009
+  MXXXXXX                     Movimentacao da Despesa                      16:59
+  ANO:                          Execucao da Despesa                         2G38
+  UE: 0000000                                    +-----------------------------+
+                                                 | Ano Exercicio:      2009     |
+                                                 | Unid. Executora:    0000000 |
+                                                 | Unid. Orcamentaria: 0000     |
+                                                 | Nr. Empenho:        1        |
+  01-Apropriacao do Empenho                      | ------------PF6------------ |
+  02-Anulacao do Empenho                         |             Sel              |
+  03-Reforco do Empenho                          +-----------------------------+
+                                                                            Seleciona Unidade
+  04-Liquidacao da Despesa Empenhada                                          Orçamentária
+  05-Anulacao Saldo Liquidado/Retencao/Multa Contratual
+
+
+
+
+             Opcao < 1   >          Acao < 2 >               Navegacao <        >
+
+  Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10--PF11--PF12--
+                    Volta                              MenuP              Fim
+
+Dados ilustrativos
+
+
+O empenho informado exibirá os dados registrados, bem como sua situação.
+
+  0139- TECLE ENTER PARA CONTINUAR.
+  NFCAEG04                    Estado de Minas Gerais                           PRODEMGE
+  VFCAEG04                        S I A F I - MG                             19/08/2009
+  MXXXXXX                  Consulta Apropriacao de Empenho                        17:10
+                                                                                   2G38
+  Ano Ex.: 2009    Nr. Doc.: 0000001    Data Reg.: 10/08/2009          Evento:
+  Unid. Executora: 0000000 – UNIDADE OPERACIONAL
+  Unid. Orcamentaria: 0000 – UNIDADE ORCAMENTARIA
+           UO    Programa de Trabalho Nat. Despesa Item Fonte Proc. IPE
+          0000   00 122 701 2001 0001     339030      05     60 1    0
+
+  CNPJ/CAPF-Credor: 22222222/2222-22
+  Nome: ROBERTO & ROBERTO LTDA
+  Tipo Empenho: E Adiantamento: N Ressarcimento: N       Tipo Cota Orcamentaria: G
+  Licitacao:    - EXIGIBILIDADE
+  Codigo Modalidade: 5 - LEILAO
+  Numero:        Processo: 300
+  Nr. Especificacao SIAD: 2001001 300  2009                                   30990
+
+
+  Operador Reg.: 01 - OPERADOR                                        Situacao: ATIVO
+
+  Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10--PF11--PF12--
+       Ajuda       Volta                               Menup Info Prox Fim
+
+Dados ilustrativos                                  Exibe histórico             Consulta novo
+                                                    de referência                 Empenho
+                                                               MANUAL OPERACIONAL
+                                         Movimentação da Despesa – Execução da Despesa
+                                                              Apropriação do Empenho
+
+
+Através do <PF10> será demonstrado o histórico de referência do Empenho.
+Para voltar à tela demonstrando os dados do empenho tecle <enter>.                       30
+
+    0139- TECLE ENTER PARA CONTINUAR.
+    NFCAEG04                    Estado de Minas Gerais                    PRODEMGE
+    VFCAEG04                        S I A F I - MG                      26/05/2010
+    M000000                  Consulta Apropriacao de Empenho                 14:41
+                                                                              2G37
+    Ano Ex.: 2010    Nr. Doc.: 0000010    Data Reg.: 26/05/2010   Evento:
+    Un +-------------------------------------------------------------------------+
+    Un |                                                                         |
+       | Historico                      Apropriacao de Empenho                   |
+       | UE: 1250002 - DIR. DE FINANCAS PMMG                                     |
+       | Historico Padrao: 3                                                     |
+       | APROPRIACAO EMPENHO - OUTRAS DESPESAS CORRENTES                         |
+    CN |                         Historico de Referencia                         |
+    No | REGISTRA OUTRAS DESPESAS CORRENTES                                      |
+    Ti +-------------------------------------------------------------------------+
+
+
+
+
+  Operador Reg.: M3000000                                 Situacao: ATIVO
+  Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10--PF11--PF12---
+                    Volta                               Menup Info Prox Fim
+
+Dados ilustrativos
+
+
+Tecle novamente <enter> para demonstrar os dados do Contrato/Convênio de Saída e de
+Entrada, se houver, bem como se o documento foi assinado digitalmente ou não.
+
+    NFCAEG04                   Estado de Minas Gerais                   PRODEMGE
+    VFCAEG0B                       S I A F I - MG                     26/05/2010
+    M000000                 Consulta Apropriacao de Empenho                14:44
+                                                                            2G37
+    Ano Exercicio: 2010    Nr.Doc.: 0000010 Dt.Reg.: 26/05/2010 Evento:
+    Unid. Executora: 1250002 - DIR. DE FINANCAS PMMG - OPERACIONAL
+    Unid. Orcamentaria: 1251 - PMMG
+
+    -------------------------- Contrato/Convenio Saida ---------------------------
+    Tipo:    -                                                     Numero:
+
+    ------------------------- Contrato/Convenio Entrada --------------------------
+    Tipo:    -                                                     Numero:
+
+    Valor Empenho:                0,01    Valor Anulacao:                   0,00
+    Valor Reforco:                0,00    Valor Liquidacao:                 0,00
+                                          Saldo de Empenho:                 0,01
+   Operador Reg.: M000000
+   Ordenador Despesa: 01     - ANDREA DA SILVA
+   Sit.: ATIVO
+   Documento Aguardando Assinatura Digital
+  Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10--PF11--PF12---
+                    Volta                               Menup Info Prox Fim
+
+
+Dados ilustrativos
+
+
+Para consultar outro empenho tecle <PF11> ou tecle <PF3> para voltar ao Menu
+Movimentação da Despesa – Execução da Despesa
+                                                              MANUAL OPERACIONAL
+                                         Movimentação da Despesa – Execução da Despesa
+                                                              Apropriação do Empenho
+
+
+8. Imprimir
+                                                                                         31
+A impressão do documento é efetuada pelo número do Empenho.
+
+Preencha os campos conforme indicado:
+
+       Marque “X” no campo “Documento”
+       Selecione um ou todos os anexos:
+             I – Especificação Empenho
+             II – Valores Liquidados
+             III – Lançamentos Contábeis
+       Número do empenho
+       O campo “Nr.de Vias” será demonstrado automaticamente 01 via. Caso haja
+        necessidade, altere para o número de cópias desejadas.
+       No campo Impr.Próximos __ Documentos, informe os próximos 10 empenhos
+        subsequentes ao número informado.
+
+Após o preenchimento tecle <enter> para continuar.
+
+
+  0008-VERIFIQUE A IMPRESSORA
+  NFCAE051                    Estado de Minas Gerais                     PRODEMGE
+  VFCAE051                        S I A F I - MG                       19/08/2009
+  MXXXXXX                     Movimentacao da Despesa                       17:22
+  ANO: 2009                     Execucao da Despesa                          2G38
+  UE: 0000000                           +--------------------------------------+
+                                        | Marque                                |
+                                        |   'X'                                 |
+                                        |    X Documento                        |
+                                        |       Resumo                          |
+  01-Apropriacao do Empenho             |      Resumo/Documentos                |
+  02-Anulacao do Empenho                |    _ Anexo I -Especificacao Empenho |
+  03-Reforco do Empenho                 |    _ Anexo II -Valores Liquidados     |
+  04-Liquidacao da Despesa Empenhada    |    _ Anexo III-Lancamentos Contabeis |
+  05-Anulacao Saldo Liquidado/Retencao/ | Informe                               |
+                                        |       Nr. Empenho:    01_____         |
+                                        |                            /          |
+                                        |       Nr. de Vias:    1               |
+                                        |       Impr. Proximos: __ Documentos   |
+                                        +--------------------------------------+
+           Opcao < 01 >          Acao < 3 >            Navegacao < 013 >
+  Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10--PF11--PF12--
+                      Volta                               MenuP             Fim
+
+
+Dados ilustrativos
+                                                               MANUAL OPERACIONAL
+                                          Movimentação da Despesa – Execução da Despesa
+                                                               Apropriação do Empenho
+
+
+Informe no campo indicado o código da Unidade Orçamentária ou selecione através do
+<PF6> e tecle <enter> para continuar.                                                     32
+
+ NFCAE051                    Estado de Minas Gerais                     PRODEMGE
+ VFCAE051                        S I A F I - MG                       19/08/2009
+ MXXXXXX                     Movimentacao da Despesa                       17:22
+ ANO: 2009                     Execucao da Despesa                          2G38
+ UE: 0000000                           +----- +-----------------------------+ +
+                                       | Marq | Ano Exercicio:      2009      | |
+                                       |   'X | Unid. Executora:    0000000 | |
+                                       |    x | Unid. Orcamentaria: 0000      | |
+                                       |      | ------------PF6------------ | |
+ 01-Apropriacao do Empenho             |      |             Sel               | |
+ 02-Anulacao do Empenho                |    _ +-----------------------------+ |
+                                                                            Seleciona
+ 03-Reforco do Empenho                 |    _ Anexo II -Valores Liquidados      |
+                                                                             Unidade
+ 04-Liquidacao da Despesa Empenhada    |    _ Anexo III-Lancamentos Contabeis   |
+                                                                           Orçamentária
+ 05-Anulacao Saldo Liquidado/Retencao/ | Informe                                |
+                                       |      Nr. Empenho:    1______           |
+                                       |                           /            |
+                                       |      Nr. de Vias:    1                 |
+                                       |      Impr. Proximos: __ Documentos     |
+                                       +--------------------------------------+
+         Opcao < 01 >           Acao < 3 >           Navegacao < 013 >
+
+ Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10--PF11--PF12--
+                    Volta                               MenuP             Fim
+
+
+Dados ilustrativos
+
+
+O empenho será impresso e exibirá a mensagem - SOLICITAÇÃO DE IMPRESSÃO
+EFETUADA.
+
+Para imprimir outro empenho tecle <enter> ou tecle <PF3> para voltar ao Menu
+Movimentação da Despesa – Execução da Despesa.
+
+
+ 0092-SOLICITACAO DE IMPRESSAO EFETUADA.
+ NFCAE051                    Estado de Minas Gerais                      PRODEMGE
+ VFCAE051                        S I A F I - MG                        19/08/2009
+ MXXXXXX                     Movimentacao da Despesa                        17:22
+ ANO: 2009                     Execucao da Despesa                           2G38
+ UE: 0000000                           +--------------------------------------+
+                                       | Marque                                 |
+                                       |   'X'                                  |
+                                       |    _ Documento                         |
+                                       |       Resumo                           |
+ 01-Apropriacao do Empenho             |      Resumo/Documentos                 |
+ 02-Anulacao do Empenho                |    _ Anexo I -Especificacao Empenho |
+ 03-Reforco do Empenho                 |    _ Anexo II -Valores Liquidados      |
+ 04-Liquidacao da Despesa Empenhada    |    _ Anexo III-Lancamentos Contabeis |
+ 05-Anulacao Saldo Liquidado/Retencao/ | Informe                                |
+                                       |       Nr. Empenho:    _______          |
+                                       |                            /           |
+                                       |       Nr. de Vias:    1                |
+                                       |       Impr. Proximos: __ Documentos    |
+                                       +--------------------------------------+
+          Opcao < 01 >          Acao < 3 >            Navegacao <    >
+
+ Enter-PF1---PF2---PF3---PF4---PF5---PF6---PF7---PF8---PF9---PF10--PF11--PF12--
+                    Volta                               MenuP             Fim
+
+Dados ilustrativos
+
