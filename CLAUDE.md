@@ -38,6 +38,7 @@ GMIFP = G (3 custeio · 4 capital) + M (90 aplicação direta) + I (identificado
 
 Saldos 96›09 em 22/10/2026: PRF 174.868,20 (sem aplicação) · SEMAD 209.926,42 · fonte 60 4.836,05 · DER 2.568,37
 Saldos 96›09 em 23/11/2026: PRF 11.853,02 (nov: entrou 608.932,09, saiu 904.908,57) · SEMAD 201.263,42 · fonte 60 (900795-5) 134,12 · DER 6.973,38 · fonte 60.2 IPSM (900747-6) 11,44 (sem movimento em nov)
+Saldo 96›09 PRF (22085-X) em 28/12/2026 15:36: anterior (fim de nov) 305.825,13 · dez entrou 2.386.664,22, saiu 2.604.357,08 · atual 88.132,27
 5ª conta interna: 999 · 09001-9 · 900747-6 = FONTE 60.2 IPSM
 
 Unidade financiadora no EMPENHO (51 › 01): fonte 83.20 (DER) → 4381 · fonte 60.20 (PMMG) → 4031 · fonte 52.20 (SEMAD) → 2091
