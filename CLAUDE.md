@@ -204,6 +204,7 @@ Decreto nº 49.312/2026 (o que acrescenta ou resolve, conferido no texto em 30/1
 - Art. 13 (pág. 6): pagamento EXCEPCIONAL em 4 e 5/01/2027, por instituições financeiras habilitadas, "em decorrência de impossibilidade de execução no sistema"; exige ato do dirigente máximo (ou delegado) e regularização contábil em até 10 dias → não é a SOFi que aciona; perguntar à DF se a PMMG vai usar (interessa à fonte 73, convênio até 05/01/2027)
 - Art. 9º (pág. 5): RCC de dezembro até 29/01/2027 no decreto; a DF pediu até 20/01/2027 (Informativo 11) → valer o prazo da DF
 - Anexo XIII: 31/12 também é o limite de LIQUIDAÇÃO de RPNP (de anos anteriores)
+- Diária de viagem em jan/2027 (pergunta de 30/12/2026, diligência em 11/01/2027): NÃO empenhar em 2026 (art. 4º competência; art. 5º § 3º saldo de diária anulado até 31/12; OP fechou 29/12). O exercício 2027 do SIAFI NÃO abre no início de janeiro (usuário, 30/12/2026) → viagem antes da abertura: diária empenhada e paga depois, como "Vencida" na OP (manual OP págs. 21 e 34), ou adiar; Lei 4.320 art. 60 veda despesa sem prévio empenho → confirmar com DRH/DF o procedimento das viagens de janeiro
 
 Informativo 11/2026-DF (nov/2026, controle/referencias/normas/2026-11_Informativo-11_DF-Encerramento.pdf) — resume a Instrução e o Memorando e ACRESCENTA:
 - 29/12 até 12h: além das OPs, RECOLHIMENTO DE IRRF (DAE) e pagamentos de convênios de entrada (Sigcon-MG). OPs sem assinatura digital não transmitidas até 29/12 são canceladas automaticamente; todo documento da execução 2026 precisa de assinatura digital dentro de 2026
