@@ -173,7 +173,7 @@ Linha do SIAFI: UO · função subfunção programa P/A C/A · natureza · item 
 - Diárias: pode ir o total por GMIFP com credor "DIVERSOS"
 - Nunca deixar vazios o nº do empenho e a data da liquidação
 
-## Encerramento do exercício 2026 (Instrução Conjunta nº 01/2026-DF/DAL, de 19/11/2026; Decreto estadual nº 49.312, de 14/11/2026)
+## Encerramento do exercício 2026 (Instrução Conjunta nº 01/2026-DF/DAL, de 19/11/2026, publicada no BGPM nº 90, de 26/11/2026; Decreto estadual nº 49.312, de 14/11/2026)
 
 Arquivo: controle/referencias/normas/2026-11-19_Instrucao-Conjunta-01_DF-DAL.pdf. Decreto 49.312: controle/referencias/normas/2026-11-14_Decreto-49312_Encerramento-Exercicio.pdf (texto em texto/, salvo em 30/12/2026). Perder prazo = responsabilização funcional (art. 1º do Decreto). SOFi tem prioridade nas atividades de encerramento.
 
